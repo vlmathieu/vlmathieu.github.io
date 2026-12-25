@@ -1,4 +1,1 @@
-User-agent: *
-Disallow:
-
 Sitemap: https://vlmathieu.github.io/sitemap.xml

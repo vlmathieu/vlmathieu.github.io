@@ -1,0 +1,31 @@
+Icons in html/icons/
+====================
+
+presentation.svg    Tabler Icons 3.61.0, icons/outline/presentation.svg
+book.svg            Tabler Icons 3.61.0, icons/outline/book.svg
+file-type-pdf.svg   Tabler Icons 3.61.0, icons/outline/file-type-pdf.svg
+table.svg           Tabler Icons 3.61.0, icons/outline/table.svg
+                    npm @tabler/icons - MIT - see tabler-icons-MIT.txt
+
+hal.svg             Simple Icons 16.41.0, icons/hal.svg
+orcid.svg           Simple Icons 16.41.0, icons/orcid.svg
+                    npm simple-icons - CC0 1.0 - see simple-icons-CC0.txt
+
+The HAL mark in hal.svg is Simple Icons' tracing of the current HAL logo taken
+from the official CCSD brand guidelines (https://www.ccsd.cnrs.fr/en/brand-
+guidelines/). The CC0 licence covers Simple Icons' SVG file, not the mark
+itself: the HAL logo remains the property of the CCSD and is used here only to
+link to HAL.
+
+doi.svg             The DOI logo of the DOI Foundation (https://www.doi.org/).
+                    Came in with Heiss's html/ skeleton in phase 1 and moved
+                    here from files/ in the 2026-12-23 reorganisation. Unlike
+                    the icons above it carries its own grey (#868e96) and is
+                    used as a background-image and an <img>, not as a mask.
+                    TODO: its licence is not recorded. The DOI logo is a mark
+                    of the DOI Foundation; confirm the terms, or replace it
+                    with a plain "DOI" label.
+
+The files above, except doi.svg, are used as CSS mask images (.svg-icon in
+html/vm.scss), so they take the surrounding text colour and their own
+fill/stroke colour is ignored.

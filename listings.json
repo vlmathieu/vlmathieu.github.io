@@ -1,0 +1,83 @@
+[
+  {
+    "listing": "/teaching/uc33-modeling/index.html",
+    "items": []
+  },
+  {
+    "listing": "/teaching/uc21-bioeconomy/index.html",
+    "items": []
+  },
+  {
+    "listing": "/teaching/r-gis/fr/index.html",
+    "items": []
+  },
+  {
+    "listing": "/teaching/firs/index.html",
+    "items": []
+  },
+  {
+    "listing": "/teaching/filiere-foret-bois/fr/index.html",
+    "items": []
+  },
+  {
+    "listing": "/teaching/aetpf-project/fr/index.html",
+    "items": []
+  },
+  {
+    "listing": "/research/index.html",
+    "items": [
+      "/research/articles/mathieu2027indiscriminate/index.html",
+      "/research/articles/delacote2023panorama/index.html",
+      "/research/articles/mathieu2023meta/index.html",
+      "/research/working-papers/asal_etal_2026/index.html",
+      "/research/working-papers/mathieu_shanafelt_2026/index.html",
+      "/research/working-papers/fristo_mathieu_salzet_2026/index.html",
+      "/research/reports/mathieu-hal-04920115/index.html",
+      "/research/reports/mathieu-hal-04920111/index.html",
+      "/research/theses/mathieu2023wood/index.html"
+    ]
+  },
+  {
+    "listing": "/repositories/index.html",
+    "items": []
+  },
+  {
+    "listing": "/projects/index.html",
+    "items": [
+      "/projects/bacc-on-tracc/index.html",
+      "/projects/scable-dev/index.html",
+      "/projects/dominos/index.html",
+      "/projects/a2forbois/index.html"
+    ]
+  },
+  {
+    "listing": "/projects/scable-dev/index.html",
+    "items": [
+      "/research/working-papers/fristo_mathieu_salzet_2026/index.html"
+    ]
+  },
+  {
+    "listing": "/talks/index.html",
+    "items": []
+  },
+  {
+    "listing": "/teaching/aetpf-project/index.html",
+    "items": []
+  },
+  {
+    "listing": "/teaching/filiere-foret-bois/index.html",
+    "items": []
+  },
+  {
+    "listing": "/teaching/index.html",
+    "items": []
+  },
+  {
+    "listing": "/teaching/r-gis/index.html",
+    "items": []
+  },
+  {
+    "listing": "/teaching/uc32-trade/index.html",
+    "items": []
+  }
+]

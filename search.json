@@ -1,0 +1,1094 @@
+[
+  {
+    "objectID": "teaching/uc33-modeling/index.html",
+    "href": "teaching/uc33-modeling/index.html",
+    "title": "Modeling and model-assisted prospective for forests and forest sectors",
+    "section": "",
+    "text": "I co-lead this course unit with Antonello Lobianco (UMR BETA, AgroParisTech).\nStudents learn good programming practices to design and run quantitative models for forestry problems. They work in Python, R, and Julia, focusing on the reproducibility of data science projects: version control with Git, environment management, and workflows.\nAcross the main families of models (partial equilibrium, agent-based, process-based, empirical and machine learning, spatially explicit, etc.), students state the assumptions, strengths, and limits of each. They then build prospective scenarios, quantify uncertainty through sensitivity analysis and validation, and present model projections to non-expert audiences.\nTopics include model design, modularity and coupling, calibration and validation, data-model integration, and reproducibility.\nFour blocks:\n\nFundamentals and programming basics: principles of modeling, then a hands-on introduction to scientific programming tools (VSCode, Python, R).\nModeling techniques and advanced programming: Julia, environments, git, reproducible workflows (GitHub Actions, testing, literate programming, packaging), ML and AI-assisted coding.\nSpatially explicit model: applied training on EFISCEN Space with G.-J. Nabuurs (Wageningen), including exercises on real cases (storms, restoration).\nPortfolio of representative models: expert-led presentations.\n\nCourse material is public, under MIT for the code and CC BY 4.0 for the documents."
+  },
+  {
+    "objectID": "teaching/uc33-modeling/index.html#about",
+    "href": "teaching/uc33-modeling/index.html#about",
+    "title": "Modeling and model-assisted prospective for forests and forest sectors",
+    "section": "",
+    "text": "I co-lead this course unit with Antonello Lobianco (UMR BETA, AgroParisTech).\nStudents learn good programming practices to design and run quantitative models for forestry problems. They work in Python, R, and Julia, focusing on the reproducibility of data science projects: version control with Git, environment management, and workflows.\nAcross the main families of models (partial equilibrium, agent-based, process-based, empirical and machine learning, spatially explicit, etc.), students state the assumptions, strengths, and limits of each. They then build prospective scenarios, quantify uncertainty through sensitivity analysis and validation, and present model projections to non-expert audiences.\nTopics include model design, modularity and coupling, calibration and validation, data-model integration, and reproducibility.\nFour blocks:\n\nFundamentals and programming basics: principles of modeling, then a hands-on introduction to scientific programming tools (VSCode, Python, R).\nModeling techniques and advanced programming: Julia, environments, git, reproducible workflows (GitHub Actions, testing, literate programming, packaging), ML and AI-assisted coding.\nSpatially explicit model: applied training on EFISCEN Space with G.-J. Nabuurs (Wageningen), including exercises on real cases (storms, restoration).\nPortfolio of representative models: expert-led presentations.\n\nCourse material is public, under MIT for the code and CC BY 4.0 for the documents."
+  },
+  {
+    "objectID": "teaching/uc33-modeling/index.html#skills",
+    "href": "teaching/uc33-modeling/index.html#skills",
+    "title": "Modeling and model-assisted prospective for forests and forest sectors",
+    "section": "Skills",
+    "text": "Skills\n\nDesign and implement quantitative models for complex forest questions: growth, the forest sector, carbon.\nDraw on reproducible scientific programming — Python, R, Julia, git, environments, workflows — to develop and run models.\nAnalyze and compare the main families of models (partial equilibrium, agent-based, process-based, empirical and machine learning, spatially explicit), stating the assumptions, strengths, and limits of each.\nBuild and explore prospective scenarios, and quantify uncertainty through sensitivity analysis and validation.\nInterpret and communicate model projections to non-expert audiences, in support of decisions and of forest policy."
+  },
+  {
+    "objectID": "teaching/uc33-modeling/index.html#programme",
+    "href": "teaching/uc33-modeling/index.html#programme",
+    "title": "Modeling and model-assisted prospective for forests and forest sectors",
+    "section": "Program",
+    "text": "Program\n\n\n\n    2026-2027\n    \n        \n        \n            4 Sept.\n            \n                Unit introduction; fundamentals of modeling\n                \n                Valentin Mathieu, Antonello Lobianco (AgroParisTech)\n                \n                \n                \n                    \n                    \n                     Slides (PDF, 390 KB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            7 Sept.\n            \n                Foundations of scientific programming\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                    \n                     Slides (PDF, 1.5 MB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            20–23 Oct.\n            \n                Modeling techniques and advanced programming\n                \n                Antonello Lobianco (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            21–22 Oct.\n            \n                Group work: a cartography of the models covered across the FIRS year\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            16 Dec.\n            \n                Seminar — Europe's forests in the future: connecting resource analyses with policies\n                \n                Gert-Jan Nabuurs (Wageningen University & Research)\n                \n                \n            \n        \n        \n        \n            16–17 Dec.\n            \n                EFISCEN Space: a spatially explicit forest resource model, with applied exercises\n                \n                Gert-Jan Nabuurs (Wageningen University & Research)\n                \n                \n            \n        \n        \n        \n            22 Jan.\n            \n                Forest-climate interactions with process-based models\n                \n                Aude Valade (CIRAD)\n                \n                \n            \n        \n        \n        \n            22 Jan.\n            \n                A portfolio of representative models\n                \n                Paul Rougieux (Data Science Consulting Eichen Lernen)\n                \n                \n            \n        \n        \n        \n            29 Jan.\n            \n                Group work: a cartography of the models covered across the FIRS year\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n            \n        \n        \n    \n\n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/uc33-modeling/index.html#assessment",
+    "href": "teaching/uc33-modeling/index.html#assessment",
+    "title": "Modeling and model-assisted prospective for forests and forest sectors",
+    "section": "Assessment",
+    "text": "Assessment\nTwo parts: (1) the technical deliverables of the FIRS engineering projects, counting the best two of three and taking progression into account, and (2) a cartography of the models seen across the FIRS year.\nMarks go on the technical rigor of the project deliverables, on the quality and reproducibility of the code, on the progression shown from one project to the next, and on the critical comparison of the models in the cartography."
+  },
+  {
+    "objectID": "teaching/uc33-modeling/index.html#resources",
+    "href": "teaching/uc33-modeling/index.html#resources",
+    "title": "Modeling and model-assisted prospective for forests and forest sectors",
+    "section": "Resources",
+    "text": "Resources\n\nJulia, Python, and R, in VSCode or an equivalent IDE.\ngit and GitHub, including GitHub Actions for reproducible workflows.\nEFISCEN Space, for the spatially explicit block.\nThe course repository: slides, notebooks, and programming tutorials, https://github.com/vlmathieu/firs-uc33-modeling"
+  },
+  {
+    "objectID": "teaching/uc33-modeling/index.html#related-work",
+    "href": "teaching/uc33-modeling/index.html#related-work",
+    "title": "Modeling and model-assisted prospective for forests and forest sectors",
+    "section": "Related work",
+    "text": "Related work\n\nMathieu, V., & Roda, J.-M. (2023). A meta-analysis on wood trade flow modeling concepts\n\n\nLast updated: 23 December 2026"
+  },
+  {
+    "objectID": "teaching/uc21-bioeconomy/index.html",
+    "href": "teaching/uc21-bioeconomy/index.html",
+    "title": "Wood uses in a global bioeconomy perspective",
+    "section": "",
+    "text": "With Meriem Fournier (UMR Silva, AgroParisTech), I lead this course unit on the forest-based bioeconomy. The unit focuses on wood value chains, from harvest to finished product. It also covers what wood products contribute to carbon storage and climate mitigation, and the European policy frameworks for supplying and using the resource.\nAs a small project, students work in groups on a value chain of their own, present it as a scientific poster, and argue a position in a debate on bioeconomy controversies."
+  },
+  {
+    "objectID": "teaching/uc21-bioeconomy/index.html#about",
+    "href": "teaching/uc21-bioeconomy/index.html#about",
+    "title": "Wood uses in a global bioeconomy perspective",
+    "section": "",
+    "text": "With Meriem Fournier (UMR Silva, AgroParisTech), I lead this course unit on the forest-based bioeconomy. The unit focuses on wood value chains, from harvest to finished product. It also covers what wood products contribute to carbon storage and climate mitigation, and the European policy frameworks for supplying and using the resource.\nAs a small project, students work in groups on a value chain of their own, present it as a scientific poster, and argue a position in a debate on bioeconomy controversies."
+  },
+  {
+    "objectID": "teaching/uc21-bioeconomy/index.html#skills",
+    "href": "teaching/uc21-bioeconomy/index.html#skills",
+    "title": "Wood uses in a global bioeconomy perspective",
+    "section": "Skills",
+    "text": "Skills\n\nAnalyze a wood value chain, from harvest to finished product: its actors, its flows, and its economic, environmental, and local challenges. Present this analysis as a pitch and a poster.\nAssess what wood products contribute to carbon storage and to climate change mitigation, through a case study using carbon accounting frameworks.\nInterpret the European policy frameworks — the bioeconomy strategy, forest and climate policy — and their effects on strategies for supplying and using the wood resource.\nPut wood uses (materials, chemistry, energy) in perspective against forest multifunctionality and the trade-offs between ecosystem services.\nArgue a position in a debate on the controversies of the forest-based bioeconomy — competing uses, wood energy, innovation — drawing on data and on scientific sources."
+  },
+  {
+    "objectID": "teaching/uc21-bioeconomy/index.html#programme",
+    "href": "teaching/uc21-bioeconomy/index.html#programme",
+    "title": "Wood uses in a global bioeconomy perspective",
+    "section": "Program",
+    "text": "Program\n\n\n\n    2026-2027\n    \n        \n        \n            10 Nov.\n            \n                Introduction to the unit; the bioeconomy, the bio-based circular economy, and forests as a strategic resource; innovation and the wood-energy nexus\n                \n                Valentin Mathieu, Meriem Fournier (AgroParisTech)\n                \n                \n                \n                    \n                    \n                     Slides (PDF, 540 KB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            10 Nov.\n            \n                Strategic conference: a vision for the forest-wood sector\n                \n                Jean-Luc Dunoyer (Comité Stratégique de Filière Bois, Conseil National de l'Industrie)\n                \n                \n            \n        \n        \n        \n            12 Nov.\n            \n                Field visit: innovation and processing (ENSTIB, CRITT Bois, Egger)\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            30 Nov.\n            \n                The European policy framework for the forest-based bioeconomy\n                \n                Georg Winkel (Wageningen University & Research)\n                \n                \n            \n        \n        \n        \n            30 Nov.\n            \n                The forest-based bioeconomy, multifunctionality, and ecosystem services\n                \n                Marko Lovrić (Wageningen University & Research)\n                \n                \n            \n        \n        \n        \n            30 Nov.\n            \n                Value chain project: rules and group work\n                \n                Valentin Mathieu, Meriem Fournier (AgroParisTech)\n                \n                \n                \n                    \n                    \n                     Slides (PDF, 50 KB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            1 Dec.\n            \n                Field visit: local areas and processing (PETR, Scierie Lemaire)\n                \n                Valentin Mathieu, Meriem Fournier (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            9 Dec.\n            \n                Estimating aboveground forest carbon\n                \n                Jean-Daniel Bontemps (LIF, IGN)\n                \n                \n            \n        \n        \n        \n            9 Dec.\n            \n                Carbon in the forest-based bioeconomy\n                \n                Salomé Fournier (ONF)\n                \n                \n            \n        \n        \n        \n            10 Dec.\n            \n                Public policy and forest carbon; carbon accounting, foresight work, and debate\n                \n                Mélanie Juillard (Citepa), Christine Deleuze, Salomé Fournier (ONF), Valentin Mathieu (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            15 Dec.\n            \n                Project presentation: pitch, poster, and debate\n                \n                Valentin Mathieu, Meriem Fournier (AgroParisTech)\n                \n                \n            \n        \n        \n    \n\n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/uc21-bioeconomy/index.html#projects",
+    "href": "teaching/uc21-bioeconomy/index.html#projects",
+    "title": "Wood uses in a global bioeconomy perspective",
+    "section": "Projects",
+    "text": "Projects\n\n\n\n    2026-2027\n    \n    \n    \n    \n        \n        Subject 1: Particleboards used in IKEA furniture\n        \n        Subject 2: The French cardboard industry for packaging\n        \n        Subject 3: The Bois du Jura AOC\n        \n        Subject 4: Wood-based biofuel for aviation\n        \n    \n    \n\n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/uc21-bioeconomy/index.html#assessment",
+    "href": "teaching/uc21-bioeconomy/index.html#assessment",
+    "title": "Wood uses in a global bioeconomy perspective",
+    "section": "Assessment",
+    "text": "Assessment\nEach group analyzes one wood value chain and presents it on the last day in three parts: a poster, a ten-minute pitch, and a debate between groups.\nMarks go on the rigor of the value chain analysis, on the ability to place that chain in the bioeconomy, carbon, and policy picture, on the clarity of the pitch and the legibility of the poster, and on the quality of the argument in the debate."
+  },
+  {
+    "objectID": "teaching/uc21-bioeconomy/index.html#resources",
+    "href": "teaching/uc21-bioeconomy/index.html#resources",
+    "title": "Wood uses in a global bioeconomy perspective",
+    "section": "Resources",
+    "text": "Resources\n\nToppinen, A., D’Amato, D., & Stern, T. (2020). Forest-based circular bioeconomy: matching sustainability challenges and novel business opportunities? Forest Policy and Economics, 110, 102041.\nVerkerk, P. J., Hassegawa, M., Van Brusselen, J., Cramm, M., Chen, X., Imparato Maximo, Y., & Koç, M. (2021). Forest products in the global bioeconomy: enabling substitution by wood-based products and contributing to the Sustainable Development Goals. FAO.\nWinkel, G. (Ed.) (2017). Towards a sustainable European forest-based bioeconomy: assessment and the way forward. European Forest Institute.\n\n\nLast updated: 23 December 2026"
+  },
+  {
+    "objectID": "teaching/signal/fr/index.html",
+    "href": "teaching/signal/fr/index.html",
+    "title": "SIGNAL",
+    "section": "",
+    "text": "SIGNAL est un jeu sérieux que j’ai conçu et que j’anime pour ouvrir l’année de la formation FIRS. Chaque groupe d’étudiants part d’un choc réel dans les forêts européennes : la crise des scolytes, les mégafeux ou la hausse des droits de douane américains, par exemple. Chaque groupe choisit le décideur à qui il doit fournir des preuves et des réponses, puis met en place tout ce dont ce décideur a besoin.\nLe jeu résume toute l’année : produire de l’information, la mettre en contexte et s’en servir pour décider."
+  },
+  {
+    "objectID": "teaching/signal/fr/index.html#présentation",
+    "href": "teaching/signal/fr/index.html#présentation",
+    "title": "SIGNAL",
+    "section": "",
+    "text": "SIGNAL est un jeu sérieux que j’ai conçu et que j’anime pour ouvrir l’année de la formation FIRS. Chaque groupe d’étudiants part d’un choc réel dans les forêts européennes : la crise des scolytes, les mégafeux ou la hausse des droits de douane américains, par exemple. Chaque groupe choisit le décideur à qui il doit fournir des preuves et des réponses, puis met en place tout ce dont ce décideur a besoin.\nLe jeu résume toute l’année : produire de l’information, la mettre en contexte et s’en servir pour décider."
+  },
+  {
+    "objectID": "teaching/signal/fr/index.html#la-chaîne",
+    "href": "teaching/signal/fr/index.html#la-chaîne",
+    "title": "SIGNAL",
+    "section": "La chaîne",
+    "text": "La chaîne\nUne fois le choc choisi, la chaîne se construit à rebours, du décideur vers la donnée. C’est proche du travail d’un professionnel : partir de la décision, et non des données que l’on a sous la main.\n\n  \n    Départ\n    Signal\n    Le choc, l'événement, la perturbation. Ce qui se produit dans le monde réel.\n  \n  \n    3e\n    Donnée\n    Ce qui est acquis, par qui, à quelle date, à quelle échelle, sous quelle licence.\n  \n  \n    3e\n    Traitement\n    Ce qui transforme la donnée en résultat — et qui doit pouvoir être rejoué.\n  \n  \n    2e\n    Produit\n    La forme dans laquelle le résultat circule et devient lisible.\n  \n  \n    1er\n    Décideur\n    Qui tranche, sur quel horizon, et avec quelle exigence de preuve."
+  },
+  {
+    "objectID": "teaching/signal/fr/index.html#le-déroulé-dune-partie",
+    "href": "teaching/signal/fr/index.html#le-déroulé-dune-partie",
+    "title": "SIGNAL",
+    "section": "Le déroulé d’une partie",
+    "text": "Le déroulé d’une partie\n\n\n1. Le choc. Chaque groupe pioche cinq cartes événement et en garde une, ou deux s’il les juge liées, en ne lisant que le recto. Le verso donne deux chiffres sourcés, deux questions et les décideurs parmi lesquels le groupe peut choisir.\n\n\n\n\nLe verso d’une carte événement : deux chiffres, deux questions, les décideurs.\n\n\n\n\n\n2. Le décideur et la commande. Le groupe choisit un décideur, puis retourne la carte pour découvrir quelle preuve il attend et pour quand. Il écrit sa commande en une phrase en haut de la planche : produire quoi, à quelle échelle, pour quand, pour quelle décision. Tout le reste est jugé par rapport à elle.\n\n\n\n\nLa première des quatre feuilles A3 de la planche.\n\n\n\n3. Le produit. Le groupe choisit deux produits au maximum, adressés à ce décideur.\n\n\n4. Les données et les traitements. À chacune des quatre vagues, cinq cartes donnée et cinq cartes traitement arrivent. Le groupe les lit toutes, garde une carte de chaque type et écarte définitivement les autres.\n\n\n\n\nUne carte donnée, recto : le sceau dit avec quoi elle se combine.\n\n\n\n\n\n5. Les grains de sable. Le maître du jeu pose trois cartes grain de sable sur la chaîne. Le groupe montre comment la chaîne y résiste, ou écrit sur un post-it rouge ce qu’il renonce à savoir. Chaque groupe a ensuite cinq minutes pour présenter sa chaîne et répondre à une question : a-t-il rempli sa propre commande ?\n\n\n\n\nUne carte grain de sable.\n\n\n\nLa séance se termine par une fiche persona, que chaque étudiant remplit seul."
+  },
+  {
+    "objectID": "teaching/signal/fr/index.html#ce-que-les-étudiants-apprennent",
+    "href": "teaching/signal/fr/index.html#ce-que-les-étudiants-apprennent",
+    "title": "SIGNAL",
+    "section": "Ce que les étudiants apprennent",
+    "text": "Ce que les étudiants apprennent\n\nPartir d’une décision et de ses besoins, et non des données disponibles.\nInterroger une source : qui l’a produite, quand, à quelle échelle, sous quelle licence.\nDire clairement ce qu’ils ne savent pas.\n\nIl n’y a pas de corrigé. « Non, et voici exactement ce qui manque » vaut mieux qu’un « oui » mal étayé. Deux groupes ne construisent jamais la même chaîne, car on ne leur a jamais posé la même question."
+  },
+  {
+    "objectID": "teaching/signal/fr/index.html#animer-une-partie",
+    "href": "teaching/signal/fr/index.html#animer-une-partie",
+    "title": "SIGNAL",
+    "section": "Animer une partie",
+    "text": "Animer une partie\nIl faut un maître du jeu, qui tient le temps et pose les grains de sable, et un ou plusieurs groupes de cinq à six joueurs. Imprimez un jeu complet de cartes par groupe.\nPour chaque groupe :\n\nun jeu complet de cartes (92 cartes, six paquets)\nune planche : quatre feuilles A3 accrochées côte à côte, sur 1,70 m de mur ou de tableau\ndeux livrets de ressources\nun exemplaire des règles en une page (dernière page des règles et du déroulé)\nune fiche persona par joueur\ndes post-its jaunes et rouges, des crayons et de la pâte adhésive\n\nLes cartes s’impriment en A4, quatre par feuille, avec traits de coupe. Imprimez-les en recto verso, sauf les cartes grain de sable, qui n’ont pas de verso.\n\n\nLes dix fichiers du kit\n\n\n\n\n\n\n\n\nFichier\nCe que c’est\nPages\nTaille\n\n\n\n\nplanche-chaine-a3.pdf\nLa planche de la chaîne, quatre feuilles A3 par groupe\n4\n230 Ko\n\n\ncartes-evenements.pdf\n18 cartes événement, en deux demi-paquets\n10\n500 Ko\n\n\ncartes-decideur.pdf\n7 cartes décideur\n4\n240 Ko\n\n\ncartes-produit.pdf\n15 cartes produit\n8\n300 Ko\n\n\ncartes-donnee.pdf\n20 cartes donnée\n10\n460 Ko\n\n\ncartes-traitement.pdf\n20 cartes traitement\n10\n510 Ko\n\n\ncartes-grains-de-sable.pdf\n12 cartes grain de sable\n3\n160 Ko\n\n\nfiche-persona.pdf\nLa fiche persona professionnel\n2\n210 Ko\n\n\nlivret-ressources.pdf\nLe livret de ressources : les règles en bref, les quatre sceaux, un lexique\n4\n290 Ko\n\n\nregles-et-deroule.pdf\nLes règles et le déroulé d’une séance\n8\n480 Ko\n\n\n\n\nLe ZIP contient les mêmes dix fichiers, avec un README qui indique l’auteur et la licence."
+  },
+  {
+    "objectID": "teaching/signal/fr/index.html#réutiliser-et-citer",
+    "href": "teaching/signal/fr/index.html#réutiliser-et-citer",
+    "title": "SIGNAL",
+    "section": "Réutiliser et citer",
+    "text": "Réutiliser et citer\nTout le kit est publié sous licence CC BY 4.0. Vous pouvez le réimprimer, le traduire et l’adapter, y compris à des fins commerciales, à condition de citer la source :\n\nMathieu, V. (2026). SIGNAL : de la perturbation à la décision [jeu sérieux]. AgroParisTech. CC BY 4.0. https://vlmathieu.github.io/teaching/signal/fr/\n\nSi vous y jouez avec vos étudiants, racontez-moi comment cela s’est passé : valentin.mathieu@agroparistech.fr.\n\nDernière mise à jour : 23 décembre 2026"
+  },
+  {
+    "objectID": "teaching/r-gis/fr/index.html",
+    "href": "teaching/r-gis/fr/index.html",
+    "title": "Rappels sur R et sur les SIG",
+    "section": "",
+    "text": "J’assure ces rappels dans la dominante Gestion forestière (GF, M2) à AgroParisTech Nancy, aux côtés de l’UE Gestion forestière en montagne et prévention des risques naturels. Les étudiants y revoient les bases de R, la pratique reproductible et le contrôle de version, puis l’analyse spatiale, et les mettent en œuvre sur des micro-projets qu’ils choisissent eux-mêmes, à partir de données forestières publiques.\nLe cours a été assuré en 2024 et reprend en 2027."
+  },
+  {
+    "objectID": "teaching/r-gis/fr/index.html#à-propos",
+    "href": "teaching/r-gis/fr/index.html#à-propos",
+    "title": "Rappels sur R et sur les SIG",
+    "section": "",
+    "text": "J’assure ces rappels dans la dominante Gestion forestière (GF, M2) à AgroParisTech Nancy, aux côtés de l’UE Gestion forestière en montagne et prévention des risques naturels. Les étudiants y revoient les bases de R, la pratique reproductible et le contrôle de version, puis l’analyse spatiale, et les mettent en œuvre sur des micro-projets qu’ils choisissent eux-mêmes, à partir de données forestières publiques.\nLe cours a été assuré en 2024 et reprend en 2027."
+  },
+  {
+    "objectID": "teaching/r-gis/fr/index.html#compétences",
+    "href": "teaching/r-gis/fr/index.html#compétences",
+    "title": "Rappels sur R et sur les SIG",
+    "section": "Compétences",
+    "text": "Compétences\n\nManipuler des données et écrire des fonctions réutilisables en R.\nRécupérer, traiter et cartographier des données spatiales.\nMener un projet en équipe avec git et GitHub."
+  },
+  {
+    "objectID": "teaching/r-gis/fr/index.html#projets",
+    "href": "teaching/r-gis/fr/index.html#projets",
+    "title": "Rappels sur R et sur les SIG",
+    "section": "Projets",
+    "text": "Projets\n\n\n\n    2024-2025\n    \n    \n    \n    \n        \n        Sujet 1 : Extraction de l'accroissement par essence à partir des placettes de l'inventaire forestier national, sur une zone tampon\n        \n        Sujet 2 : Exploration des données climatiques (DRIAS, Météo-France) pour cartographier le risque incendie\n        \n        Sujet 3 : Récupération automatique des enjeux patrimoniaux : monuments historiques, sites inscrits et classés\n        \n        Sujet 4 : Cartographie de l'exploitabilité à partir de la distance de débardage et de la pente\n        \n        Sujet 5 : Évaluation de la fréquentation d'un massif par le public\n        \n        Sujet 6 : Détection des cloisonnements d'un peuplement à partir de données LiDAR\n        \n    \n    \n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "teaching/r-gis/fr/index.html#évaluation",
+    "href": "teaching/r-gis/fr/index.html#évaluation",
+    "title": "Rappels sur R et sur les SIG",
+    "section": "Évaluation",
+    "text": "Évaluation\nUn projet de groupe sur un sujet proposé, qui donne lieu à une fonction R réutilisable, un rapport sur GitHub et une soutenance orale."
+  },
+  {
+    "objectID": "teaching/r-gis/fr/index.html#ressources",
+    "href": "teaching/r-gis/fr/index.html#ressources",
+    "title": "Rappels sur R et sur les SIG",
+    "section": "Ressources",
+    "text": "Ressources\nLes fiches du dépôt de cours.\n\nQuelques notions de base sur R\nIntroduction à la programmation fonctionnelle\nDépannage et comment trouver de l’aide\nBonnes pratiques dans l’utilisation de R pour l’analyse de données\nIntroduction à GitHub pour le contrôle de version\nScience des données spatiales avec R\n\n\nDernière mise à jour : 23 décembre 2026"
+  },
+  {
+    "objectID": "teaching/firs/index.html",
+    "href": "teaching/firs/index.html",
+    "title": "Forest Information and Resource Strategies",
+    "section": "",
+    "text": "Forests supply wood and energy, shelter biodiversity, and provide services our societies depend on. Climate change and health crises now make their future uncertain.\nFIRS trains engineers to work with that uncertainty: to produce reliable information on forests, to understand what is at stake, and to help design policies and strategies. I have headed the program since 2024, and the first cohort started in 2026."
+  },
+  {
+    "objectID": "teaching/firs/index.html#why-firs",
+    "href": "teaching/firs/index.html#why-firs",
+    "title": "Forest Information and Resource Strategies",
+    "section": "",
+    "text": "Forests supply wood and energy, shelter biodiversity, and provide services our societies depend on. Climate change and health crises now make their future uncertain.\nFIRS trains engineers to work with that uncertainty: to produce reliable information on forests, to understand what is at stake, and to help design policies and strategies. I have headed the program since 2024, and the first cohort started in 2026."
+  },
+  {
+    "objectID": "teaching/firs/index.html#a-year-in-three-moves",
+    "href": "teaching/firs/index.html#a-year-in-three-moves",
+    "title": "Forest Information and Resource Strategies",
+    "section": "A year in three moves",
+    "text": "A year in three moves\n\nUnits with a link are the ones I lead or co-lead.\n\n\nTo start\nA serious game that plays the whole chain, from a signal in the forest to a decision: SIGNAL.\n\n\n1. Inform\nWhat state are forests in, and where are they heading?\n\n\nUC 1.1 Survey sampling and inference for forest resources\nUC 1.2 Methods and trends in European forest inventory and monitoring\nUC 1.3 Forest monitoring by remote sensing\nUC 1.4 Geomatics and mapping technologies\nUC 1.5 Data analytics and storytelling\n Project 1\n\n\n\n\n2. Put in context\nWhat do we expect from forests, and where do these demands conflict?\n\n\nUC 2.1 Wood uses in a global bioeconomy perspective\nUC 2.2 Forest diversity: status, challenges and opportunities\nUC 2.3 Climate change and forests: impact, adaptation and mitigation\n Project 2\n\n\n\n\n3. Decide\nWhich policies and strategies, for forests and for the wood sector?\n\n\nUC 3.1 Strategy, stakeholders, law and incentives: the components of a forest policy and governance in France and Europe\nUC 3.2 International markets of wood\nUC 3.3 Modeling and model-assisted prospective for forests and forest sectors\n Project 3\n\n\n\n\nTo finish\nAbout 10 days on the road in Europe to meet professionals and institutions, then a six-month internship, from March to August."
+  },
+  {
+    "objectID": "teaching/firs/index.html#skills",
+    "href": "teaching/firs/index.html#skills",
+    "title": "Forest Information and Resource Strategies",
+    "section": "Skills",
+    "text": "Skills\n\nFrame complex forest problems and work out solutions, using real data and taking uncertainty into account.\nDesign an information system for a field or reporting situation, from data collection to reproducible results.\nUse remote sensing and geospatial technologies to analyze and monitor forests.\nCommunicate with forest data: reports, maps, dashboards, and stories suited to each audience.\nContribute to designing and assessing forest policies and strategies, on the basis of evidence."
+  },
+  {
+    "objectID": "teaching/firs/index.html#projects",
+    "href": "teaching/firs/index.html#projects",
+    "title": "Forest Information and Resource Strategies",
+    "section": "Projects",
+    "text": "Projects\nEach move ends with a project of at least two weeks, where students apply what they have just learned to a real question.\n\n\n\n    2026-2027\n    \n    \n    \n    Project 1\n    \n    \n        \n        Subject 1: Enriching and exploiting BD Forêt v3, notably with LiDAR HD dataClient: IGN\n        \n        Subject 2: Adapting forest and farm uses to water availabilityClient: JUNN national digital-twin program\n        \n        Subject 3: Simulating and preventing forest firesClient: JUNN national digital-twin program\n        \n    \n    \n    \n    Project 2\n    \n    \n        \n        Subject 1: Climate robustness of protected forest areas and relay optimizationClient: ONF\n        \n        Subject 2: Spatial prioritization of forest renewal and allocation of wood flowsClient: ONF\n        \n        Subject 3: Pre-diagnosis of a social landlord's tree assetsClient: La Forestière\n        \n    \n    \n\n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/firs/index.html#where-firs-leads",
+    "href": "teaching/firs/index.html#where-firs-leads",
+    "title": "Forest Information and Resource Strategies",
+    "section": "Where FIRS leads",
+    "text": "Where FIRS leads\nFIRS prepares you to work where technical expertise, data, and strategic decisions meet. Here are five professional roles you could take on. You can combine them, or move from one to another during your career.\n\nThe decoder\nForest data analyst\nWhat is really happening in our forests?\nYou make sense of complex data, from inventories and satellite images to economic statistics, so that others can decide.\nFor example: inventory officer in a national forest inventory, data analyst for national or European forest reporting, market analyst in the wood industry.\n\n\nThe architect\nForest policy and strategy officer\nWhat should we do, and with which tools?\nYou help draft, carry out, and assess public policies and strategies for sustainable forest management.\nFor example: forest policy officer in a ministry, a region, or a nature park, policy analyst in a European organization, certification officer.\n\n\nThe storyteller\nScience communication specialist\nHow do we make this clear to those who decide?\nYou turn scientific and technical analyses into clear, convincing messages for decision-makers, stakeholders, and the public.\nFor example: forest data consultant, awareness or advocacy officer in an environmental NGO, analyst in a data think tank.\n\n\nThe technologist\nRemote sensing and GIS engineer\nWhere is it changing, and how fast?\nYou develop and use digital tools to monitor forests and support planning.\nFor example: remote sensing specialist for forest inventories, GIS engineer in a geospatial company, forest data project manager.\n\n\nThe visionary\nForesight analyst\nWhat could forests look like in 2050, and how do we prepare?\nYou explore possible futures, anticipate disturbances, and look for solutions that help forests and the wood sector adapt.\nFor example: strategic planning officer in a forest agency, climate impact modeler, consultant in bioeconomy or carbon.\nSome of these roles also lead to research, starting with a PhD."
+  },
+  {
+    "objectID": "teaching/firs/index.html#join-firs",
+    "href": "teaching/firs/index.html#join-firs",
+    "title": "Forest Information and Resource Strategies",
+    "section": "Join FIRS",
+    "text": "Join FIRS\nThere are no formal prerequisites, but you need a B2 level in English. The institutional page explains how to apply. If you have a question, write to me.\n\nLast updated: 23 December 2026"
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/fr/index.html",
+    "href": "teaching/filiere-foret-bois/fr/index.html",
+    "title": "Filière Forêt-Bois et Commercialisation des Produits Forestiers",
+    "section": "",
+    "text": "J’assure la responsabilité de cette Unité d’Enseignement (UE) de deuxième année à AgroParisTech Nancy. Elle est enseignée en français.\nL’UE suit le bois le long de la filière : ses usages à travers le temps, les acteurs du secteur, la chaîne de valeur, le commerce international, et la commercialisation des bois en France comme à l’export. Elle comprend une conférence sur la gestion durable des forêts à l’international, un jeu de commerce, et une journée de visite d’industries, une scierie et un transformateur de feuillus.\nLes étudiants jouent à l’International Trade Game (Sloman, 2002), où chaque équipe représente un pays doté de ressources inégales.\nChaque groupe de deux à trois étudiants approfondit un enjeu de filière, en France ou à l’international, et rend un rapport de dix pages au maximum. Plusieurs sujets sont proposés, chacun accompagné de ses références de départ. Le rapport mobilise au minimum dix références académiques ou institutionnelles, dont cinq en anglais. Chaque groupe évalue ensuite, en deux pages, le rapport d’un autre groupe."
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/fr/index.html#à-propos",
+    "href": "teaching/filiere-foret-bois/fr/index.html#à-propos",
+    "title": "Filière Forêt-Bois et Commercialisation des Produits Forestiers",
+    "section": "",
+    "text": "J’assure la responsabilité de cette Unité d’Enseignement (UE) de deuxième année à AgroParisTech Nancy. Elle est enseignée en français.\nL’UE suit le bois le long de la filière : ses usages à travers le temps, les acteurs du secteur, la chaîne de valeur, le commerce international, et la commercialisation des bois en France comme à l’export. Elle comprend une conférence sur la gestion durable des forêts à l’international, un jeu de commerce, et une journée de visite d’industries, une scierie et un transformateur de feuillus.\nLes étudiants jouent à l’International Trade Game (Sloman, 2002), où chaque équipe représente un pays doté de ressources inégales.\nChaque groupe de deux à trois étudiants approfondit un enjeu de filière, en France ou à l’international, et rend un rapport de dix pages au maximum. Plusieurs sujets sont proposés, chacun accompagné de ses références de départ. Le rapport mobilise au minimum dix références académiques ou institutionnelles, dont cinq en anglais. Chaque groupe évalue ensuite, en deux pages, le rapport d’un autre groupe."
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/fr/index.html#compétences",
+    "href": "teaching/filiere-foret-bois/fr/index.html#compétences",
+    "title": "Filière Forêt-Bois et Commercialisation des Produits Forestiers",
+    "section": "Compétences",
+    "text": "Compétences\n\nSituer les acteurs et les étapes de la chaîne de valeur forêt-bois.\nMobiliser la littérature scientifique et institutionnelle pour analyser un enjeu de filière.\nComprendre les règles de rédaction d’un rapport et être capable de les appliquer.\nExaminer un rapport et évaluer sa conformité aux exigences en matière de reporting."
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/fr/index.html#programme",
+    "href": "teaching/filiere-foret-bois/fr/index.html#programme",
+    "title": "Filière Forêt-Bois et Commercialisation des Produits Forestiers",
+    "section": "Programme",
+    "text": "Programme\n\n\n\n    2026-2027\n    \n        \n        \n            21 sept.\n            \n                Introduction : l'usage du bois à travers le temps\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                     Diapositives\n                    \n                    \n                     PDF (5.4 MB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            28 sept.\n            \n                Les acteurs de la filière forêt-bois\n                \n                Marieke Blondet (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            19 oct.\n            \n                Filière et chaîne de valeur\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            10 nov.\n            \n                Commerce international du bois\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                    \n                     Diapositives (PDF, 10.3 MB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            12 nov.\n            \n                Gestion durable des forêts à l'international\n                \n                Maya Leroy (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            19 nov.\n            \n                Commercialisation des bois\n                \n                Olivier Sévéléder (ONF), Antoine Daclin (Forêt d'Ici)\n                \n                \n            \n        \n        \n        \n            5 janv.\n            \n                Commercialisation des bois à l'international\n                \n                Benoît Gommet (France Timber)\n                \n                \n            \n        \n        \n        \n            5 janv.\n            \n                Jeu de commerce\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                    \n                    \n                     Game\n                    \n                \n                \n            \n        \n        \n        \n            14 janv.\n            \n                Visites de scieries\n                \n                Siat Braun (Urmatt), Chêne de l'Est (Hambach)\n                \n                \n            \n        \n        \n    \n\n\n\n    2025-2026\n    \n        \n        \n            18 sept.\n            \n                Qualité et classement des bois ; exploitation et mobilisation forestière\n                \n                Maxence Arnould (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            12 nov.\n            \n                Commerce international du bois : introduction\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                    \n                     Diapositives (PDF, 9.9 MB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            18 nov.\n            \n                Conférence — Gestion durable des forêts à l'international\n                \n                Maya Leroy (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            21 nov.\n            \n                Commercialisation des bois\n                \n                Olivier Sévéléder (ONF), Antoine Daclin (Forêt d'Ici)\n                \n                \n            \n        \n        \n        \n            21 nov.\n            \n                Les acteurs de la filière forêt-bois\n                \n                Marieke Blondet (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            5 janv.\n            \n                Commerce international du bois : creuser les données de commerce\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                    \n                     Diapositives (PDF, 4.9 MB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            14 janv.\n            \n                Visites de scieries\n                \n                Siat Braun (Urmatt), Chêne de l'Est (Hambach)\n                \n                \n            \n        \n        \n        \n            16 janv.\n            \n                Jeu de commerce\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                    \n                    \n                     Game\n                    \n                \n                \n            \n        \n        \n    \n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/fr/index.html#projets",
+    "href": "teaching/filiere-foret-bois/fr/index.html#projets",
+    "title": "Filière Forêt-Bois et Commercialisation des Produits Forestiers",
+    "section": "Projets",
+    "text": "Projets\n\n\n\n    2026-2027\n    \n    \n    \n    \n        \n        Sujet 1 : La traçabilité des produits bois le long des chaînes de valeur : entre innovations technologiques et limites structurelles de filière\n        \n        Sujet 2 : Crises forestières (sanitaires, tempêtes, incendies, sécheresses) : impacts sur la filière forêt-bois et stratégies de réponse, de l'organisation collective à la gestion des marchés\n        \n        Sujet 3 : Déforestation : état des lieux, causes, et (non-)responsabilité occidentale\n        \n        Sujet 4 : Les forêts plantées : opportunités, challenges, controverses\n        \n        Sujet 5 : Essor du bois énergie : origine, enjeu, et controverses\n        \n        Sujet 6 : Les certifications forestières : enjeu, rôle, et (in)efficacité\n        \n        Sujet 7 : Filière forêt-bois et carbone : un équilibre entre séquestration, stockage, et substitution\n        \n        Sujet 8 : Les politiques de diligence raisonnée (EUTR/EUDR, Lacey Act, UKTR) : quels objectifs pour quels effets ?\n        \n        Sujet 9 : Le bois dans la construction : décarbonation du bâtiment, cadre réglementaire et capacité de la filière à répondre à la demande\n        \n        Sujet 10 : Compétitivité de l'industrie du sciage en Europe : structure, investissement, concentration\n        \n        Sujet 11 : Économie circulaire et usage en cascade du bois : hiérarchie des usages, recyclage, concurrence entre débouchés\n        \n        Sujet 12 : Guerres commerciales et produits bois : Chine, droits de douane, accords commerciaux, recomposition des flux\n        \n    \n    \n\n\n\n    2025-2026\n    \n    \n    \n    \n        \n        Sujet 1 : Règlement européen contre la déforestation et la dégradation des forêts : nouvelle ambition environnementale, implémentation complexe et discorde\n        \n        Sujet 2 : Lutte contre le commerce illégal de produits bois : un problème ouvert, plusieurs enjeux, plusieurs outils\n        \n        Sujet 3 : La traçabilité des produits bois le long des chaînes de valeur : entre innovations technologiques et limites structurelles de filière\n        \n        Sujet 4 : Gestion de crise sanitaire temporaire et/ou permanente en forêt : impacts négatifs sur la filière forêt-bois et réponses organisationnelles\n        \n        Sujet 5 : Déforestation : état des lieux, causes, et (non-)responsabilité occidentale\n        \n        Sujet 6 : Durabilité de la filière forêt-bois européenne : entre réalité et fiction\n        \n        Sujet 7 : La place des produits forestiers non ligneux dans une bioéconomie basée sur les ressources forestières\n        \n        Sujet 8 : Les forêts plantées : opportunités, challenges, controverses\n        \n        Sujet 9 : Essor du bois énergie : origine, enjeu, et controverses\n        \n        Sujet 10 : Les certifications forestières : enjeu, rôle, et (in)efficacité\n        \n        Sujet 11 : Filière forêt-bois et carbone : un équilibre entre séquestration, stockage, et substitution\n        \n    \n    \n\n\n\n    2024-2025\n    \n    \n    \n    \n        \n        Sujet 1 : Règlement européen contre la déforestation et la dégradation des forêts : quels enjeux, quelles conséquences ?\n        \n        Sujet 2 : Commerce illégal de produits bois : quels enjeux, quelles réponses ?\n        \n        Sujet 3 : Quelle fiabilité des données du commerce international ? Une analyse critique des données de commerce bilatéral\n        \n        Sujet 4 : La mobilisation des bois face aux nouveaux défis\n        \n        Sujet 5 : La transformation des bois dépérissants\n        \n        Sujet 6 : L'évolution du métier des entrepreneurs de travaux forestiers\n        \n    \n    \n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/fr/index.html#évaluation",
+    "href": "teaching/filiere-foret-bois/fr/index.html#évaluation",
+    "title": "Filière Forêt-Bois et Commercialisation des Produits Forestiers",
+    "section": "Évaluation",
+    "text": "Évaluation\nUn rapport de groupe sur un enjeu de la filière forêt-bois, appuyé sur la littérature scientifique et institutionnelle, et l’évaluation par les pairs du rapport d’un autre groupe."
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/fr/index.html#ressources",
+    "href": "teaching/filiere-foret-bois/fr/index.html#ressources",
+    "title": "Filière Forêt-Bois et Commercialisation des Produits Forestiers",
+    "section": "Ressources",
+    "text": "Ressources\n\nSloman, J. (2002). The International Trade Game. The Economics Network. https://doi.org/10.53593/n141a\n\n\nDernière mise à jour : 23 décembre 2026"
+  },
+  {
+    "objectID": "teaching/aetpf-project/fr/index.html",
+    "href": "teaching/aetpf-project/fr/index.html",
+    "title": "Projet filière forêt-bois",
+    "section": "",
+    "text": "L’UE 901 est le projet de groupe du parcours Forêt-Bois du master AETPF, porté conjointement par l’Université de Lorraine et AgroParisTech. Chaque année, les étudiants vont à la rencontre des acteurs de la filière forêt-bois et mènent des entretiens semi-directifs sur une question d’actualité.\nJe co-encadre ce projet chaque année depuis 2022-2023, sauf en 2023-2024."
+  },
+  {
+    "objectID": "teaching/aetpf-project/fr/index.html#à-propos",
+    "href": "teaching/aetpf-project/fr/index.html#à-propos",
+    "title": "Projet filière forêt-bois",
+    "section": "",
+    "text": "L’UE 901 est le projet de groupe du parcours Forêt-Bois du master AETPF, porté conjointement par l’Université de Lorraine et AgroParisTech. Chaque année, les étudiants vont à la rencontre des acteurs de la filière forêt-bois et mènent des entretiens semi-directifs sur une question d’actualité.\nJe co-encadre ce projet chaque année depuis 2022-2023, sauf en 2023-2024."
+  },
+  {
+    "objectID": "teaching/aetpf-project/fr/index.html#compétences",
+    "href": "teaching/aetpf-project/fr/index.html#compétences",
+    "title": "Projet filière forêt-bois",
+    "section": "Compétences",
+    "text": "Compétences\n\nPréparer et conduire des entretiens semi-directifs avec des acteurs de la filière.\nAnalyser et croiser les points de vue recueillis.\nReplacer une question d’actualité dans le fonctionnement de la filière."
+  },
+  {
+    "objectID": "teaching/aetpf-project/fr/index.html#projets",
+    "href": "teaching/aetpf-project/fr/index.html#projets",
+    "title": "Projet filière forêt-bois",
+    "section": "Projets",
+    "text": "Projets\n\n\n\n    2026-2027\n    \n    \n    \n    \n        \n        Sujet : Comparaison de la résilience des processus des chaînes de valeur forêt-bois en Allemagne et en France à l'aide d'un modèle de maturité\n        \n    \n    \n\n\n\n    2025-2026\n    \n    \n    \n    \n        \n        Sujet : Impacts des dépérissements sur le fonctionnement de la filière forêt-bois\n        \n    \n    \n\n\n\n    2024-2025\n    \n    \n    \n    \n        \n        Sujet : Les acteurs de la filière forêt-bois et la traçabilité : étude qualitative de deux régions forestières historiques (Grand Est et Bade-Wurtemberg)\n        \n    \n    \n\n\n\n    2022-2023\n    \n    \n    \n    \n        \n        Sujet : La nouvelle stratégie forestière de l'Union européenne 2030 : intentions et conséquences en France et en Allemagne\n        \n    \n    \n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "teaching/aetpf-project/fr/index.html#évaluation",
+    "href": "teaching/aetpf-project/fr/index.html#évaluation",
+    "title": "Projet filière forêt-bois",
+    "section": "Évaluation",
+    "text": "Évaluation\nChaque groupe rend un rapport sur la question traitée, construit à partir de ses entretiens et d’une restitution bibliographique annotée. Les étudiants soutiennent leur travail devant les acteurs de la filière forêt-bois."
+  },
+  {
+    "objectID": "teaching/aetpf-project/fr/index.html#travaux-liés",
+    "href": "teaching/aetpf-project/fr/index.html#travaux-liés",
+    "title": "Projet filière forêt-bois",
+    "section": "Travaux liés",
+    "text": "Travaux liés\n\nAsal, A., Defranould, C., Gautier, V., Glineur, A., Hamadou, M., Dietz, H.-U., Ginet, C., Ferry, M., Longuetaud, F., Mathieu, V., & Wernsdörfer, H. (sous presse). Les acteurs de la filière forêt-bois face à la traçabilité : entre exigences et réalité du terrain (Grand Est et Bade-Wurtemberg)\n\n\nDernière mise à jour : 24 décembre 2026"
+  },
+  {
+    "objectID": "research/working-papers/mathieu_shanafelt_2026/index.html",
+    "href": "research/working-papers/mathieu_shanafelt_2026/index.html",
+    "title": "Concentration and polarization of the international roundwood trade: A network analysis",
+    "section": "",
+    "text": "The international trade in wood products is an increasingly complex, interconnected component of the global economy, shaped by environmental, geopolitical, competitive, and macroeconomic forces. While the literature offers comprehensive studies of the international timber trade, few examine the structure of the trade network itself, leaving its evolution poorly understood. To address this gap, we model global roundwood trade as a network of country-to-country flows from 1996 to 2023, assessing its structure and evolution. We compare it against sawnwood and wood-based panel networks to detect movements up the value chain. In the roundwood trade network, economic crises, the COVID-19 pandemic, trade disputes, and ecological disasters register only as short-term perturbations, never as structural breaks. Over the long term, however, the network grew more interconnected and more polarized around a single demand hub, China, through which 71% of total roundwood trade value flowed by 2021. This concentration is demand-side rather than supply-side: a fragmented export market, from which Russia has withdrawn, set against demand centered on China. Dependence on a single buyer concentrates the network’s exposure. China’s contribution has fallen since 2021, amid geopolitical disruptions, domestic self-sufficiency policies, and structural economic shifts. The retreat reflects a broad contraction in its import demand, not a move up the value chain: its roundwood and downstream product imports fell together. These findings point to an emerging post-China era, in which exporters such as New Zealand face pressure to diversify markets and move up the value chain.\nKeywords: Globalization, Forest products trade, Network theory, Structural stability, Market concentration, Forest policy"
+  },
+  {
+    "objectID": "research/working-papers/mathieu_shanafelt_2026/index.html#abstract",
+    "href": "research/working-papers/mathieu_shanafelt_2026/index.html#abstract",
+    "title": "Concentration and polarization of the international roundwood trade: A network analysis",
+    "section": "",
+    "text": "The international trade in wood products is an increasingly complex, interconnected component of the global economy, shaped by environmental, geopolitical, competitive, and macroeconomic forces. While the literature offers comprehensive studies of the international timber trade, few examine the structure of the trade network itself, leaving its evolution poorly understood. To address this gap, we model global roundwood trade as a network of country-to-country flows from 1996 to 2023, assessing its structure and evolution. We compare it against sawnwood and wood-based panel networks to detect movements up the value chain. In the roundwood trade network, economic crises, the COVID-19 pandemic, trade disputes, and ecological disasters register only as short-term perturbations, never as structural breaks. Over the long term, however, the network grew more interconnected and more polarized around a single demand hub, China, through which 71% of total roundwood trade value flowed by 2021. This concentration is demand-side rather than supply-side: a fragmented export market, from which Russia has withdrawn, set against demand centered on China. Dependence on a single buyer concentrates the network’s exposure. China’s contribution has fallen since 2021, amid geopolitical disruptions, domestic self-sufficiency policies, and structural economic shifts. The retreat reflects a broad contraction in its import demand, not a move up the value chain: its roundwood and downstream product imports fell together. These findings point to an emerging post-China era, in which exporters such as New Zealand face pressure to diversify markets and move up the value chain.\nKeywords: Globalization, Forest products trade, Network theory, Structural stability, Market concentration, Forest policy"
+  },
+  {
+    "objectID": "research/working-papers/mathieu_shanafelt_2026/index.html#related-teaching",
+    "href": "research/working-papers/mathieu_shanafelt_2026/index.html#related-teaching",
+    "title": "Concentration and polarization of the international roundwood trade: A network analysis",
+    "section": "Related teaching",
+    "text": "Related teaching\n\nInternational markets of wood (UC 3.2)"
+  },
+  {
+    "objectID": "research/working-papers/mathieu_shanafelt_2026/index.html#citation",
+    "href": "research/working-papers/mathieu_shanafelt_2026/index.html#citation",
+    "title": "Concentration and polarization of the international roundwood trade: A network analysis",
+    "section": "Citation",
+    "text": "Citation\n@unpublished{mathieu_shanafelt_2026,\n  title = {{Concentration and Polarization of the International Roundwood Trade: A Network Analysis}},\n  author = {Mathieu, Valentin and Shanafelt, David W.},\n  url = {https://hal.science/hal-05743921},\n  note = {working paper or preprint},\n  pages = {44 p.},\n  year = {2026},\n  month = dec,\n  keywords = {Globalization; Forest products trade; Network theory; Structural stability; Market concentration; Forest policy}\n}"
+  },
+  {
+    "objectID": "research/working-papers/asal_etal_2026/index.html",
+    "href": "research/working-papers/asal_etal_2026/index.html",
+    "title": "Les acteurs de la filière forêt-bois face à la traçabilité : entre exigences et réalité du terrain (Grand Est et Bade-Wurtemberg)",
+    "section": "",
+    "text": "La traçabilité du bois s’impose comme un enjeu majeur. Cette étude qualitative analyse la faisabilité et les perceptions d’une traçabilité renforcée auprès d’acteurs de la filière forêt-bois du Grand Est et du Bade-Wurtemberg. Elle révèle de fortes inquiétudes : bouleversement des pratiques pour se conformer aux futures réglementations, surcoûts difficiles à assumer et à répercuter sur les consommateurs. Les acteurs y voient néanmoins des opportunités : structuration de la filière, modernisation, lutte contre le commerce illégal. Le principal point de blocage structurel est la première transformation. La mise en œuvre d’une traçabilité renforcée nécessitera d’aligner exigences réglementaires et réalités de terrain.\n\nKeywords: Filière forêt-bois, Traçabilité, Entretien semi-directif, RDUE, Label Transformation U.E."
+  },
+  {
+    "objectID": "research/working-papers/asal_etal_2026/index.html#abstract",
+    "href": "research/working-papers/asal_etal_2026/index.html#abstract",
+    "title": "Les acteurs de la filière forêt-bois face à la traçabilité : entre exigences et réalité du terrain (Grand Est et Bade-Wurtemberg)",
+    "section": "",
+    "text": "La traçabilité du bois s’impose comme un enjeu majeur. Cette étude qualitative analyse la faisabilité et les perceptions d’une traçabilité renforcée auprès d’acteurs de la filière forêt-bois du Grand Est et du Bade-Wurtemberg. Elle révèle de fortes inquiétudes : bouleversement des pratiques pour se conformer aux futures réglementations, surcoûts difficiles à assumer et à répercuter sur les consommateurs. Les acteurs y voient néanmoins des opportunités : structuration de la filière, modernisation, lutte contre le commerce illégal. Le principal point de blocage structurel est la première transformation. La mise en œuvre d’une traçabilité renforcée nécessitera d’aligner exigences réglementaires et réalités de terrain.\n\nKeywords: Filière forêt-bois, Traçabilité, Entretien semi-directif, RDUE, Label Transformation U.E."
+  },
+  {
+    "objectID": "research/working-papers/asal_etal_2026/index.html#related-teaching",
+    "href": "research/working-papers/asal_etal_2026/index.html#related-teaching",
+    "title": "Les acteurs de la filière forêt-bois face à la traçabilité : entre exigences et réalité du terrain (Grand Est et Bade-Wurtemberg)",
+    "section": "Related teaching",
+    "text": "Related teaching\n\nForest-wood sector student project"
+  },
+  {
+    "objectID": "research/working-papers/asal_etal_2026/index.html#citation",
+    "href": "research/working-papers/asal_etal_2026/index.html#citation",
+    "title": "Les acteurs de la filière forêt-bois face à la traçabilité : entre exigences et réalité du terrain (Grand Est et Bade-Wurtemberg)",
+    "section": "Citation",
+    "text": "Citation\n@article{asal_etal_2026,\n  title = {{Les acteurs de la fili{\\`e}re for{\\^e}t-bois face {\\`a} la tra{\\c{c}}abilit{\\'e}~: entre exigences et r{\\'e}alit{\\'e} du terrain (Grand Est et Bade-Wurtemberg)}},\n  author = {Asal, Amandine and Defranould, Clara and Gautier, Violette and Glineur, Agathe and Hamadou, Ma{\\\"e}lys and Dietz, Hans-Ulrich and Ginet, Christophe and Ferry, Maylis and Longuetaud, Fleur and Mathieu, Valentin and Wernsd{\\\"o}rfer, Holger},\n  journal = {Revue foresti{\\`e}re fran{\\c{c}}aise},\n  year = {2026},\n  month = dec,\n  note = {Accepted, in press},\n  keywords = {Fili{\\`e}re for{\\^e}t-bois ; Tra{\\c{c}}abilit{\\'e} ; Entretien semi-directif ; RDUE ; Label Transformation U.E.}\n}"
+  },
+  {
+    "objectID": "research/reports/mathieu-hal-04920115/index.html",
+    "href": "research/reports/mathieu-hal-04920115/index.html",
+    "title": "Hy-C-Green project: Evaluation of the economic and environmental impacts of the implementation of a forest biorefinery in the Grand Est region",
+    "section": "",
+    "text": "This report assesses five scenarios for setting up a forest biorefinery in the Grand Est region of France. The scenarios are compared on six criteria drawn from the literature and from real cases. Two of them are studied with spatial data: competition with existing forest-wood companies, and pressure on the forest resource. The analysis combines a study of how these companies cluster in space with a model of the probability that a tree is harvested. The result is a tool to support discussion, produced at an early stage of the Hy-C-Green project, before the site and the process were chosen.\nKeywords: Decision support tools, Spatial analysis, Biorefinery, Hydrogen"
+  },
+  {
+    "objectID": "research/reports/mathieu-hal-04920115/index.html#abstract",
+    "href": "research/reports/mathieu-hal-04920115/index.html#abstract",
+    "title": "Hy-C-Green project: Evaluation of the economic and environmental impacts of the implementation of a forest biorefinery in the Grand Est region",
+    "section": "",
+    "text": "This report assesses five scenarios for setting up a forest biorefinery in the Grand Est region of France. The scenarios are compared on six criteria drawn from the literature and from real cases. Two of them are studied with spatial data: competition with existing forest-wood companies, and pressure on the forest resource. The analysis combines a study of how these companies cluster in space with a model of the probability that a tree is harvested. The result is a tool to support discussion, produced at an early stage of the Hy-C-Green project, before the site and the process were chosen.\nKeywords: Decision support tools, Spatial analysis, Biorefinery, Hydrogen"
+  },
+  {
+    "objectID": "research/reports/mathieu-hal-04920115/index.html#citation",
+    "href": "research/reports/mathieu-hal-04920115/index.html#citation",
+    "title": "Hy-C-Green project: Evaluation of the economic and environmental impacts of the implementation of a forest biorefinery in the Grand Est region",
+    "section": "Citation",
+    "text": "Citation\n@techreport{mathieu-hal-04920115,\n  title = {{Hy-C-Green project: Evaluation of the economic and environmental impacts of the implementation of a forest biorefinery in the Grand Est region, Project report}},\n  author = {Mathieu, Valentin},\n  url = {https://hal.science/hal-04920115},\n  pages = {77 p.},\n  institution = {{INRA}},\n  year = {2020},\n  keywords = {Decision support tools ; Spatial analysis ; Biorefinery ; Hydrogen}\n}"
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research looks at how wood products travel at different scales and lies at the crossroads of forest economics, international economics, and economic geography. I use applied mathematics and data science alongside GIS and large-scale datasets (FAOSTAT, UN Comtrade, BACI) to study the structure and dynamics of the forest-wood sector, with a focus on trade and the forest-based bioeconomy."
+  },
+  {
+    "objectID": "research/index.html#articles",
+    "href": "research/index.html#articles",
+    "title": "Research",
+    "section": "Articles",
+    "text": "Articles\n\n\n\n\n    \n        \n        \n        \n        \n        \n            \n                \n                Mathieu, V., & Nedoncelle, C. (2027). Indiscriminate barriers: The trade effects of due diligence policies in global timber markets. Ecological Economics, 251, 109184.https://doi.org/10.1016/j.ecolecon.2026.109184\n            \n\n            \n            \n            \n            \n                \n                    \n                            International trade\n                        \n                    \n                    \n                            Forest policy\n                        \n                    \n                    \n                            Gravity model\n                        \n                    \n            \n            \n\n            \n            \n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Preprint\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Published version\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             HAL\n                        \n                    \n                    \n                \n            \n        \n        \n        \n        \n        \n        \n        \n            \n                \n                Delacote, P., Mathieu, V., & Montagné-Huck, C. (2023). Panorama des recherches sur la forêt et le bois du département EcoSocio INRAE. INRAE Sciences Sociales, 2023, 1–4.https://doi.org/10.22004/ag.econ.336034\n            \n\n            \n            \n            \n            \n                \n                    \n                            Forest policy\n                        \n                    \n                    \n                            Bioeconomy\n                        \n                    \n                    \n                            Research\n                        \n                    \n            \n            \n\n            \n            \n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Full text\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Published version\n                        \n                    \n                    \n                \n            \n        \n        \n        \n        \n        \n        \n        \n            \n                \n                Mathieu, V., & Roda, J.-M. (2023). A meta-analysis on wood trade flow modeling concepts. Forest Policy and Economics, 149, 102930.https://doi.org/10.1016/j.forpol.2023.102930\n            \n\n            \n            \n            \n            \n                \n                    \n                            International trade\n                        \n                    \n                    \n                            Forest sector\n                        \n                    \n                    \n                            Modeling\n                        \n                    \n                    \n                            Meta-analysis\n                        \n                    \n                    \n                            Review\n                        \n                    \n            \n            \n\n            \n            \n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Full text\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Published version\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             HAL\n                        \n                    \n                    \n                \n            \n        \n        \n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/index.html#working-papers",
+    "href": "research/index.html#working-papers",
+    "title": "Research",
+    "section": "Working papers",
+    "text": "Working papers\n\n\n\n\n    \n        \n        \n        \n        \n        \n            \n                \n                 Accepted\n                \n                Asal, A., Defranould, C., Gautier, V., Glineur, A., Hamadou, M., Dietz, H.-U., Ginet, C., Ferry, M., Longuetaud, F., Mathieu, V., & Wernsdörfer, H. (in press). Les acteurs de la filière forêt-bois face à la traçabilité : entre exigences et réalité du terrain (Grand Est et Bade-Wurtemberg). Revue forestière française.\n            \n\n            \n            \n            \n            \n                \n                    \n                            Forest sector\n                        \n                    \n                    \n                            Forest policy\n                        \n                    \n                    \n                            Traceability\n                        \n                    \n                    \n                            Interviews\n                        \n                    \n            \n            \n\n            \n            \n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Preprint\n                        \n                    \n                    \n                \n            \n        \n        \n        \n        \n        \n        \n        \n            \n                \n                 Under review\n                \n                Mathieu, V., & Shanafelt, D. W. (2026). Concentration and polarization of the international roundwood trade: A network analysis.\n            \n\n            \n            \n            \n            \n                \n                    \n                            International trade\n                        \n                    \n                    \n                            Forest policy\n                        \n                    \n                    \n                            Network analysis\n                        \n                    \n            \n            \n\n            \n            \n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Preprint\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             HAL\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Code\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Data\n                        \n                    \n                    \n                \n            \n        \n        \n        \n        \n        \n        \n        \n            \n                \n                 Writing\n                \n                Fristo, N., Mathieu, V., & Salzet, G. (2026). Economic development potential of cable versus ground-based timber harvesting in France: A spatial and prospective assessment [Manuscript in preparation].\n            \n\n            \n            \n            \n            \n                \n                    \n                            Forest operations\n                        \n                    \n                    \n                            Forest economics\n                        \n                    \n                    \n                            Bayesian modeling\n                        \n                    \n                    \n                            Spatial analysis\n                        \n                    \n            \n            \n\n            \n            \n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                \n            \n        \n        \n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/index.html#reports",
+    "href": "research/index.html#reports",
+    "title": "Research",
+    "section": "Reports",
+    "text": "Reports\n\n\n\n\n    \n        \n        \n        \n        \n        \n            \n                \n                Mathieu, V. (2020). Hy-C-Green project: Evaluation of the economic and environmental impacts of the implementation of a forest biorefinery in the Grand Est region. INRA.\n            \n\n            \n            \n            \n            \n                \n                    \n                            Bioeconomy\n                        \n                    \n                    \n                            Forest sector\n                        \n                    \n                    \n                            Spatial analysis\n                        \n                    \n            \n            \n\n            \n            \n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Full text\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             HAL\n                        \n                    \n                    \n                \n            \n        \n        \n        \n        \n        \n        \n        \n            \n                \n                Mathieu, V. (2019). Forest sector modeling: A critical analysis from the perspective of the notions of space, place, and scale [Master’s thesis, AgroParisTech].\n            \n\n            \n            \n            \n            \n                \n                    \n                            International trade\n                        \n                    \n                    \n                            Economic geography\n                        \n                    \n                    \n                            Forest sector\n                        \n                    \n                    \n                            Modeling\n                        \n                    \n            \n            \n\n            \n            \n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Full text\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             HAL\n                        \n                    \n                    \n                \n            \n        \n        \n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/index.html#thesis",
+    "href": "research/index.html#thesis",
+    "title": "Research",
+    "section": "Thesis",
+    "text": "Thesis\n\n\n\n\n    \n        \n        \n        \n        \n        \n            \n                \n                Mathieu, V. (2023). Wood, cities, and trade: An economic analysis of the global urban demand for wood products and the dynamics of international wood trade [Doctoral dissertation, Université de Lorraine].\n            \n\n            \n            \n            \n            \n                \n                    \n                            International trade\n                        \n                    \n                    \n                            Urbanization\n                        \n                    \n                    \n                            Meta-analysis\n                        \n                    \n                    \n                            Spatial analysis\n                        \n                    \n                    \n                            Network analysis\n                        \n                    \n            \n            \n\n            \n            \n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Full text\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             HAL\n                        \n                    \n                    \n                    \n                        \n                        \n                        \n                             Video\n                        \n                    \n                    \n                \n            \n        \n        \n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/articles/mathieu2023meta/index.html",
+    "href": "research/articles/mathieu2023meta/index.html",
+    "title": "A meta-analysis on wood trade flow modeling concepts",
+    "section": "",
+    "text": "Papers on forests and forest products often address sustainability and climate change issues. Wood trade flow models study production and exchanges of wood products in order to better understand and analyze these issues. To date, there has not been a complete overview of these models’ objectives, or of the wood trade flow factors they use. We expect wood trade flow models with different objectives to rely on a wide diversity of factors. We performed a meta-analysis on 499 publications about wood trade flow modeling, published between 1972 and 2022 and recorded in the Scopus database. We found that three groups of model objectives constitute most of the literature: understanding trade mechanisms (5% of the literature), forecasting trends (9%), and policy analysis (99%). There is a degree of overlap between these categories, as 14% of the literature uses wood trade flow models for at least two of the latter objectives. Within the category of models exploring or simulating policies, about 37% of papers address major economic disruption issues, 40% concern environmental issues, while 49% relate to energy, welfare or trade policies. Altogether, these models use a narrow set of four categories of factors: price factors (6% of the literature), the interdependency of production factors (11%), policy factors (15%), and stock and trade quantity factors (49%), neglecting other possible factors. This study provides the first comprehensive overview and categorization of the models’ objectives in relation to their factors. Most importantly, the literature rarely uses certain factors that are considered in other commodities or economic sectors. In particular, the central role of urban dynamics in shaping material trade flows remains unexplored overall by wood trade flow modeling. Compared to the perception of what the driving forces of the forest sector economics have been in recent decades, new issues that have risen require the integration of new categories of factors.\nKeywords: Sustainability, Forest products, Modeling, Trade flow, Urbanization"
+  },
+  {
+    "objectID": "research/articles/mathieu2023meta/index.html#abstract",
+    "href": "research/articles/mathieu2023meta/index.html#abstract",
+    "title": "A meta-analysis on wood trade flow modeling concepts",
+    "section": "",
+    "text": "Papers on forests and forest products often address sustainability and climate change issues. Wood trade flow models study production and exchanges of wood products in order to better understand and analyze these issues. To date, there has not been a complete overview of these models’ objectives, or of the wood trade flow factors they use. We expect wood trade flow models with different objectives to rely on a wide diversity of factors. We performed a meta-analysis on 499 publications about wood trade flow modeling, published between 1972 and 2022 and recorded in the Scopus database. We found that three groups of model objectives constitute most of the literature: understanding trade mechanisms (5% of the literature), forecasting trends (9%), and policy analysis (99%). There is a degree of overlap between these categories, as 14% of the literature uses wood trade flow models for at least two of the latter objectives. Within the category of models exploring or simulating policies, about 37% of papers address major economic disruption issues, 40% concern environmental issues, while 49% relate to energy, welfare or trade policies. Altogether, these models use a narrow set of four categories of factors: price factors (6% of the literature), the interdependency of production factors (11%), policy factors (15%), and stock and trade quantity factors (49%), neglecting other possible factors. This study provides the first comprehensive overview and categorization of the models’ objectives in relation to their factors. Most importantly, the literature rarely uses certain factors that are considered in other commodities or economic sectors. In particular, the central role of urban dynamics in shaping material trade flows remains unexplored overall by wood trade flow modeling. Compared to the perception of what the driving forces of the forest sector economics have been in recent decades, new issues that have risen require the integration of new categories of factors.\nKeywords: Sustainability, Forest products, Modeling, Trade flow, Urbanization"
+  },
+  {
+    "objectID": "research/articles/mathieu2023meta/index.html#related-teaching",
+    "href": "research/articles/mathieu2023meta/index.html#related-teaching",
+    "title": "A meta-analysis on wood trade flow modeling concepts",
+    "section": "Related teaching",
+    "text": "Related teaching\n\nModeling and model-assisted prospective for forests and forest sectors (UC 3.3)"
+  },
+  {
+    "objectID": "research/articles/mathieu2023meta/index.html#citation",
+    "href": "research/articles/mathieu2023meta/index.html#citation",
+    "title": "A meta-analysis on wood trade flow modeling concepts",
+    "section": "Citation",
+    "text": "Citation\n@article{mathieu2023meta,\n  title = {A meta-analysis on wood trade flow modeling concepts},\n  author = {Mathieu, Valentin and Roda, Jean-Marc},\n  journal = {Forest Policy and Economics},\n  volume = {149},\n  pages = {102930},\n  year = {2023},\n  month = apr,\n  publisher = {Elsevier},\n  doi = {10.1016/j.forpol.2023.102930},\n  url = {https://www.sciencedirect.com/science/article/pii/S1389934123000254}\n}"
+  },
+  {
+    "objectID": "repositories/index.html",
+    "href": "repositories/index.html",
+    "title": "Repositories",
+    "section": "",
+    "text": "The code, data workflows, and course materials I share on GitHub."
+  },
+  {
+    "objectID": "repositories/index.html#research",
+    "href": "repositories/index.html#research",
+    "title": "Repositories",
+    "section": "Research",
+    "text": "Research\n\n\n\n    \n    \n    \n        \n        \n            Trade network analysis\n        \n        \n        R and Python | MIT license\n        \n        \n        The code, input data, and reproducible workflow behind our paper on the international timber trade, seen as a network of flows between countries from 1996 to 2023.\n        \n        \n        \n            \n            \n                \n                     Repository\n                \n            \n            \n            \n                \n                     Related page\n                \n            \n            \n            \n                \n                     Preprint\n                \n            \n            \n        \n        \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "repositories/index.html#teaching",
+    "href": "repositories/index.html#teaching",
+    "title": "Repositories",
+    "section": "Teaching",
+    "text": "Teaching\n\n\n\n    \n    \n    \n        \n        \n            Modeling course (UC 3.3)\n        \n        \n        R and Python | Code: MIT license | Documents: CC BY 4.0\n        \n        \n        The slides, labs, datasets, and reference sheets of the FIRS modeling course, taught with Antonello Lobianco.\n        \n        \n        \n            \n            \n                \n                     Repository\n                \n            \n            \n            \n                \n                     Related page\n                \n            \n            \n        \n        \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "repositories/index.html#tools",
+    "href": "repositories/index.html#tools",
+    "title": "Repositories",
+    "section": "Tools",
+    "text": "Tools\n\n\n\n    \n    \n    \n        \n        \n            Timber trade flows\n        \n        \n        JavaScript, Python, and HTML | MIT license\n        \n        \n        An animated world map of the trade in roundwood, sawnwood, and wood-based panels, built from UN Comtrade data.\n        \n        \n        \n            \n            \n                \n                     Repository\n                \n            \n            \n            \n                \n                     Project website\n                \n            \n            \n        \n        \n    \n    \n    \n    \n        \n        \n            Data fetch\n        \n        \n        Python | MIT license\n        \n        \n        A workflow for dated, traceable, and reproducible data downloads. Each file comes with a record of what was requested and which version of the data was served. It currently covers UN Comtrade.\n        \n        \n        \n            \n            \n                \n                     Repository\n                \n            \n            \n        \n        \n    \n    \n\nNo matching items\n\n\nMore on my GitHub profile."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "The research and teaching projects I currently work on."
+  },
+  {
+    "objectID": "projects/index.html#research",
+    "href": "projects/index.html#research",
+    "title": "Projects",
+    "section": "Research",
+    "text": "Research\n\n\n\n\n    \n        \n            \n                \n                    \n                \n                \n                    \n                        BACC-ON-TRACC\n                        \n                        Ongoing\n                        \n                    \n\n                    \n                    \n                        \n                        \n                            \n                        \n                        \n                        \n                        \n                        ADEME · 2026–2029 · Lead of task 1.4\n                    \n\n                    \n                    Where does the wood go, and what happens when the system is hit by a shock?\n                    \n\n                    \n                    \n                    \n                    \n                    \n                    \n                        \n                        \n                                Bioeconomy\n                            \n                        \n                        \n                                Forest sector\n                            \n                        \n                        \n                                Shocks\n                            \n                        \n                        \n                                Spatial analysis\n                            \n                        \n                        \n                                Economic circuit theory\n                            \n                        \n                    \n                    \n                    \n\n                \n            \n\n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                \n            \n        \n        \n        \n            \n                \n                    \n                \n                \n                    \n                        Scable-dev\n                        \n                        Ongoing\n                        \n                    \n\n                    \n                    \n                        \n                        \n                            \n                        \n                        \n                        \n                        \n                        ADEME · 2025–2027 · Lead of work package 2\n                    \n\n                    \n                    What would it take to move timber by air rather than over the ground?\n                    \n\n                    \n                    \n                    \n                    \n                    \n                    \n                        \n                        \n                                Forest operations\n                            \n                        \n                        \n                                Forest economics\n                            \n                        \n                        \n                                Spatial analysis\n                            \n                        \n                        \n                                Forest sector modeling\n                            \n                        \n                    \n                    \n                    \n\n                \n            \n\n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                \n            \n        \n        \n        \n            \n                \n                    \n                \n                \n                    \n                        DOMINOS\n                        \n                        Ongoing\n                        \n                    \n\n                    \n                    \n                        \n                        \n                            \n                        \n                        \n                        \n                        \n                        ADEME · 2023–2027 · Lead of work package 3\n                    \n\n                    \n                    Can the bioeconomy grow without leaving local people behind?\n                    \n\n                    \n                    \n                    \n                    \n                    \n                    \n                        \n                        \n                                Bioeconomy\n                            \n                        \n                        \n                                Forest sector\n                            \n                        \n                        \n                                Surveys\n                            \n                        \n                        \n                                Structural equation modeling\n                            \n                        \n                    \n                    \n                    \n\n                \n            \n\n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                    \n                        \n                             Project website\n                        \n                    \n                    \n                \n            \n        \n        \n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/index.html#teaching",
+    "href": "projects/index.html#teaching",
+    "title": "Projects",
+    "section": "Teaching",
+    "text": "Teaching\n\n\n\n\n    \n        \n            \n                \n                    \n                \n                \n                    \n                        A2ForBois\n                        \n                        Ongoing\n                        \n                    \n\n                    \n                    \n                        \n                        \n                            \n                        \n                        \n                        \n                        \n                        France 2030 · 2025–2030 · Work package 3, for AgroParisTech\n                    \n\n                    \n                    Who will work in the forests of tomorrow, and how do we train them?\n                    \n\n                    \n                    \n                    \n                    \n                    \n                    \n                        \n                        \n                                Forest sector\n                            \n                        \n                        \n                                Training\n                            \n                        \n                    \n                    \n                    \n\n                \n            \n\n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                    \n                        \n                             Project website\n                        \n                    \n                    \n                \n            \n        \n        \n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/bacc-on-tracc/index.html",
+    "href": "projects/bacc-on-tracc/index.html",
+    "title": "BACC-ON-TRACC",
+    "section": "",
+    "text": "Under France’s third National Low-Carbon Strategy (SNBC 3), the forest-wood sector is expected to play a decisive role in reducing greenhouse gas emissions. It does so in three ways: carbon sequestration in forests, storage in wood products, and substitution effects. This role is weakened, however, by the gradual decline of the forest carbon sink, due to climate change, aging stands, and health crises.\nAt the same time, demand for wood is expected to grow strongly by 2030, notably in construction and energy. This will increase tensions between uses and make sustainable management of the resource more challenging. A better understanding of how the sector works, across regions and over time, is needed to reconcile forest adaptation, sustainable wood supply, and climate benefits."
+  },
+  {
+    "objectID": "projects/bacc-on-tracc/index.html#the-issue",
+    "href": "projects/bacc-on-tracc/index.html#the-issue",
+    "title": "BACC-ON-TRACC",
+    "section": "",
+    "text": "Under France’s third National Low-Carbon Strategy (SNBC 3), the forest-wood sector is expected to play a decisive role in reducing greenhouse gas emissions. It does so in three ways: carbon sequestration in forests, storage in wood products, and substitution effects. This role is weakened, however, by the gradual decline of the forest carbon sink, due to climate change, aging stands, and health crises.\nAt the same time, demand for wood is expected to grow strongly by 2030, notably in construction and energy. This will increase tensions between uses and make sustainable management of the resource more challenging. A better understanding of how the sector works, across regions and over time, is needed to reconcile forest adaptation, sustainable wood supply, and climate benefits."
+  },
+  {
+    "objectID": "projects/bacc-on-tracc/index.html#the-project",
+    "href": "projects/bacc-on-tracc/index.html#the-project",
+    "title": "BACC-ON-TRACC",
+    "section": "The project",
+    "text": "The project\nBACC-ON-TRACC develops an integrated framework for the prospective analysis of the forest-wood sector. It is based on a material flow analysis that is regionalized, dynamic, and partly probabilistic. Its originality lies in linking several scales (national, regional, and local) and several dimensions (biophysical, economic, and environmental).\nForest dynamics are simulated under contrasting climate and silvicultural scenarios. These projections feed regional material flow analyses, used to assess how wood flows, uses, and carbon balances evolve. The flows are then used in territorial life cycle assessments of transition scenarios. A specific strand analyzes how economic and logistical factors influence the spatial allocation of the resource.\nThe project is applied to the Bourgogne-Franche-Comté region, with a focus on the Doubs department. It aims to inform public policies and stakeholders’ strategies, including in times of crisis."
+  },
+  {
+    "objectID": "projects/bacc-on-tracc/index.html#my-part",
+    "href": "projects/bacc-on-tracc/index.html#my-part",
+    "title": "BACC-ON-TRACC",
+    "section": "My part",
+    "text": "My part\nI lead the task on how wood is shared between industries. A flow analysis shows where wood goes, not how the sector reacts to a shock. We borrow a tool from electrical engineering, economic circuit theory: wood flows like a current, stocks act as capacitors, and transport costs as resistance. The model shows how the sector returns to balance, and how long it takes.\nI will also supervise two master’s internships on this task:\n\nMarch–August 2027: prototype of an economic circuit model of the forest-wood sector, applied to Bourgogne-Franche-Comté.\n2028 (planned): extension of the approach to all 13 regions of mainland France."
+  },
+  {
+    "objectID": "now/index.html",
+    "href": "now/index.html",
+    "title": "What I’m doing now",
+    "section": "",
+    "text": "As of December 25, 2026, I’m spending most of my time:\n\nRaising a puppy, and protecting the cat from its enthusiasm\nLiving in Nancy, France, and enjoying the good coffee of the town’s wonderful coffee shops\nTeaching the very first FIRS cohort for two more months, before the students leave for their master’s thesis: coordinating the program, supervising projects, giving classes, and organizing a field trip\nResearching the development of cable yarding, forest-wood sector modeling, discrepancies in trade data, and long-term series of wood consumption in Europe (for the moment)\nHelping reform the forestry training part of AgroParisTech’s engineering curriculum\n\n\nThis is a now page, inspired by Derek Sivers."
+  },
+  {
+    "objectID": "cv/index.html",
+    "href": "cv/index.html",
+    "title": "Curriculum vitæ",
+    "section": "",
+    "text": "Download current CV"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi there!",
+    "section": "",
+    "text": "I am Valentin, a researcher in forest economics at UMR Silva (AgroParisTech), and a research associate at UMR BETA, based in Nancy, France.\nMy research lies at the intersection of forest economics, international economics, and economic geography. I use applied mathematics and data science — particularly graph theory and machine learning — alongside GIS and large-scale datasets (FAOSTAT, UN Comtrade, BACI) to study the structure and dynamics of the forest-wood sector, with a focus on trade and the forest-based bioeconomy.\nIn addition to my research, I coordinate the Forest Information and Resource Strategies (FIRS) major (M.Sc. 2) at AgroParisTech, where I also teach forest economics, with a focus on international trade in wood products. You can learn more about the FIRS major in this video."
+  },
+  {
+    "objectID": "projects/a2forbois/index.html",
+    "href": "projects/a2forbois/index.html",
+    "title": "A2ForBois",
+    "section": "",
+    "text": "Forests matter for the climate, biodiversity, and water, and wood is a key material for sustainable construction. But the forest-wood sector is changing fast. Dieback is accelerating in some forests, and managing them for several functions at once is becoming more demanding.\nMeanwhile, the sector is short of skilled workers and attracts fewer people. Up to 40% of its managers could leave within five years, which puts the continuity of skills and innovation at risk."
+  },
+  {
+    "objectID": "projects/a2forbois/index.html#the-issue",
+    "href": "projects/a2forbois/index.html#the-issue",
+    "title": "A2ForBois",
+    "section": "",
+    "text": "Forests matter for the climate, biodiversity, and water, and wood is a key material for sustainable construction. But the forest-wood sector is changing fast. Dieback is accelerating in some forests, and managing them for several functions at once is becoming more demanding.\nMeanwhile, the sector is short of skilled workers and attracts fewer people. Up to 40% of its managers could leave within five years, which puts the continuity of skills and innovation at risk."
+  },
+  {
+    "objectID": "projects/a2forbois/index.html#the-project",
+    "href": "projects/a2forbois/index.html#the-project",
+    "title": "A2ForBois",
+    "section": "The project",
+    "text": "The project\nA2ForBois (Avenir Formation Forêt-Bois) aims to transform training for jobs in the forest-wood sector over the long term. Led by Arts et Métiers, it brings together training institutions, employers, technical partners, and public authorities. It works in four directions:\n\npromoting jobs in the forest-wood sector to young people and career changers, notably with the Forest Van, a mobile unit traveling through Bourgogne-Franche-Comté, Grand Est, and Auvergne-Rhône-Alpes;\nstrengthening training with educational forest plots, digital tools, and virtual reality simulations;\ninvolving professionals in passing on skills and designing courses;\nhelping companies recruit, retain, and train their staff.\n\nOver five years, the project aims to introduce more than 300,000 young people to these jobs. AgroParisTech contributes to two strands: adapting training, and bringing research and innovation into teaching. This includes redesigning its own forestry programs with partner institutions."
+  },
+  {
+    "objectID": "projects/a2forbois/index.html#my-part",
+    "href": "projects/a2forbois/index.html#my-part",
+    "title": "A2ForBois",
+    "section": "My part",
+    "text": "My part\nI work for AgroParisTech in work package 3, on adapting training. I supervise the two project engineers recruited for this work."
+  },
+  {
+    "objectID": "projects/dominos/index.html",
+    "href": "projects/dominos/index.html",
+    "title": "DOMINOS",
+    "section": "",
+    "text": "The ecological transition requires the development of a bioeconomy, that is, activities that use biological resources. The forest-wood sector is a central pillar of it. This raises questions about how forest resources are managed locally, and about the other functions of forests, such as biodiversity, landscape, and recreation. Stakeholders in the sector, local communities, and citizens all have expectations about these functions.\nForest management is rooted in the principle of multifunctionality, but the bioeconomy is partly based on a techno-centric vision that calls for using more biomass. New ways of managing forests cannot emerge without the support of the local communities concerned. However, the conditions for deploying the bioeconomy at the local level, and its consequences, whether positive or negative, remain a blind spot."
+  },
+  {
+    "objectID": "projects/dominos/index.html#the-issue",
+    "href": "projects/dominos/index.html#the-issue",
+    "title": "DOMINOS",
+    "section": "",
+    "text": "The ecological transition requires the development of a bioeconomy, that is, activities that use biological resources. The forest-wood sector is a central pillar of it. This raises questions about how forest resources are managed locally, and about the other functions of forests, such as biodiversity, landscape, and recreation. Stakeholders in the sector, local communities, and citizens all have expectations about these functions.\nForest management is rooted in the principle of multifunctionality, but the bioeconomy is partly based on a techno-centric vision that calls for using more biomass. New ways of managing forests cannot emerge without the support of the local communities concerned. However, the conditions for deploying the bioeconomy at the local level, and its consequences, whether positive or negative, remain a blind spot."
+  },
+  {
+    "objectID": "projects/dominos/index.html#the-project",
+    "href": "projects/dominos/index.html#the-project",
+    "title": "DOMINOS",
+    "section": "The project",
+    "text": "The project\nDOMINOS aims to identify the conditions needed for a forest-based bioeconomy, built through consultation, to emerge at the local level. It approaches the question from four angles:\n\nhow the bioeconomy is conceptualized at different scales;\nhow it is perceived locally;\nwhich political, institutional, and economic levers enable a transition toward sustainable, locally based bioeconomic systems;\nhow to support groups of stakeholders toward participatory forest planning, using Living Lab approaches.\n\nThe project works at the national, local, and individual levels. The federation of French regional nature parks is a partner, and several parks serve as case studies."
+  },
+  {
+    "objectID": "projects/dominos/index.html#my-part",
+    "href": "projects/dominos/index.html#my-part",
+    "title": "DOMINOS",
+    "section": "My part",
+    "text": "My part\nI lead work package 3, on public attitudes. A large survey explores what people think of forests, of threats to them, and of using wood for energy and construction. Structural equation models then show how these attitudes relate to each other."
+  },
+  {
+    "objectID": "projects/scable-dev/index.html",
+    "href": "projects/scable-dev/index.html",
+    "title": "Scable-dev",
+    "section": "",
+    "text": "Harvesting machines compact forest soils. In the long term, this compromises the fertility, porosity, and productivity of French forests. Reference studies confirm that 30 to 60% of harvested areas show signs of lasting compaction, and tree mortality increases when compacted soils are exposed to repeated droughts. To limit these impacts, managers stop operations when soils are too wet, which disrupts supply and makes wood prices more volatile.\nAerial cable yarding is a credible low-impact alternative. By removing almost all ground traffic, it affects less than 5% of the area and cuts fuel consumption by 15 to 38% per cubic meter harvested. Yet fewer than 15 specialized companies are active in France. Fixed installation costs, poor knowledge of the actual gains, and the lack of macroeconomic indicators still hold the technique back."
+  },
+  {
+    "objectID": "projects/scable-dev/index.html#the-issue",
+    "href": "projects/scable-dev/index.html#the-issue",
+    "title": "Scable-dev",
+    "section": "",
+    "text": "Harvesting machines compact forest soils. In the long term, this compromises the fertility, porosity, and productivity of French forests. Reference studies confirm that 30 to 60% of harvested areas show signs of lasting compaction, and tree mortality increases when compacted soils are exposed to repeated droughts. To limit these impacts, managers stop operations when soils are too wet, which disrupts supply and makes wood prices more volatile.\nAerial cable yarding is a credible low-impact alternative. By removing almost all ground traffic, it affects less than 5% of the area and cuts fuel consumption by 15 to 38% per cubic meter harvested. Yet fewer than 15 specialized companies are active in France. Fixed installation costs, poor knowledge of the actual gains, and the lack of macroeconomic indicators still hold the technique back."
+  },
+  {
+    "objectID": "projects/scable-dev/index.html#the-project",
+    "href": "projects/scable-dev/index.html#the-project",
+    "title": "Scable-dev",
+    "section": "The project",
+    "text": "The project\nScable-dev aims to remove several obstacles to the development of cable yarding. It combines two approaches:\n\na microeconomic analysis, based on data from the ONF’s national cable yarding contract and 30 documented operations, covering a wide range of terrains and volumes;\nmacro-level modeling of the sector with FFSM++, the French forest sector model.\n\nThe project seeks to determine the conditions under which cable yarding is competitive, and to quantify the effects of its gradual adoption on prices. It will deliver a national database on cable yarding productivity in mountains and lowlands, a detailed micro/macro report, and recommendations for the sector."
+  },
+  {
+    "objectID": "projects/scable-dev/index.html#my-part",
+    "href": "projects/scable-dev/index.html#my-part",
+    "title": "Scable-dev",
+    "section": "My part",
+    "text": "My part\nI lead work package 2, which links the two scales. The costs observed on site feed FFSM++, a model of the French forest sector.\nI supervise two master’s internships on the project:\n\nMarch–August 2026 (completed): techno-economic study of the development of cable yarding for sustainable wood supply.\nSeptember 2026–August 2027 (ongoing): direct and indirect impacts of the wider adoption of cable yarding, using macroeconomic simulation."
+  },
+  {
+    "objectID": "projects/scable-dev/index.html#outputs",
+    "href": "projects/scable-dev/index.html#outputs",
+    "title": "Scable-dev",
+    "section": "Outputs",
+    "text": "Outputs\n\n\n\n\n    \n        \n        \n        \n        \n        \n            \n                \n                 Writing\n                \n                Fristo, N., Mathieu, V., & Salzet, G. (2026). Economic development potential of cable versus ground-based timber harvesting in France: A spatial and prospective assessment [Manuscript in preparation].\n            \n\n            \n            \n            \n            \n                \n                    \n                            Forest operations\n                        \n                    \n                    \n                            Forest economics\n                        \n                    \n                    \n                            Bayesian modeling\n                        \n                    \n                    \n                            Spatial analysis\n                        \n                    \n            \n            \n\n            \n            \n            \n            \n                \n                    \n                        \n                             Full details »\n                        \n                    \n                    \n                \n            \n        \n        \n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/scable-dev/index.html#related-teaching",
+    "href": "projects/scable-dev/index.html#related-teaching",
+    "title": "Scable-dev",
+    "section": "Related teaching",
+    "text": "Related teaching\n\nModeling and model-assisted prospective for forests and forest sectors (UC 3.3)"
+  },
+  {
+    "objectID": "research/articles/delacote2023panorama/index.html",
+    "href": "research/articles/delacote2023panorama/index.html",
+    "title": "Panorama des recherches sur la forêt et le bois du département EcoSocio INRAE",
+    "section": "",
+    "text": "Climat et carbone, risques, biodiversité, artificialisation des sols, bioéconomie ; les forêts, dans les régions tempérées comme tropicales, sont à l’intersection de nombreux enjeux économiques, sociaux et environnementaux. La recherche sur la gestion, la conservation et la valorisation de ces écosystèmes particulièrement vulnérables offre des perspectives stimulantes pour analyser et comprendre comment les sociétés réagissent face aux crises environnementales et comment elles redéfinissent leurs rapports aux ressources naturelles."
+  },
+  {
+    "objectID": "research/articles/delacote2023panorama/index.html#abstract",
+    "href": "research/articles/delacote2023panorama/index.html#abstract",
+    "title": "Panorama des recherches sur la forêt et le bois du département EcoSocio INRAE",
+    "section": "",
+    "text": "Climat et carbone, risques, biodiversité, artificialisation des sols, bioéconomie ; les forêts, dans les régions tempérées comme tropicales, sont à l’intersection de nombreux enjeux économiques, sociaux et environnementaux. La recherche sur la gestion, la conservation et la valorisation de ces écosystèmes particulièrement vulnérables offre des perspectives stimulantes pour analyser et comprendre comment les sociétés réagissent face aux crises environnementales et comment elles redéfinissent leurs rapports aux ressources naturelles."
+  },
+  {
+    "objectID": "research/articles/delacote2023panorama/index.html#citation",
+    "href": "research/articles/delacote2023panorama/index.html#citation",
+    "title": "Panorama des recherches sur la forêt et le bois du département EcoSocio INRAE",
+    "section": "Citation",
+    "text": "Citation\n@article{delacote2023panorama,\n  title = {Panorama des recherches sur la for{\\^e}t et le bois du d{\\'e}partement EcoSocio INRAE},\n  author = {Delacote, Philippe and Mathieu, Valentin and Montagn{\\'e}-Huck, Claire},\n  journal = {INRAE Sciences Sociales},\n  volume = {2023},\n  pages = {1--4},\n  year = {2023},\n  month = jun,\n  doi = {10.22004/ag.econ.336034},\n  url = {https://ageconsearch.umn.edu/record/336034/?v=pdf}\n}"
+  },
+  {
+    "objectID": "research/articles/mathieu2027indiscriminate/index.html",
+    "href": "research/articles/mathieu2027indiscriminate/index.html",
+    "title": "Indiscriminate barriers: The trade effects of due diligence policies in global timber markets",
+    "section": "",
+    "text": "This paper offers the first comprehensive assessment of the trade effects of due diligence policies (e.g., the U.S. Lacey Act and the EU Timber Regulation) which are motivated by concerns over illegal logging in global timber markets. We use a structural gravity model with global timber trade data from 2000 to 2021 to estimate the impact of these regulations, differentiating effects based on an exporter’s risk profile and product type. We find that these policies act as a significant non-tariff barrier. Crucially, this deterrent effect is indiscriminate: we find no evidence that high-risk exporters are more constrained than compliant, low-risk exporters. This suggests that the substantial compliance costs and procedural barriers limit trade for all suppliers. We also show that these policies most strongly affect raw and lightly processed timber. Counterfactual simulations confirm that a risk-targeted policy–one that restricts due diligence obligations to high-risk exporters–could preserve overall trade volumes while effectively shifting sourcing away from risky suppliers. Our findings offer timely insights for global trade and environmental policy design, highlighting the need for refined, risk-calibrated mechanisms in emerging regulations such as the EU Deforestation Regulation (EUDR).\nKeywords: Due diligence policies, Illegal logging, Wood products, International trade, Gravity model"
+  },
+  {
+    "objectID": "research/articles/mathieu2027indiscriminate/index.html#abstract",
+    "href": "research/articles/mathieu2027indiscriminate/index.html#abstract",
+    "title": "Indiscriminate barriers: The trade effects of due diligence policies in global timber markets",
+    "section": "",
+    "text": "This paper offers the first comprehensive assessment of the trade effects of due diligence policies (e.g., the U.S. Lacey Act and the EU Timber Regulation) which are motivated by concerns over illegal logging in global timber markets. We use a structural gravity model with global timber trade data from 2000 to 2021 to estimate the impact of these regulations, differentiating effects based on an exporter’s risk profile and product type. We find that these policies act as a significant non-tariff barrier. Crucially, this deterrent effect is indiscriminate: we find no evidence that high-risk exporters are more constrained than compliant, low-risk exporters. This suggests that the substantial compliance costs and procedural barriers limit trade for all suppliers. We also show that these policies most strongly affect raw and lightly processed timber. Counterfactual simulations confirm that a risk-targeted policy–one that restricts due diligence obligations to high-risk exporters–could preserve overall trade volumes while effectively shifting sourcing away from risky suppliers. Our findings offer timely insights for global trade and environmental policy design, highlighting the need for refined, risk-calibrated mechanisms in emerging regulations such as the EU Deforestation Regulation (EUDR).\nKeywords: Due diligence policies, Illegal logging, Wood products, International trade, Gravity model"
+  },
+  {
+    "objectID": "research/articles/mathieu2027indiscriminate/index.html#related-teaching",
+    "href": "research/articles/mathieu2027indiscriminate/index.html#related-teaching",
+    "title": "Indiscriminate barriers: The trade effects of due diligence policies in global timber markets",
+    "section": "Related teaching",
+    "text": "Related teaching\n\nInternational markets of wood (UC 3.2)"
+  },
+  {
+    "objectID": "research/articles/mathieu2027indiscriminate/index.html#citation",
+    "href": "research/articles/mathieu2027indiscriminate/index.html#citation",
+    "title": "Indiscriminate barriers: The trade effects of due diligence policies in global timber markets",
+    "section": "Citation",
+    "text": "Citation\n@article{mathieu2027indiscriminate,\n  title = {Indiscriminate barriers: The trade effects of due diligence policies in global timber markets},\n  author = {Mathieu, Valentin and Nedoncelle, Cl{\\'e}ment},\n  keywords = {Due diligence policies, Illegal logging, Wood products, International trade, Gravity model},\n  journal = {Ecological Economics},\n  volume = {251},\n  pages = {109184},\n  year = {2027},\n  month = jan,\n  publisher = {Elsevier},\n  issn = {0921-8009},\n  doi = {10.1016/j.ecolecon.2026.109184},\n  url = {https://www.sciencedirect.com/science/article/pii/S0921800926002697}\n}"
+  },
+  {
+    "objectID": "research/reports/mathieu-hal-04920111/index.html",
+    "href": "research/reports/mathieu-hal-04920111/index.html",
+    "title": "Forest sector modeling: A critical analysis from the perspective of the notions of space, place, and scale",
+    "section": "",
+    "text": "This work aims to explore the relevance of new economic theories to improve the common economic structure of Forest Sector Models and, in particular, its spatial representation of wood flows. To do that, we rely on modern international trade theories and more especially on the work of P. Krugman and the New Economic Geography. We then gain interest in the Economic Geography approach that suggests “geographical space” shapes economic activity. Assuming that improving the representation of wood flows lies in better representing spatial features in economic theories, we define three notions that provide a complete comprehension of what implies “geographical space”, from a geographical perspective: space, place, and scale. We then derive major economic theories of international trade - those of P. Samuelson, P. Armington, P. Krugman, and M. J. Melitz - and confront the way they represent spatial features with those three geographical notions. We find that new economic theories qualitatively improve the spatial representation of wood flows. To assess what could be the impact of changing the economic structure of Forest Sector Models, we build two simple models describing Armington’s and Krugman’s equilibrium respectively that are explicitly comparable. Using FAOSTAT data as input, we run the model and test their sensitivity to different key parameters in Forest Sector Modeling. The preliminary results suggest shifting toward new economic theories may improve the way we model the forest sector.\nKeywords: Forest economics, Forest sector modeling, International trade theories, Economic geography, Spatial economics"
+  },
+  {
+    "objectID": "research/reports/mathieu-hal-04920111/index.html#abstract",
+    "href": "research/reports/mathieu-hal-04920111/index.html#abstract",
+    "title": "Forest sector modeling: A critical analysis from the perspective of the notions of space, place, and scale",
+    "section": "",
+    "text": "This work aims to explore the relevance of new economic theories to improve the common economic structure of Forest Sector Models and, in particular, its spatial representation of wood flows. To do that, we rely on modern international trade theories and more especially on the work of P. Krugman and the New Economic Geography. We then gain interest in the Economic Geography approach that suggests “geographical space” shapes economic activity. Assuming that improving the representation of wood flows lies in better representing spatial features in economic theories, we define three notions that provide a complete comprehension of what implies “geographical space”, from a geographical perspective: space, place, and scale. We then derive major economic theories of international trade - those of P. Samuelson, P. Armington, P. Krugman, and M. J. Melitz - and confront the way they represent spatial features with those three geographical notions. We find that new economic theories qualitatively improve the spatial representation of wood flows. To assess what could be the impact of changing the economic structure of Forest Sector Models, we build two simple models describing Armington’s and Krugman’s equilibrium respectively that are explicitly comparable. Using FAOSTAT data as input, we run the model and test their sensitivity to different key parameters in Forest Sector Modeling. The preliminary results suggest shifting toward new economic theories may improve the way we model the forest sector.\nKeywords: Forest economics, Forest sector modeling, International trade theories, Economic geography, Spatial economics"
+  },
+  {
+    "objectID": "research/reports/mathieu-hal-04920111/index.html#citation",
+    "href": "research/reports/mathieu-hal-04920111/index.html#citation",
+    "title": "Forest sector modeling: A critical analysis from the perspective of the notions of space, place, and scale",
+    "section": "Citation",
+    "text": "Citation\n@mastersthesis{mathieu-hal-04920111,\n  title = {{Forest Sector Modeling: A critical analysis from the perspective of the notions of space, place, and scale}},\n  author = {Mathieu, Valentin},\n  url = {https://hal.science/hal-04920111},\n  pages = {105 p.},\n  school = {{AgroParisTech}},\n  year = {2019},\n  month = sep,\n  keywords = {Forest Economics ; Forest Sector Modeling ; International Trade Theories ; Economic Geography ; Spatial Economics}\n}"
+  },
+  {
+    "objectID": "research/theses/mathieu2023wood/index.html",
+    "href": "research/theses/mathieu2023wood/index.html",
+    "title": "Wood, cities, and trade: An economic analysis of the global urban demand for wood products and the dynamics of international wood trade",
+    "section": "",
+    "text": "To achieve sustainable development and sustainable natural resource management, a thorough understanding of the various factors that contribute to the wood economy, as well as an accurate forecast of wood supply and demand, are essential. Such analyses rely on models, referred to in this thesis as “wood trade flow models” when studying wood production, trade and consumption. The use of models to explain and predict economic phenomena comes up against several methodological difficulties. Given these difficulties, how can we assess a model’s ability to conduct such analyses? This thesis considers three essential and interdependent aspects of modeling to assess a model’s ability to achieve its objectives. The first is whether the theoretical framework of models can be tested empirically. The second aspect is to determine whether a model takes into account factors that are important for the heuristic and predictive analysis of economic phenomena. The third aspect concerns the availability and quality of data on which a theory can be tested and from which factors can be identified and quantified. This thesis is structured around these three aspects and is divided into four chapters. The first two chapters deal with two of the modeling aspects considered: (i) the factors taken into account or to be taken into account in modeling the wood economy, and (ii) the development of models based on empirically testable theories. The last two chapters deal with the third aspect of modelling: data quality and its implications for modelling. The aim of this thesis is to conduct a review of the factors considered in modeling wood trade flows, and to propose an economic analysis of urban demand for wood and international trade in wood products. Chapter 1 presents a meta-analysis of wood trade flow modeling concepts. It concludes that economic models rely on a narrow set of factor categories, thus neglecting other important factors, such as urbanization. Chapter 2 develops a spatial model of urban demand for wood. By taking urbanization into account as a factor in the global wood economy, the model offers a realistic and accurate representation of forest economic phenomena, suggesting a crucial role of urban dynamics in shaping the global wood economy. Chapter 3 highlights several discrepancies between export and import data, and proposes a method for accounting for measurement errors in trade analyses. This chapter suggests that these discrepancies are significant, and that failing to correct models for errors in trade data biases model results. Chapter 4 performs a network analysis of the roundwood trade. Although this analysis is primarily descriptive, it provides a realistic and mechanistic model for assessing the structure of the trade network and its dynamics. The scientific contributions of this thesis are threefold: it proposes new methods for modeling the global wood economy, integrates urban dynamics as a factor shaping the global wood economy, and highlights a need for best practices in the analysis of wood product trade. It addresses global issues by highlighting the need to anticipate future urban demand for wood, questions the effectiveness of economic regulation policies applied to forests and wood products, and suggests commercial strategies aimed at minimizing market risks."
+  },
+  {
+    "objectID": "research/theses/mathieu2023wood/index.html#abstract",
+    "href": "research/theses/mathieu2023wood/index.html#abstract",
+    "title": "Wood, cities, and trade: An economic analysis of the global urban demand for wood products and the dynamics of international wood trade",
+    "section": "",
+    "text": "To achieve sustainable development and sustainable natural resource management, a thorough understanding of the various factors that contribute to the wood economy, as well as an accurate forecast of wood supply and demand, are essential. Such analyses rely on models, referred to in this thesis as “wood trade flow models” when studying wood production, trade and consumption. The use of models to explain and predict economic phenomena comes up against several methodological difficulties. Given these difficulties, how can we assess a model’s ability to conduct such analyses? This thesis considers three essential and interdependent aspects of modeling to assess a model’s ability to achieve its objectives. The first is whether the theoretical framework of models can be tested empirically. The second aspect is to determine whether a model takes into account factors that are important for the heuristic and predictive analysis of economic phenomena. The third aspect concerns the availability and quality of data on which a theory can be tested and from which factors can be identified and quantified. This thesis is structured around these three aspects and is divided into four chapters. The first two chapters deal with two of the modeling aspects considered: (i) the factors taken into account or to be taken into account in modeling the wood economy, and (ii) the development of models based on empirically testable theories. The last two chapters deal with the third aspect of modelling: data quality and its implications for modelling. The aim of this thesis is to conduct a review of the factors considered in modeling wood trade flows, and to propose an economic analysis of urban demand for wood and international trade in wood products. Chapter 1 presents a meta-analysis of wood trade flow modeling concepts. It concludes that economic models rely on a narrow set of factor categories, thus neglecting other important factors, such as urbanization. Chapter 2 develops a spatial model of urban demand for wood. By taking urbanization into account as a factor in the global wood economy, the model offers a realistic and accurate representation of forest economic phenomena, suggesting a crucial role of urban dynamics in shaping the global wood economy. Chapter 3 highlights several discrepancies between export and import data, and proposes a method for accounting for measurement errors in trade analyses. This chapter suggests that these discrepancies are significant, and that failing to correct models for errors in trade data biases model results. Chapter 4 performs a network analysis of the roundwood trade. Although this analysis is primarily descriptive, it provides a realistic and mechanistic model for assessing the structure of the trade network and its dynamics. The scientific contributions of this thesis are threefold: it proposes new methods for modeling the global wood economy, integrates urban dynamics as a factor shaping the global wood economy, and highlights a need for best practices in the analysis of wood product trade. It addresses global issues by highlighting the need to anticipate future urban demand for wood, questions the effectiveness of economic regulation policies applied to forests and wood products, and suggests commercial strategies aimed at minimizing market risks."
+  },
+  {
+    "objectID": "research/theses/mathieu2023wood/index.html#citation",
+    "href": "research/theses/mathieu2023wood/index.html#citation",
+    "title": "Wood, cities, and trade: An economic analysis of the global urban demand for wood products and the dynamics of international wood trade",
+    "section": "Citation",
+    "text": "Citation\n@phdthesis{mathieu2023wood,\n  title = {Wood, Cities, and Trade: An Economic Analysis of the Global Urban Demand for Wood Products and the Dynamics of International Wood Trade},\n  author = {Mathieu, Valentin},\n  year = {2023},\n  month = dec,\n  school = {Universit{\\'e} de Lorraine},\n  url = {https://theses.fr/2023LORR0267}\n}"
+  },
+  {
+    "objectID": "research/working-papers/fristo_mathieu_salzet_2026/index.html",
+    "href": "research/working-papers/fristo_mathieu_salzet_2026/index.html",
+    "title": "Economic development potential of cable versus ground-based timber harvesting in France: A spatial and prospective assessment",
+    "section": "",
+    "text": "Aerial cable yarding protects forest soils better than ground-based machines, but it costs more and remains rare in France. This study compares the two systems using operations carried out for the French National Forest Office between 2022 and 2025, in the same forests. Bayesian models relate the price and the daily output of each system to the characteristics of the site and the stand. They are then used to map expected performance across French forests and to test economic and climate scenarios. Under current conditions, cable yarding is on average more expensive and less productive. Its price rises with slope and falls with the volume of wood standing per hectare. The gap narrows sharply if wetter soils keep machines out of the forest for several months a year, and could close on lowland sites in the most severe scenario."
+  },
+  {
+    "objectID": "research/working-papers/fristo_mathieu_salzet_2026/index.html#abstract",
+    "href": "research/working-papers/fristo_mathieu_salzet_2026/index.html#abstract",
+    "title": "Economic development potential of cable versus ground-based timber harvesting in France: A spatial and prospective assessment",
+    "section": "",
+    "text": "Aerial cable yarding protects forest soils better than ground-based machines, but it costs more and remains rare in France. This study compares the two systems using operations carried out for the French National Forest Office between 2022 and 2025, in the same forests. Bayesian models relate the price and the daily output of each system to the characteristics of the site and the stand. They are then used to map expected performance across French forests and to test economic and climate scenarios. Under current conditions, cable yarding is on average more expensive and less productive. Its price rises with slope and falls with the volume of wood standing per hectare. The gap narrows sharply if wetter soils keep machines out of the forest for several months a year, and could close on lowland sites in the most severe scenario."
+  },
+  {
+    "objectID": "research/working-papers/fristo_mathieu_salzet_2026/index.html#related-project",
+    "href": "research/working-papers/fristo_mathieu_salzet_2026/index.html#related-project",
+    "title": "Economic development potential of cable versus ground-based timber harvesting in France: A spatial and prospective assessment",
+    "section": "Related project",
+    "text": "Related project\n\nScable-dev"
+  },
+  {
+    "objectID": "talks/index.html",
+    "href": "talks/index.html",
+    "title": "Talks",
+    "section": "",
+    "text": "Conferences, seminars, and workshops where I have presented my work, mostly on the international trade of wood products and on forest sector modeling. Slides and materials are linked under each talk when they are available."
+  },
+  {
+    "objectID": "talks/index.html#section",
+    "href": "talks/index.html#section",
+    "title": "Talks",
+    "section": "2026",
+    "text": "2026\n\n\n\n    \n    \n    \n    \n        \n            November 3, 2026\n        \n        \n            Les flux et reflux du bois : une analyse en réseau du commerce international du bois rond\n            Annual scientific day, Silva (in French) | Champenoux, France\n\n            \n            \n                \n                \n                    \n                         Slides\n                    \n                \n                \n                \n                    \n                         Full text\n                    \n                \n                \n                \n                    \n                         HAL\n                    \n                \n                \n                \n                    \n                         Code\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "talks/index.html#section-1",
+    "href": "talks/index.html#section-1",
+    "title": "Talks",
+    "section": "2025",
+    "text": "2025\n\n\n\n    \n    \n    \n    \n        \n            September 5, 2025\n        \n        \n            The Impact of Due Diligence Policies on Global Timber Trade\n            12th annual conference of the FAERE, hosted by LEMNA | Nantes, France\n\n            \n            \n                \n                \n                    \n                         Slides\n                    \n                \n                \n                \n                    \n                         Published version\n                    \n                \n                \n                \n                    \n                         Full text\n                    \n                \n                \n                \n                    \n                         HAL\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n    \n    \n    \n        \n            March 6, 2025\n        \n        \n            Equitable access to resources and green technologies\n            Roundtable Discussion at the Natural Resources and Local Economy Chair (RENEL) Workshop, Université de Lorraine (in French) | Nancy, France\n\n            \n        \n    \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "talks/index.html#section-2",
+    "href": "talks/index.html#section-2",
+    "title": "Talks",
+    "section": "2024",
+    "text": "2024\n\n\n\n    \n    \n    \n    \n        \n            Sep – Dec 2024\n        \n        \n            \n                Wood and Cities: when the Global Urban Archipelago Shapes the Global Wood Demand\n                3 talks\n            \n            \n                \n                \n                \n                    Dec 6\n                    18th social science research days (JRSS), Société Française d'Économie Rurale (SFER) (in French) | Reims, France\n                    \n                    \n                        \n                             Slides\n                        \n                    \n                    \n                    \n                \n                \n                \n                \n                    Oct 11\n                    PhD and postdoc days of the LabEx ARBRE, INRAE | Champenoux, France\n                    \n                    \n                        \n                             Slides\n                        \n                    \n                    \n                    \n                \n                \n                \n                \n                    Sep 4\n                    11th annual conference of the FAERE, hosted by BETA | Strasbourg, France\n                    \n                    \n                        \n                             Slides\n                        \n                    \n                    \n                    \n                \n                \n            \n\n            \n        \n    \n    \n    \n    \n    \n    \n        \n            December 6, 2024\n        \n        \n            How does the (non-)reliability of wood product trade data affect the estimation of trade models: An econometric analysis of the sources of bias\n            18th social science research days (JRSS), Société Française d'Économie Rurale (SFER) (in French) | Reims, France\n\n            \n            \n                \n                \n                    \n                         Slides\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n    \n    \n    \n        \n            May – Jun 2024\n        \n        \n            \n                Structure and dynamics of the roundwood trade from a network analysis perspective: increasing tensions over forest resources\n                2 talks\n            \n            \n                \n                \n                \n                    Jun 25\n                    26th World Congress of the International Union of Forest Research Organizations (IUFRO), Forests and Society towards 2050 | Stockholm, Sweden\n                    \n                    \n                        \n                             Slides\n                        \n                    \n                    \n                    \n                \n                \n                \n                \n                    May 15\n                    Paris-Saclay Conference on Trade and Environment, hosted by PSAE | Palaiseau, France\n                    \n                    \n                        \n                             Slides\n                        \n                    \n                    \n                    \n                \n                \n            \n\n            \n            \n                \n                \n                    \n                         Full text\n                    \n                \n                \n                \n                    \n                         HAL\n                    \n                \n                \n                \n                    \n                         Code\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n    \n    \n    \n        \n            March 14, 2024\n        \n        \n            Le bois, le commerce et les villes : vers de nouvelles approches de modélisation de l'économie mondiale du bois\n            16th Seminar on Forest, Climate, and Society (in French) | Nancy, France\n\n            \n            \n                \n                \n                    \n                         Slides\n                    \n                \n                \n                \n                    \n                         Video\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "talks/index.html#section-3",
+    "href": "talks/index.html#section-3",
+    "title": "Talks",
+    "section": "2023",
+    "text": "2023\n\n\n\n    \n    \n    \n    \n        \n            November 30, 2023\n        \n        \n            Wood and Cities: when the Global Urban Archipelago Shapes the Global Wood Demand\n            Workshop of the research group Energy, Forest, and Environment, BETA | Sarrebourg, France\n\n            \n            \n                \n                \n                    \n                         Slides\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n    \n    \n    \n        \n            May – Sep 2023\n        \n        \n            \n                How does the (non-)reliability of wood product trade data affect the estimation of trade models: An econometric analysis of the sources of bias\n                2 talks\n            \n            \n                \n                \n                \n                    Sep 7\n                    10th annual conference of the FAERE, hosted by CEEM | Montpellier, France\n                    \n                    \n                        \n                             Slides\n                        \n                    \n                    \n                    \n                \n                \n                \n                \n                    May 26\n                    2nd annual conference of the Natural Resources and Local Economy Chair (RENEL), hosted by BETA, Université de Lorraine | Metz, France\n                    \n                    \n                        \n                             Slides\n                        \n                    \n                    \n                    \n                \n                \n            \n\n            \n        \n    \n    \n    \n    \n    \n    \n        \n            March 16, 2023\n        \n        \n            Structure and recent dynamics of the industrial roundwood trade from a network analysis perspective: towards a monopsonistic situation?\n            Seminar of the Natural Resources and Local Economy Chair (RENEL), Université de Lorraine (in French) | Nancy, France\n\n            \n            \n                \n                \n                    \n                         Slides\n                    \n                \n                \n                \n                    \n                         Full text\n                    \n                \n                \n                \n                    \n                         HAL\n                    \n                \n                \n                \n                    \n                         Code\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "talks/index.html#section-4",
+    "href": "talks/index.html#section-4",
+    "title": "Talks",
+    "section": "2022",
+    "text": "2022\n\n\n\n    \n    \n    \n    \n        \n            Sep – Dec 2022\n        \n        \n            \n                Structure and recent dynamics of the industrial roundwood trade from a network analysis perspective: towards a monopsonistic situation?\n                4 talks\n            \n            \n                \n                \n                \n                    Dec 16\n                    16th social science research days (JRSS), Société Française d'Économie Rurale (SFER) | Clermont-Ferrand, France\n                    \n                    \n                        \n                             Slides\n                        \n                    \n                    \n                    \n                \n                \n                \n                \n                    Oct 20\n                    DEEPSURF 2022 Energy and Ecological transition international conference, Lorraine Université d'Excellence, Université de Lorraine | Nancy, France\n                    \n                    \n                        \n                             Slides\n                        \n                    \n                    \n                    \n                \n                \n                \n                \n                    Oct 11\n                    PhD and postdoc days of the LabEx ARBRE, INRAE | Champenoux, France\n                    \n                    \n                        \n                             Slides\n                        \n                    \n                    \n                    \n                \n                \n                \n                \n                    Sep 9\n                    9th annual conference of the French Association of Environmental and Resource Economists (FAERE), Université de Rouen Normandie | Rouen, France\n                    \n                    \n                        \n                             Slides\n                        \n                    \n                    \n                    \n                    Earlier title: Structure and recent dynamics of the industrial roundwood trade from a network analysis perspective\n                    \n                \n                \n            \n\n            \n            \n                \n                \n                    \n                         Full text\n                    \n                \n                \n                \n                    \n                         HAL\n                    \n                \n                \n                \n                    \n                         Code\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "talks/index.html#section-5",
+    "href": "talks/index.html#section-5",
+    "title": "Talks",
+    "section": "2021",
+    "text": "2021\n\n\n\n    \n    \n    \n    \n        \n            November 16, 2021\n        \n        \n            La Chine et le commerce de bois\n            Conference and panel discussion (in French) | Nancy, France\n\n            \n            \n                \n                \n                    \n                         Slides\n                    \n                \n                \n                \n                    \n                         Video\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/aetpf-project/index.html",
+    "href": "teaching/aetpf-project/index.html",
+    "title": "Forest-wood sector student project",
+    "section": "",
+    "text": "UE 901 is the group project of the Forêt-Bois track of the AETPF master’s, run jointly by Université de Lorraine and AgroParisTech. Each year, students go and meet the stakeholders of the forest-wood sector and conduct semi-structured interviews on a topical question.\nI have co-supervised the project every year since 2022, except in the 2023–2024 academic year."
+  },
+  {
+    "objectID": "teaching/aetpf-project/index.html#about",
+    "href": "teaching/aetpf-project/index.html#about",
+    "title": "Forest-wood sector student project",
+    "section": "",
+    "text": "UE 901 is the group project of the Forêt-Bois track of the AETPF master’s, run jointly by Université de Lorraine and AgroParisTech. Each year, students go and meet the stakeholders of the forest-wood sector and conduct semi-structured interviews on a topical question.\nI have co-supervised the project every year since 2022, except in the 2023–2024 academic year."
+  },
+  {
+    "objectID": "teaching/aetpf-project/index.html#skills",
+    "href": "teaching/aetpf-project/index.html#skills",
+    "title": "Forest-wood sector student project",
+    "section": "Skills",
+    "text": "Skills\n\nPrepare and conduct semi-structured interviews with the stakeholders of the forest-wood sector.\nAnalyze the views collected and read them against one another.\nPlace a topical question within the way the sector works."
+  },
+  {
+    "objectID": "teaching/aetpf-project/index.html#projects",
+    "href": "teaching/aetpf-project/index.html#projects",
+    "title": "Forest-wood sector student project",
+    "section": "Projects",
+    "text": "Projects\n\n\n\n    2026-2027\n    \n    \n    \n    \n        \n        Subject: Comparing the resilience of forest-wood value chain processes in Germany and France using a maturity model\n        \n    \n    \n\n\n\n    2025-2026\n    \n    \n    \n    \n        \n        Subject: Impacts of forest dieback on the functioning of the forest-wood sector\n        \n    \n    \n\n\n\n    2024-2025\n    \n    \n    \n    \n        \n        Subject: Stakeholders in the forest-wood sector and traceability: a qualitative study of two historical forestry regions (Grand Est and Baden-Württemberg)\n        \n    \n    \n\n\n\n    2022-2023\n    \n    \n    \n    \n        \n        Subject: The European Union's new forestry strategy 2030: intentions and consequences in France and Germany\n        \n    \n    \n\n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/aetpf-project/index.html#assessment",
+    "href": "teaching/aetpf-project/index.html#assessment",
+    "title": "Forest-wood sector student project",
+    "section": "Assessment",
+    "text": "Assessment\nEach group hands in a report on the question it investigated, built from its interviews and from an annotated review of the literature. The group defends its work in an oral presentation to the stakeholders of the forest sector."
+  },
+  {
+    "objectID": "teaching/aetpf-project/index.html#related-work",
+    "href": "teaching/aetpf-project/index.html#related-work",
+    "title": "Forest-wood sector student project",
+    "section": "Related work",
+    "text": "Related work\n\nAsal, A., Defranould, C., Gautier, V., Glineur, A., Hamadou, M., Dietz, H.-U., Ginet, C., Ferry, M., Longuetaud, F., Mathieu, V., & Wernsdörfer, H. (in press). Les acteurs de la filière forêt-bois face à la traçabilité : entre exigences et réalité du terrain (Grand Est et Bade-Wurtemberg)\n\n\nLast updated: 24 December 2026"
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/index.html",
+    "href": "teaching/filiere-foret-bois/index.html",
+    "title": "Forest-wood sector and the marketing of forest products",
+    "section": "",
+    "text": "I coordinate this second-year course unit at AgroParisTech Nancy. It is taught in French.\nThe unit follows wood along the sector: its uses through time, the actors of the forest-wood sector, the value chain, international trade, and the marketing of wood in France and for export. It includes a lecture on sustainable forest management worldwide, a trade game, and a one-day industrial visit to a sawmill and a hardwood processor.\nStudents play the International Trade Game (Sloman, 2002), in which teams act as countries with unequal resources.\nAs a small project, each group of two or three students examines one issue of the sector in depth, in France or internationally, and submits a report of at most 10 pages (a small literature review on that issue). Several subjects are offered, each with its starting references. The report must draw on at least 10 academic or institutional references, five of them in English. Each group then reviews another group’s report in two pages."
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/index.html#about",
+    "href": "teaching/filiere-foret-bois/index.html#about",
+    "title": "Forest-wood sector and the marketing of forest products",
+    "section": "",
+    "text": "I coordinate this second-year course unit at AgroParisTech Nancy. It is taught in French.\nThe unit follows wood along the sector: its uses through time, the actors of the forest-wood sector, the value chain, international trade, and the marketing of wood in France and for export. It includes a lecture on sustainable forest management worldwide, a trade game, and a one-day industrial visit to a sawmill and a hardwood processor.\nStudents play the International Trade Game (Sloman, 2002), in which teams act as countries with unequal resources.\nAs a small project, each group of two or three students examines one issue of the sector in depth, in France or internationally, and submits a report of at most 10 pages (a small literature review on that issue). Several subjects are offered, each with its starting references. The report must draw on at least 10 academic or institutional references, five of them in English. Each group then reviews another group’s report in two pages."
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/index.html#skills",
+    "href": "teaching/filiere-foret-bois/index.html#skills",
+    "title": "Forest-wood sector and the marketing of forest products",
+    "section": "Skills",
+    "text": "Skills\n\nSituate the actors and the stages of the forest-wood value chain.\nDraw on the scientific and institutional literature to analyze an issue of the sector.\nUnderstand the rules for writing a report and be able to apply them.\nReview a report and assess its compliance with reporting requirements."
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/index.html#programme",
+    "href": "teaching/filiere-foret-bois/index.html#programme",
+    "title": "Forest-wood sector and the marketing of forest products",
+    "section": "Program",
+    "text": "Program\n\n\n\n    2026-2027\n    \n        \n        \n            21 Sept.\n            \n                Introduction: wood use through time\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                     Slides\n                    \n                    \n                     PDF (5.4 MB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            28 Sept.\n            \n                The actors of the forest-wood sector\n                \n                Marieke Blondet (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            19 Oct.\n            \n                The sector and its value chain\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            10 Nov.\n            \n                International trade in wood products\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                    \n                     Slides (PDF, 10.3 MB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            12 Nov.\n            \n                Sustainable forest management worldwide\n                \n                Maya Leroy (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            19 Nov.\n            \n                Timber marketing\n                \n                Olivier Sévéléder (ONF), Antoine Daclin (Forêt d'Ici)\n                \n                \n            \n        \n        \n        \n            5 Jan.\n            \n                Timber marketing for export\n                \n                Benoît Gommet (France Timber)\n                \n                \n            \n        \n        \n        \n            5 Jan.\n            \n                International Trade Game\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                    \n                    \n                     Game\n                    \n                \n                \n            \n        \n        \n        \n            14 Jan.\n            \n                Sawmill visits\n                \n                Siat Braun (Urmatt), Chêne de l'Est (Hambach)\n                \n                \n            \n        \n        \n    \n\n\n\n    2025-2026\n    \n        \n        \n            18 Sept.\n            \n                Wood quality and grading; harvesting and wood supply\n                \n                Maxence Arnould (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            12 Nov.\n            \n                International trade in wood products: introduction\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                    \n                     Slides (PDF, 9.9 MB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            18 Nov.\n            \n                Sustainable forest management worldwide (lecture)\n                \n                Maya Leroy (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            21 Nov.\n            \n                Timber marketing\n                \n                Olivier Sévéléder (ONF), Antoine Daclin (Forêt d'Ici)\n                \n                \n            \n        \n        \n        \n            21 Nov.\n            \n                The actors of the forest-wood sector\n                \n                Marieke Blondet (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            5 Jan.\n            \n                International trade in wood products: digging into trade data\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                    \n                     Slides (PDF, 4.9 MB)\n                    \n                    \n                \n                \n            \n        \n        \n        \n            14 Jan.\n            \n                Sawmill visits\n                \n                Siat Braun (Urmatt), Chêne de l'Est (Hambach)\n                \n                \n            \n        \n        \n        \n            16 Jan.\n            \n                International Trade Game\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n                \n                    \n                    \n                    \n                     Game\n                    \n                \n                \n            \n        \n        \n    \n\n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/index.html#projects",
+    "href": "teaching/filiere-foret-bois/index.html#projects",
+    "title": "Forest-wood sector and the marketing of forest products",
+    "section": "Projects",
+    "text": "Projects\n\n\n\n    2026-2027\n    \n    \n    \n    \n        \n        Subject 1: Traceability of wood products along value chains: between technological innovation and the structural limits of the sector\n        \n        Subject 2: Forest crises (health, storms, fires, droughts): impacts on the forest-wood sector and response strategies, from collective organization to market management\n        \n        Subject 3: Deforestation: current state, causes, and Western (non-)responsibility\n        \n        Subject 4: Planted forests: opportunities, challenges, controversies\n        \n        Subject 5: The rise of wood energy: origin, issues, and controversies\n        \n        Subject 6: Forest certification: issues, role, and (in)effectiveness\n        \n        Subject 7: The forest-wood sector and carbon: a balance between sequestration, storage, and substitution\n        \n        Subject 8: Due diligence policies (EUTR/EUDR, Lacey Act, UKTR): what objectives, for what effects?\n        \n        Subject 9: Wood in construction: decarbonizing buildings, the regulatory framework, and the sector's capacity to meet demand\n        \n        Subject 10: Competitiveness of the European sawmilling industry: structure, investment, concentration\n        \n        Subject 11: Circular economy and cascading use of wood: a hierarchy of uses, recycling, competition between outlets\n        \n        Subject 12: Trade wars and wood products: China, tariffs, trade agreements, and the reshaping of flows\n        \n    \n    \n\n\n\n    2025-2026\n    \n    \n    \n    \n        \n        Subject 1: The EU deforestation and forest degradation regulation: new environmental ambition, complex implementation, and discord\n        \n        Subject 2: Fighting the illegal trade in wood products: an open problem, several issues, several tools\n        \n        Subject 3: Traceability of wood products along value chains: between technological innovation and the structural limits of the sector\n        \n        Subject 4: Managing temporary and permanent forest health crises: negative impacts on the forest-wood sector and organizational responses\n        \n        Subject 5: Deforestation: current state, causes, and Western (non-)responsibility\n        \n        Subject 6: Sustainability of the European forest-wood sector: between reality and fiction\n        \n        Subject 7: The place of non-wood forest products in a forest-based bioeconomy\n        \n        Subject 8: Planted forests: opportunities, challenges, controversies\n        \n        Subject 9: The rise of wood energy: origin, issues, and controversies\n        \n        Subject 10: Forest certification: issues, role, and (in)effectiveness\n        \n        Subject 11: The forest-wood sector and carbon: a balance between sequestration, storage, and substitution\n        \n    \n    \n\n\n\n    2024-2025\n    \n    \n    \n    \n        \n        Subject 1: The EU deforestation and forest degradation regulation: what is at stake, and with what consequences?\n        \n        Subject 2: Illegal trade in wood products: what is at stake, and what responses?\n        \n        Subject 3: How reliable are international trade data? A critical analysis of bilateral trade data\n        \n        Subject 4: Wood supply facing new challenges\n        \n        Subject 5: Processing wood from declining stands\n        \n        Subject 6: The changing profession of forestry contractors\n        \n    \n    \n\n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/index.html#assessment",
+    "href": "teaching/filiere-foret-bois/index.html#assessment",
+    "title": "Forest-wood sector and the marketing of forest products",
+    "section": "Assessment",
+    "text": "Assessment\nA group report on one issue of the forest-wood sector, built from the scientific and institutional literature, and a peer review of another group’s report."
+  },
+  {
+    "objectID": "teaching/filiere-foret-bois/index.html#resources",
+    "href": "teaching/filiere-foret-bois/index.html#resources",
+    "title": "Forest-wood sector and the marketing of forest products",
+    "section": "Resources",
+    "text": "Resources\n\nSloman, J. (2002). The International Trade Game. The Economics Network. https://doi.org/10.53593/n141a\n\n\nLast updated: 23 December 2026"
+  },
+  {
+    "objectID": "teaching/index.html",
+    "href": "teaching/index.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "I coordinate a major (M.Sc. 2) and several course units, mostly to final-year engineering students at AgroParisTech in Nancy. Inside these units, I also teach the economics of the forest-wood sector, international trade in wood products, and the modeling of both. Course materials are published openly whenever I can. I also work on A2ForBois, a project to renew training in the forest-wood sector."
+  },
+  {
+    "objectID": "teaching/index.html#major-direction",
+    "href": "teaching/index.html#major-direction",
+    "title": "Teaching",
+    "section": "Major direction",
+    "text": "Major direction\n\n\n\n    \n    \n    \n    \n        \n            \n        \n        \n            \n            \n                Forest Information and Resource Strategies (FIRS)\n            \n            \n            AgroParisTech | M.Sc. 2 | Taught in English | First cohort 2026\n            \n            \n            \n            The major brings together forest information systems, forest economics, and forest policy. It works on one question: how to secure the resources that forest systems provide while those systems are under climate and health pressure.\n            \n            \n            \n                \n                \n                    \n                         About the major\n                    \n                \n                \n                \n                    \n                         Institutional page\n                    \n                \n                \n                \n                    \n                         Video\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/index.html#open-materials",
+    "href": "teaching/index.html#open-materials",
+    "title": "Teaching",
+    "section": "Open materials",
+    "text": "Open materials\n\n\n\n    \n    \n    \n    \n        \n            \n        \n        \n            \n            \n                SIGNAL: from disturbance to decision\n            \n            \n            AgroParisTech | FIRS (M.Sc. 2) | Materials in French\n            \n            \n            \n            A serious game I designed and run to open the FIRS year, played by groups of five to six students in an hour and a half. Each group draws an event card presenting a real European forest shock, writes in one sentence the commission a decision-maker puts to it, and works backward to build the chain that answers it: signal, data, processing, product, decision-maker. Ninety-two cards, a four-sheet A3 board, a persona sheet, a resource booklet, and the rules, generated into print-ready PDF and published under CC BY 4.0, so they can be reprinted, translated, and adapted with attribution.\n            \n            \n            \n                \n                \n                    \n                         About the game\n                    \n                \n                \n                \n                    \n                         Page en français\n                    \n                \n                \n                \n                    \n                         Download the kit (ZIP, 2 MB)\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/index.html#current-courses",
+    "href": "teaching/index.html#current-courses",
+    "title": "Teaching",
+    "section": "Current courses",
+    "text": "Current courses\n\n\n\n    \n    \n    \n    \n        \n            \n        \n        \n            \n            \n                Modeling and model-assisted prospective for forests and forest sectors\n            \n            \n            AgroParisTech | FIRS (M.Sc. 2) | English | Since 2026\n            \n            \n            \n            With Antonello Lobianco\n            \n            \n            Students learn good programming practices to design and run quantitative models for forestry problems. They work in Python, R, and Julia, focusing on the reproducibility of data science projects: version control with Git, environment management, and workflows.\n            \n            \n            \n                \n                \n                    \n                         Course page\n                    \n                \n                \n                \n                    \n                         Syllabus\n                    \n                \n                \n                \n                    \n                         Materials\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n    \n    \n    \n        \n            \n        \n        \n            \n            \n                International markets of wood\n            \n            \n            AgroParisTech | FIRS (M.Sc. 2) | English | Since 2026\n            \n            \n            \n            With Clément Nedoncelle\n            \n            \n            Global wood value chains, their determinants, and the trade policies that govern them: illegal logging, imported deforestation, leakage, certification, and supply disruption. Students use international trade databases to build a strategic diagnosis, written up as a synthesis note in English.\n            \n            \n            \n                \n                \n                    \n                         Course page\n                    \n                \n                \n                \n                    \n                         Syllabus\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n    \n    \n    \n        \n            \n        \n        \n            \n            \n                Wood uses in a global bioeconomy perspective\n            \n            \n            AgroParisTech | FIRS (M.Sc. 2) | English | Since 2026\n            \n            \n            \n            With Meriem Fournier\n            \n            \n            Wood value chains, from harvest to finished product: what wood products contribute to carbon storage and climate mitigation, and the European policy frameworks for supplying and using the resource. Students work in groups on a value chain of their own and present it as a scientific poster.\n            \n            \n            \n                \n                \n                    \n                         Course page\n                    \n                \n                \n                \n                    \n                         Syllabus\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n    \n    \n    \n        \n            \n        \n        \n            \n            \n                Forest-wood sector and the marketing of forest products\n            \n            \n            AgroParisTech | Forest Science major (M.Sc. 1) | French | Since 2024\n            \n            \n            \n            The unit follows wood along the sector: its uses through time, the actors of the forest-wood sector, the value chain, international trade, and the marketing of wood in France and for export. It includes a trade game and a one-day industrial visit to a sawmill and a hardwood processor.\n            \n            \n            \n                \n                \n                    \n                         Course page\n                    \n                \n                \n                \n                    \n                         Page en français\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n    \n    \n    \n        \n            \n        \n        \n            \n            \n                R and GIS refresher\n            \n            \n            AgroParisTech | Forest Management major (M.Sc. 2) | French | 2024, returning in 2027\n            \n            \n            \n            Students revisited the basics of R, reproducible practice, and version control, then spatial analysis, and applied them to micro-projects of their own on public forest data.\n            \n            \n            \n                \n                \n                    \n                         Course page\n                    \n                \n                \n                \n                    \n                         Page en français\n                    \n                \n                \n                \n                    \n                         Materials\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n    \n    \n    \n        \n            \n        \n        \n            \n            \n                Forest-wood sector student project\n            \n            \n            Université de Lorraine and AgroParisTech | Master AETPF, Forêt-Bois track (M.Sc. 2) | French | 2022–2023, then since 2024\n            \n            \n            \n            With Holger Wernsdorfer, Fleur Longuetaud, Hans-Ulrich Dietz, and Maylis Ferry\n            \n            \n            The UE 901 group project of the master's Forêt-Bois track. Each year, students go and meet the stakeholders of the forest-wood sector and conduct semi-structured interviews on a topical question. I co-supervise the project.\n            \n            \n            \n                \n                \n                    \n                         Course page\n                    \n                \n                \n                \n                    \n                         Page en français\n                    \n                \n                \n            \n            \n        \n    \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/index.html#past-and-occasional-teaching",
+    "href": "teaching/index.html#past-and-occasional-teaching",
+    "title": "Teaching",
+    "section": "Past and occasional teaching",
+    "text": "Past and occasional teaching\n\n\n\n    \n    \n    \n    \n        The French forest-wood sector: economic organization and development issues\n        \n        AgroParisTech Executive | Continuing professional education | Taught in French | 2025\n        \n    \n    \n    \n    \n    \n    \n        International trade in wood products\n        \n        Université de Technologie de Troyes | Erasmus Mundus BIOREF | Taught in English | 2022–2024\n        \n    \n    \n    \n    \n    \n    \n        International trade in wood products\n        \n        AgroParisTech | RFF major (M.Sc. 2) | Taught in French | 2019–2023\n        \n    \n    \n    \n    \n    \n    \n        Bioenergy economics and geopolitics\n        \n        AgroParisTech and Université de Lorraine | Master AETPF, Forêt-Bois track (M.Sc. 2) | Taught in French | 2019–2023\n        \n    \n    \n    \n    \n    \n    \n        Forest economics: forest, wood and global issues\n        \n        Université de Montpellier | Master Sciences du bois (M.Sc. 1) | Taught in French | 2021–2023\n        \n    \n    \n    \n    \n    \n    \n        Forest-based bioeconomy\n        \n        AgroParisTech and Université de Lorraine | Master AETPF, Forêt-Bois track (M.Sc. 2) | Taught in French | 2020\n        \n    \n    \n    \n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/r-gis/index.html",
+    "href": "teaching/r-gis/index.html",
+    "title": "R and GIS refresher",
+    "section": "",
+    "text": "I taught this refresher in the Forest Management (GF, M.Sc. 2) major at AgroParisTech Nancy, alongside the mountain forestry and natural risk prevention course unit. Students revisited the basics of R, reproducible practice, and version control, then spatial analysis, and applied them to micro-projects of their own on public forest data.\nThe course ran in 2024 and returns in 2027."
+  },
+  {
+    "objectID": "teaching/r-gis/index.html#about",
+    "href": "teaching/r-gis/index.html#about",
+    "title": "R and GIS refresher",
+    "section": "",
+    "text": "I taught this refresher in the Forest Management (GF, M.Sc. 2) major at AgroParisTech Nancy, alongside the mountain forestry and natural risk prevention course unit. Students revisited the basics of R, reproducible practice, and version control, then spatial analysis, and applied them to micro-projects of their own on public forest data.\nThe course ran in 2024 and returns in 2027."
+  },
+  {
+    "objectID": "teaching/r-gis/index.html#skills",
+    "href": "teaching/r-gis/index.html#skills",
+    "title": "R and GIS refresher",
+    "section": "Skills",
+    "text": "Skills\n\nHandle data and write reusable functions in R.\nRetrieve, process, and map spatial data.\nRun a team project with git and GitHub.\nStructure a reproducible data science project."
+  },
+  {
+    "objectID": "teaching/r-gis/index.html#projects",
+    "href": "teaching/r-gis/index.html#projects",
+    "title": "R and GIS refresher",
+    "section": "Projects",
+    "text": "Projects\n\n\n\n    2024-2025\n    \n    \n    \n    \n        \n        Subject 1: Extracting tree growth by species from National Forest Inventory plots within a buffer zone\n        \n        Subject 2: Exploring climate data (DRIAS, Météo-France) to map forest fire risk\n        \n        Subject 3: Automated retrieval of heritage constraints: historic monuments, listed and registered sites\n        \n        Subject 4: Mapping harvestable areas from skidding distance and terrain slope\n        \n        Subject 5: Assessing public visitor pressure on a forest\n        \n        Subject 6: Detecting skid trails in a stand from LiDAR data\n        \n    \n    \n\n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/r-gis/index.html#assessment",
+    "href": "teaching/r-gis/index.html#assessment",
+    "title": "R and GIS refresher",
+    "section": "Assessment",
+    "text": "Assessment\nA group project on a proposed topic, which produces a reusable R function, a report on GitHub, and an oral presentation."
+  },
+  {
+    "objectID": "teaching/r-gis/index.html#resources",
+    "href": "teaching/r-gis/index.html#resources",
+    "title": "R and GIS refresher",
+    "section": "Resources",
+    "text": "Resources\nThe handouts of the course repository. They are written in French.\n\nQuelques notions de base sur R — the basics of the language.\nIntroduction à la programmation fonctionnelle — writing functions instead of copying and pasting.\nDépannage et comment trouver de l’aide — avoiding the common errors of data analysis in R.\nBonnes pratiques dans l’utilisation de R pour l’analyse de données — good practice.\nIntroduction à GitHub pour le contrôle de version — keeping track of code and of its many versions.\nScience des données spatiales avec R — spatial data science.\n\n\nLast updated: 23 December 2026"
+  },
+  {
+    "objectID": "teaching/signal/index.html",
+    "href": "teaching/signal/index.html",
+    "title": "SIGNAL",
+    "section": "",
+    "text": "SIGNAL is a serious game I designed and run to open the FIRS year. Each group of students starts from a real shock in European forests: the spruce bark beetle crisis, megafires, or the rise of US tariffs, for example. Each group chooses the decision-maker it has to provide proof and answers to, then puts in place everything that decision-maker needs.\nThe game plays the whole year in miniature: producing information, putting it in context, and using it for a decision. The kit is in French only, but you may translate it."
+  },
+  {
+    "objectID": "teaching/signal/index.html#about",
+    "href": "teaching/signal/index.html#about",
+    "title": "SIGNAL",
+    "section": "",
+    "text": "SIGNAL is a serious game I designed and run to open the FIRS year. Each group of students starts from a real shock in European forests: the spruce bark beetle crisis, megafires, or the rise of US tariffs, for example. Each group chooses the decision-maker it has to provide proof and answers to, then puts in place everything that decision-maker needs.\nThe game plays the whole year in miniature: producing information, putting it in context, and using it for a decision. The kit is in French only, but you may translate it."
+  },
+  {
+    "objectID": "teaching/signal/index.html#the-chain",
+    "href": "teaching/signal/index.html#the-chain",
+    "title": "SIGNAL",
+    "section": "The chain",
+    "text": "The chain\nOnce the shock is chosen, the chain is built backward, from the decision-maker to the data. This is close to how professionals work: start from the decision, not from the data you happen to have.\n\n  \n    Start\n    Signal\n    The shock, the event, the disturbance. What happens in the real world.\n  \n  \n    Built 3rd\n    Data\n    What is acquired, by whom, at what date, at what scale, under what license.\n  \n  \n    Built 3rd\n    Processing\n    What turns the data into a result — and has to be replayable.\n  \n  \n    Built 2nd\n    Product\n    The form in which the result travels and becomes readable.\n  \n  \n    Built 1st\n    Decision-maker\n    Who decides, on what horizon, and with what demand for proof."
+  },
+  {
+    "objectID": "teaching/signal/index.html#how-a-game-unfolds",
+    "href": "teaching/signal/index.html#how-a-game-unfolds",
+    "title": "SIGNAL",
+    "section": "How a game unfolds",
+    "text": "How a game unfolds\n\n\n1. The shock. Each group draws five event cards and keeps one, or two if it finds them linked, by looking at the front only. The back gives two sourced figures, two questions, and the decision-makers the group may choose from.\n\n\n\n\nThe back of an event card: two figures, two questions, the decision-makers.\n\n\n\n\n\n2. The decision-maker and the commission. The group picks a decision-maker, then turns the card over to find out what proof is needed and by when. It writes its commission in one sentence at the top of the board: produce what, at what scale, by when, for what decision. Everything else is judged against it.\n\n\n\n\nThe first of the four A3 sheets of the board.\n\n\n\n3. The product. The group chooses two products at most, addressed to that decision-maker.\n\n\n4. The data and the processing. In each of four waves, five data cards and five processing cards arrive. The group reads them all, keeps one of each, and discards the others for good.\n\n\n\n\nA data card, front: its seal says what it combines with.\n\n\n\n\n\n5. The grains of sand. The game master plants three grain-of-sand cards on the chain. The group shows how the chain copes, or writes on a red post-it what it gives up knowing. Each group then has five minutes to present its chain and to answer one question: did it meet its own commission?\n\n\n\n\nA grain-of-sand card.\n\n\n\nThe session ends with a persona sheet, which each student fills in alone."
+  },
+  {
+    "objectID": "teaching/signal/index.html#what-students-learn",
+    "href": "teaching/signal/index.html#what-students-learn",
+    "title": "SIGNAL",
+    "section": "What students learn",
+    "text": "What students learn\n\nTo start from a decision and its needs, not from the data available.\nTo question a source: who produced it, when, at what scale, under what license.\nTo say clearly what they do not know.\n\nThere is no answer key. “No, and here is exactly what is missing” is worth more than a poorly supported “yes”. Two groups never build the same chain, because they were never asked the same question."
+  },
+  {
+    "objectID": "teaching/signal/index.html#run-it-yourself",
+    "href": "teaching/signal/index.html#run-it-yourself",
+    "title": "SIGNAL",
+    "section": "Run it yourself",
+    "text": "Run it yourself\nYou need one game master, who keeps time and plants the grains of sand, and one or more groups of five to six players. Print one full set of cards for each group.\nFor each group:\n\none full set of cards (92 cards in six decks)\none board: four A3 sheets, hung side by side, on 1.70 m of wall or whiteboard\ntwo resource booklets\none copy of the rules on one page (last page of the rules and run sheet)\none persona sheet per player\nyellow and red post-its, pencils, and adhesive putty\n\nThe cards print on A4, four to a sheet, with crop marks. Print them double-sided, except the grain-of-sand cards, which are single-sided.\n\n\nThe 10 files of the kit\n\n\n\n\n\n\n\n\nFile\nWhat it is\nPages\nSize\n\n\n\n\nplanche-chaine-a3.pdf\nThe chain board, four A3 sheets per group\n4\n230 KB\n\n\ncartes-evenements.pdf\n18 event cards, in two half-decks\n10\n500 KB\n\n\ncartes-decideur.pdf\n7 decision-maker cards\n4\n240 KB\n\n\ncartes-produit.pdf\n15 product cards\n8\n300 KB\n\n\ncartes-donnee.pdf\n20 data cards\n10\n460 KB\n\n\ncartes-traitement.pdf\n20 processing cards\n10\n510 KB\n\n\ncartes-grains-de-sable.pdf\n12 grain-of-sand cards\n3\n160 KB\n\n\nfiche-persona.pdf\nThe professional persona sheet\n2\n210 KB\n\n\nlivret-ressources.pdf\nThe resource booklet: rules in brief, the four seals, a glossary\n4\n290 KB\n\n\nregles-et-deroule.pdf\nThe rules and the run of a session\n8\n480 KB\n\n\n\n\nThe ZIP holds the same 10 files, plus a README with the author and the license."
+  },
+  {
+    "objectID": "teaching/signal/index.html#reuse-and-credit",
+    "href": "teaching/signal/index.html#reuse-and-credit",
+    "title": "SIGNAL",
+    "section": "Reuse and credit",
+    "text": "Reuse and credit\nThe whole kit is published under CC BY 4.0. You may reprint, translate, and adapt it, including commercially, as long as you credit the source:\n\nMathieu, V. (2026). SIGNAL: from disturbance to decision [serious game]. AgroParisTech. CC BY 4.0. https://vlmathieu.github.io/teaching/signal/\n\nIf you run it with your own students, in French or in translation, I would like to hear how it went: valentin.mathieu@agroparistech.fr.\n\nLast updated: 23 December 2026"
+  },
+  {
+    "objectID": "teaching/uc32-trade/index.html",
+    "href": "teaching/uc32-trade/index.html",
+    "title": "International markets of wood",
+    "section": "",
+    "text": "With Clément Nedoncelle (UMR BETA, INRAE), I lead this course unit on global wood value chains, their determinants, and the trade policies that govern them. It covers illegal logging, imported deforestation, leakage, certification, and supply disruption.\nStudents use international trade databases (UN Comtrade, BACI-CEPII, FAOSTAT, Eurostat) to build a strategic diagnosis, written up as a synthesis note in English and defended orally."
+  },
+  {
+    "objectID": "teaching/uc32-trade/index.html#about",
+    "href": "teaching/uc32-trade/index.html#about",
+    "title": "International markets of wood",
+    "section": "",
+    "text": "With Clément Nedoncelle (UMR BETA, INRAE), I lead this course unit on global wood value chains, their determinants, and the trade policies that govern them. It covers illegal logging, imported deforestation, leakage, certification, and supply disruption.\nStudents use international trade databases (UN Comtrade, BACI-CEPII, FAOSTAT, Eurostat) to build a strategic diagnosis, written up as a synthesis note in English and defended orally."
+  },
+  {
+    "objectID": "teaching/uc32-trade/index.html#skills",
+    "href": "teaching/uc32-trade/index.html#skills",
+    "title": "International markets of wood",
+    "section": "Skills",
+    "text": "Skills\n\nAnalyze global wood product value chains and their economic determinants: key players, trade flows, trends, and access to markets.\nInterpret how international policies and agreements — European regulations, trade barriers, and trade disputes — bear on trade in wood products.\nAssess the main issues of international wood trade: illegal logging, deforestation, certification, and supply disruption.\nDraw on international trade data to produce a strategic diagnosis on securing a resource, on investment, and on sustainability.\nCommunicate an analysis as a synthesis note in English and as an argued oral presentation."
+  },
+  {
+    "objectID": "teaching/uc32-trade/index.html#programme",
+    "href": "teaching/uc32-trade/index.html#programme",
+    "title": "International markets of wood",
+    "section": "Program",
+    "text": "Program\n\n\n\n    2026-2027\n    \n        \n        \n            18 Jan.\n            \n                Unit introduction; global wood products trade: players, flows, and market dynamics\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            18–19 Jan.\n            \n                Key issues in international wood trade\n                \n                Clément Nedoncelle (INRAE)\n                \n                \n            \n        \n        \n        \n            18–19 Jan.\n            \n                Hands-on trade data (1): discovering and handling trade databases\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            19–20 Jan.\n            \n                Hands-on trade data (2): getting started with the case study\n                \n                Valentin Mathieu (AgroParisTech), Clément Nedoncelle (INRAE)\n                \n                \n            \n        \n        \n        \n            20–21 Jan.\n            \n                Trade strategies in practice: insights from professionals\n                \n                Guest speakers\n                \n                \n            \n        \n        \n        \n            20–25 Jan.\n            \n                Case study: group work\n                \n                Valentin Mathieu (AgroParisTech)\n                \n                \n            \n        \n        \n        \n            25 Jan.\n            \n                Case study seminar: presentations and peer review\n                \n                Valentin Mathieu (AgroParisTech), Clément Nedoncelle (INRAE)\n                \n                \n            \n        \n        \n    \n\n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/uc32-trade/index.html#assessment",
+    "href": "teaching/uc32-trade/index.html#assessment",
+    "title": "International markets of wood",
+    "section": "Assessment",
+    "text": "Assessment\nA case study carried out in groups, in three parts: a synthesis note in English, an oral presentation of its conclusions, and a cross-evaluation in which one group marks another’s work. The group also hands in its analysis repository.\nMarks go on the rigor of the trade data analysis and the relevance of the sources, on the literature review and the framing of the case, on the strategic value of the conclusions, on the quality of the written English, and on the critical judgment shown in the oral and in the cross-evaluation."
+  },
+  {
+    "objectID": "teaching/uc32-trade/index.html#resources",
+    "href": "teaching/uc32-trade/index.html#resources",
+    "title": "International markets of wood",
+    "section": "Resources",
+    "text": "Resources\n\nAbman, R., & Lundberg, C. (2020). Does free trade increase deforestation? The effects of regional trade agreements. Journal of the Association of Environmental and Resource Economists, 7(1), 35–72. https://doi.org/10.1086/705787\nAbman, R., Lundberg, C., & Ruta, M. (2024). The effectiveness of environmental provisions in regional trade agreements. Journal of the European Economic Association, jvae023. https://doi.org/10.1093/jeea/jvae023\nFarrokhi, F., Kang, E., Pellegrina, H., & Sotelo, S. (2023). Deforestation: a global and dynamic perspective. https://public.websites.umich.edu/ssotelo/research/FKPS_deforestationGE.pdf\nHead, K., & Mayer, T. (2014). Gravity equations: workhorse, toolkit, and cookbook. In Handbook of International Economics, 4, 131–195. Elsevier.\nKöthke, M., Lippe, M., & Elsasser, P. (2023). Comparing the former EUTR and upcoming EUDR: some implications for private sector and authorities. Forest Policy and Economics, 157, 103079. https://doi.org/10.1016/j.forpol.2023.103079\nLiu, Z., Ma, H., Wang, Z., & Xie, C. (2026). Commodity supply disruptions under geopolitical risk: a general equilibrium assessment. Review of International Economics, roie.70070. https://doi.org/10.1111/roie.70070\nYotov, Y. V. (2022). Gravity at sixty: the bijou of trade (School of Economics Working Paper Series 2022-1). LeBow College of Business, Drexel University. https://ideas.repec.org/p/ris/drxlwp/2022_001.html\nYotov, Y. V., Piermartini, R., Monteiro, J.-A., & Larch, M. (2016). An advanced guide to trade policy analysis: the structural gravity model. WTO. https://doi.org/10.30875/abc0167e-en"
+  },
+  {
+    "objectID": "teaching/uc32-trade/index.html#related-work",
+    "href": "teaching/uc32-trade/index.html#related-work",
+    "title": "International markets of wood",
+    "section": "Related work",
+    "text": "Related work\n\nMathieu, V., & Nedoncelle, C. (2027). Indiscriminate barriers: The trade effects of due diligence policies in global timber markets\nMathieu, V., & Shanafelt, D. W. (2026). Concentration and polarization of the international roundwood trade: A network analysis\n\n\nLast updated: 23 December 2026"
+  }
+]
