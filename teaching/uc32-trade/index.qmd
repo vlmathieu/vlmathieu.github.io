@@ -1,0 +1,124 @@
+---
+title: "International markets of wood"
+description: "FIRS course unit 3.2 at AgroParisTech: global wood value chains, their determinants, and the trade policies that govern them."
+course:
+  logo: ../logos/uc32-trade.svg
+  facts:
+    - AgroParisTech
+    - FIRS (M.Sc. 2)
+    - English
+    - Since 2026
+  with: Clément Nedoncelle
+  with-url: "https://sites.google.com/view/nedoncelle"
+  buttons:
+    - label: Syllabus
+      url: /files/teaching/syllabus/uc32-syllabus-trade.pdf
+      icon: svg-icon icon-pdf
+listing:
+  - id: sessions
+    contents: sessions.yml
+    template: ../../html/teaching/sessions.ejs
+    template-params:
+      lang: en
+  # Uncomment when projects.yml has topics
+  # - id: projects
+  #   contents: projects.yml
+  #   template: ../../html/teaching/projects.ejs
+  #   template-params:
+  #     lang: en
+body-classes: hide-meta
+toc: true
+toc-location: right
+toc-title: Contents
+updated: "23 December 2026"
+author-meta: "Valentin Mathieu"
+---
+
+## About
+
+With [Clément Nedoncelle](https://sites.google.com/view/nedoncelle) (UMR BETA, 
+INRAE), I lead this course unit on global wood value chains, their
+determinants, and the trade policies that govern them. It covers illegal
+logging, imported deforestation, leakage, certification, and supply
+disruption.
+
+Students use international trade databases (UN Comtrade, BACI-CEPII, FAOSTAT,
+Eurostat) to build a strategic diagnosis, written up as a synthesis note in
+English and defended orally.
+
+## Skills
+
+- Analyze global wood product value chains and their economic determinants: key
+  players, trade flows, trends, and access to markets.
+- Interpret how international policies and agreements — European regulations,
+  trade barriers, and trade disputes — bear on trade in wood products.
+- Assess the main issues of international wood trade: illegal logging,
+  deforestation, certification, and supply disruption.
+- Draw on international trade data to produce a strategic diagnosis on securing
+  a resource, on investment, and on sustainability.
+- Communicate an analysis as a synthesis note in English and as an argued oral
+  presentation.
+
+## Program {#programme}
+
+:::{#sessions}
+:::
+
+<!-- Uncomment when projects.yml has topics
+## Projects
+:::{#projects}
+:::
+-->
+
+## Assessment
+
+A case study carried out in groups, in three parts: a synthesis note in
+English, an oral presentation of its conclusions, and a cross-evaluation in
+which one group marks another's work. The group also hands in its analysis
+repository.
+
+Marks go on the rigor of the trade data analysis and the relevance
+of the sources, on the literature review and the framing of the case, on the
+strategic value of the conclusions, on the quality of the written English, and
+on the critical judgment shown in the oral and in the cross-evaluation.
+
+## Resources
+
+- Abman, R., & Lundberg, C. (2020). Does free trade increase deforestation? The
+  effects of regional trade agreements. *Journal of the Association of
+  Environmental and Resource Economists*, 7(1), 35–72.
+  <https://doi.org/10.1086/705787>
+- Abman, R., Lundberg, C., & Ruta, M. (2024). The effectiveness of
+  environmental provisions in regional trade agreements. *Journal of the
+  European Economic Association*, jvae023. <https://doi.org/10.1093/jeea/jvae023>
+- Farrokhi, F., Kang, E., Pellegrina, H., & Sotelo, S. (2023). *Deforestation:
+  a global and dynamic perspective*.
+  <https://public.websites.umich.edu/ssotelo/research/FKPS_deforestationGE.pdf>
+- Head, K., & Mayer, T. (2014). Gravity equations: workhorse, toolkit, and
+  cookbook. In *Handbook of International Economics*, 4, 131–195. Elsevier.
+- Köthke, M., Lippe, M., & Elsasser, P. (2023). Comparing the former EUTR and
+  upcoming EUDR: some implications for private sector and authorities.
+  *Forest Policy and Economics*, 157, 103079.
+  <https://doi.org/10.1016/j.forpol.2023.103079>
+- Liu, Z., Ma, H., Wang, Z., & Xie, C. (2026). Commodity supply disruptions
+  under geopolitical risk: a general equilibrium assessment. *Review of
+  International Economics*, roie.70070. <https://doi.org/10.1111/roie.70070>
+- Yotov, Y. V. (2022). *Gravity at sixty: the bijou of trade* (School of
+  Economics Working Paper Series 2022-1). LeBow College of Business, Drexel
+  University. <https://ideas.repec.org/p/ris/drxlwp/2022_001.html>
+- Yotov, Y. V., Piermartini, R., Monteiro, J.-A., & Larch, M. (2016).
+  *An advanced guide to trade policy analysis: the structural gravity model*.
+  WTO. <https://doi.org/10.30875/abc0167e-en>
+
+## Related work
+
+- Mathieu, V., & Nedoncelle, C. (2027). [Indiscriminate barriers: The trade
+  effects of due diligence policies in global timber
+  markets](/research/articles/mathieu2027indiscriminate/)
+- Mathieu, V., & Shanafelt, D. W. (2026). [Concentration and polarization of
+  the international roundwood trade: A network
+  analysis](/research/working-papers/mathieu_shanafelt_2026/)
+
+::: {.course-updated}
+Last updated: {{< meta updated >}}
+:::

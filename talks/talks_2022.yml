@@ -1,0 +1,75 @@
+- title: "Structure and recent dynamics of the industrial roundwood trade from a network analysis perspective: towards a monopsonistic situation?"
+  paper: roundwood-network
+  date: 2022-12-16
+  description: "<a href='https://www.sfer.asso.fr/event/view/48'>16th social science research days (JRSS)</a>, Société Française d'Économie Rurale (SFER)"
+  location: "Clermont-Ferrand, France"
+  links:
+    - name: Slides
+      url: /files/talks/2022-12-jrss-clermont.pdf
+      icon: svg-icon icon-slides
+    - name: Full text
+      url: /files/research/2026-mathieu-shanafelt-R3.pdf
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: https://hal.science/hal-05743921
+      icon: svg-icon icon-hal
+    - name: Code
+      url: https://github.com/vlmathieu/trade_network_analysis
+      icon: fa-brands fa-github
+
+- title: "Structure and recent dynamics of the industrial roundwood trade from a network analysis perspective: towards a monopsonistic situation?"
+  paper: roundwood-network
+  date: 2022-10-20
+  description: "<a href='https://www.brgm.fr/en/event/symposium/deepsurf-2022-event'>DEEPSURF 2022 Energy and Ecological transition international conference</a>, Lorraine Université d'Excellence, Université de Lorraine"
+  location: "Nancy, France"
+  links:
+    - name: Slides
+      url: /files/talks/2022-10-deepsurf-nancy.pdf
+      icon: svg-icon icon-slides
+    - name: Full text
+      url: /files/research/2026-mathieu-shanafelt-R3.pdf
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: https://hal.science/hal-05743921
+      icon: svg-icon icon-hal
+    - name: Code
+      url: https://github.com/vlmathieu/trade_network_analysis
+      icon: fa-brands fa-github
+
+- title: "Structure and recent dynamics of the industrial roundwood trade from a network analysis perspective: towards a monopsonistic situation?"
+  paper: roundwood-network
+  date: 2022-10-11
+  description: "<a href='https://labex-doc-postdoc-day-2022.journees.inrae.fr'>PhD and postdoc days of the LabEx ARBRE</a>, INRAE"
+  location: "Champenoux, France"
+  links:
+    - name: Slides
+      url: /files/talks/2022-10-labex-arbre-post-doc-days.pdf
+      icon: svg-icon icon-slides
+    - name: Full text
+      url: /files/research/2026-mathieu-shanafelt-R3.pdf
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: https://hal.science/hal-05743921
+      icon: svg-icon icon-hal
+    - name: Code
+      url: https://github.com/vlmathieu/trade_network_analysis
+      icon: fa-brands fa-github
+
+- title: "Structure and recent dynamics of the industrial roundwood trade from a network analysis perspective"
+  paper: roundwood-network
+  date: 2022-09-09
+  description: "<a href='https://faere2022.sciencesconf.org'>9th annual conference of the French Association of Environmental and Resource Economists (FAERE)</a>, Université de Rouen Normandie"
+  location: "Rouen, France"
+  links:
+    - name: Slides
+      url: /files/talks/2022-09-faere-rouen.pdf
+      icon: svg-icon icon-slides
+    - name: Full text
+      url: /files/research/2026-mathieu-shanafelt-R3.pdf
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: https://hal.science/hal-05743921
+      icon: svg-icon icon-hal
+    - name: Code
+      url: https://github.com/vlmathieu/trade_network_analysis
+      icon: fa-brands fa-github

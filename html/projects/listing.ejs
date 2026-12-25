@@ -1,0 +1,91 @@
+```{=html}
+<% /* Raw Font Awesome <i> icons here rely on the Font Awesome (fa) shortcodes in the page footer (_quarto.yml) to load Font Awesome; the svg-icon ones come from html/icons/ */ %>
+<%
+    /* The green logo of the project, by slug: projects/logos/<slug>.svg. The
+       slug is the project's folder, i.e. the last but one part of its path --
+       which at this point still ends in index.qmd, not index.html. */
+    const slugOf = (item) => item.path.split("/").filter(Boolean).slice(-2)[0];
+
+    /* The funder is shown once, in the subtitle, as a tag of its own; so it is
+       taken out of the tag row below, which is topics and methods. */
+    const funders = (item) => item.funders || [];
+%>
+<div class="projects project-list">
+<ul class="list">
+    <% for (const item of items) { %>
+        <li class="project" <%= metadataAttrs(item) %>>
+            <div class="project-entry">
+                <div class="logo">
+                    <img src="/projects/logos/<%= slugOf(item) %>.svg" alt="" />
+                </div>
+                <div class="body">
+                    <p class="project-title">
+                        <a href="<%- item.path %>"><%= item.title %></a>
+                        <% if (item.status) { %>
+                        <span class="pub-status"><span class="pub-status-badge"><%= item.status %></span></span>
+                        <% } %>
+                    </p>
+
+                    <% /* Funder, dates, role: one muted line, the funder a tag
+                           that filters the page like any other. */ %>
+                    <p class="project-meta">
+                        <% const bits = []; %>
+                        <% for (const f of funders(item)) { %>
+                            <% bits.push(`<a class="project-funder" data-category-group="funder" href="#category=${encodeURIComponent(f)}" onclick="window.quartoListingCategory('${utils.b64encode(f)}'); return false;">${f}</a>`); %>
+                        <% } %>
+                        <% if (item.dates) { bits.push(item.dates); } %>
+                        <% for (const r of (item["role-short"] || [])) { bits.push(r); } %>
+                        <% /* Quarto's EJS is the old flavour: `<%=` writes raw, `<%-` escapes */ %>
+                        <%= bits.join(" &middot; ") %>
+                    </p>
+
+                    <% if (item.question) { %>
+                    <p class="project-question"><%= item.question %></p>
+                    <% } %>
+
+                    <% /* The tags, as build-references.lua flattened them:
+                           topics, then methods, then funders. The funder is
+                           already in the line above, so it is dropped here;
+                           each remaining tag says which group it is in, so the
+                           Topics and Methods menus (html/listing-filter.html)
+                           read the groups off the page. */ %>
+                    <% if (item.categories) { %>
+                    <% const methods = new Set(item.methods || []); %>
+                    <% const shown = item.categories.filter((c) => !funders(item).includes(c)); %>
+                    <% if (shown.length) { %>
+                    <div class="project-categories">
+                        <% for (const cat of shown) { %>
+                        <div class="project-category" data-category-group="<%= methods.has(cat) ? 'method' : 'topic' %>"><a href="#category=<%= encodeURIComponent(cat) %>" onclick="window.quartoListingCategory('<%= utils.b64encode(cat) %>'); return false;">
+                                <%= cat %>
+                            </a></div>
+                        <% } %>
+                    </div>
+                    <% } %>
+                    <% } %>
+
+                </div>
+            </div>
+
+            <% /* The band sits under the whole entry, logo column included,
+                   flush with the entry's bar, exactly as on Research. */ %>
+            <div class="project-details-listing">
+                <ul class="project-links">
+                    <li class="project-link details">
+                        <a href="<%- item.path %>">
+                            <i class="fa-solid fa-circle-info"></i> Full details »
+                        </a>
+                    </li>
+                    <% for (const link of (item.links || [])) { %>
+                    <li class="project-link">
+                        <a href="<%- link.url %>">
+                            <i class="<%- link.icon %>"></i> <%= link.name %>
+                        </a>
+                    </li>
+                    <% } %>
+                </ul>
+            </div>
+        </li>
+        <% } %>
+</ul>
+</div>
+```

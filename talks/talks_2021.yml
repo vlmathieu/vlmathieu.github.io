@@ -1,0 +1,11 @@
+- title: "La Chine et le commerce de bois"
+  date: 2021-11-16
+  description: "Conference and panel discussion <em>(in French)</em>"
+  location: "Nancy, France"
+  links:
+    - name: Slides
+      url: /files/talks/2021-11-ifsa-conference-nancy.pdf
+      icon: svg-icon icon-slides
+    - name: Video
+      url: https://www.youtube.com/live/ei5Jpq60BJk
+      icon: fa-brands fa-youtube

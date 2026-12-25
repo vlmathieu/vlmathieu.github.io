@@ -1,0 +1,53 @@
+---
+title: "Hy-C-Green project: Evaluation of the economic and environmental impacts of the implementation of a forest biorefinery in the Grand Est region"
+description: |
+  A project report on the economic and environmental impacts of a forest
+  biorefinery in the Grand Est region.
+author:
+  - name: Valentin Mathieu
+    url: https://vlmathieu.github.io
+    orcid: 0000-0002-0696-6979
+    affiliation: INRA, UMR BETA
+date: 2020-01-01
+date-format: "YYYY"
+topics:
+  - Bioeconomy
+  - Forest sector
+methods:
+  - Spatial analysis
+keywords:
+  - Decision support tools
+  - Spatial analysis
+  - Biorefinery
+  - Hydrogen
+pub-info:
+  hal: hal-04920115
+  links:
+    - name: Full text
+      url: "/files/research/2020-mathieu-report.pdf"
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: "https://hal.science/hal-04920115"
+      icon: svg-icon icon-hal
+citation:
+  type: report
+  citation-key: mathieu-hal-04920115
+  title: "Hy-C-Green project: Evaluation of the economic and environmental impacts of the implementation of a forest biorefinery in the Grand Est region"
+  publisher: "INRA"
+  issued: "2020"
+---
+
+## Abstract
+
+This report assesses five scenarios for setting up a forest biorefinery in the
+Grand Est region of France. The scenarios are compared on six criteria drawn
+from the literature and from real cases. Two of them are studied with spatial
+data: competition with existing forest-wood companies, and pressure on the
+forest resource. The analysis combines a study of how these companies cluster
+in space with a model of the probability that a tree is harvested. The result
+is a tool to support discussion, produced at an early stage of the Hy-C-Green
+project, before the site and the process were chosen.
+
+## Citation
+
+{{< bibtex >}}

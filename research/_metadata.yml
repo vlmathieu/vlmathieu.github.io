@@ -1,0 +1,40 @@
+# Date format
+date-format: "MMMM YYYY"
+
+# Default for table of contents
+toc: true
+toc-title: Contents
+toc-location: left
+
+# Default knitr options
+execute:
+  echo: false
+  message: false
+  warning: false
+
+include-back-link: true
+
+format:
+  html:
+    template-partials:
+      - ../html/research/title-block.html
+      # Quarto's metadata block, plus a HAL row for an item with no DOI, and
+      # the ORCID mark as a self-hosted icon that carries the author's name
+      - ../html/research/title-metadata.html
+      - ../html/research/_title-meta-author.html
+
+# Add citation_* <meta> tags for Google Scholar and Zotero (built from each
+# item's `citation:` front matter)
+google-scholar: true
+
+# The {{< bibtex >}} shortcode prints the entry of files/bib/papers.bib whose
+# key is the page's `citation.citation-key`, in a copyable block
+shortcodes:
+  - ../html/research/bibtex.lua
+
+# Prints the authors' own keywords at the end of the Abstract section, from
+# each page's `keywords:` front matter (the tags are a different thing: see the
+# filter's own comment)
+filters:
+  - ../html/research/keywords.lua
+appendix-cite-as: false

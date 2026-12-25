@@ -1,0 +1,48 @@
+- title: "Wood and Cities: when the Global Urban Archipelago Shapes the Global Wood Demand"
+  paper: wood-and-cities
+  date: 2023-11-30
+  description: "<a href='https://www.beta-economics.fr/evenements/1ere-journee-de-laxe-efe/'>Workshop of the research group Energy, Forest, and Environment</a>, BETA"
+  location: "Sarrebourg, France"
+  links:
+    - name: Slides
+      url: /files/talks/2023-11-axe-efe-sarrebourg.pdf
+      icon: svg-icon icon-slides
+
+- title: "How does the (non-)reliability of wood product trade data affect the estimation of trade models: An econometric analysis of the sources of bias"
+  paper: analysis-source-bias
+  date: 2023-09-07
+  description: "<a href='https://faere2023.sciencesconf.org'>10th annual conference of the FAERE</a>, hosted by CEEM"
+  location: "Montpellier, France"
+  links:
+    - name: Slides
+      url: /files/talks/2023-09-faere-montpellier.pdf
+      icon: svg-icon icon-slides
+
+- title: "How does the (non-)reliability of wood product trade data affect the estimation of trade models: An econometric analysis of the sources of bias"
+  paper: analysis-source-bias
+  date: 2023-05-26
+  description: "<a href='https://chaire-renel.fr/conferenceannuelle2023/'>2nd annual conference of the Natural Resources and Local Economy Chair (RENEL)</a>, hosted by BETA, Université de Lorraine"
+  location: "Metz, France"
+  links:
+    - name: Slides
+      url: /files/talks/2023-05-renel-metz.pdf
+      icon: svg-icon icon-slides
+
+- title: "Structure and recent dynamics of the industrial roundwood trade from a network analysis perspective: towards a monopsonistic situation?"
+  paper: roundwood-network
+  date: 2023-03-16
+  description: "<a href='https://chaire-renel.fr/agenda/seminaire-valentin-mathieu-hybride/'>Seminar of the Natural Resources and Local Economy Chair (RENEL)</a>, Université de Lorraine <em>(in French)</em>"
+  location: "Nancy, France"
+  links:
+    - name: Slides
+      url: /files/talks/2023-03-renel-seminar-nancy.pdf
+      icon: svg-icon icon-slides
+    - name: Full text
+      url: /files/research/2026-mathieu-shanafelt-R3.pdf
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: https://hal.science/hal-05743921
+      icon: svg-icon icon-hal
+    - name: Code
+      url: https://github.com/vlmathieu/trade_network_analysis
+      icon: fa-brands fa-github

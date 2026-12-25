@@ -1,0 +1,62 @@
+---
+title: "Panorama des recherches sur la forêt et le bois du département EcoSocio INRAE"
+# The article is written in French: its title, its formatted reference and its
+# keywords line (it has none) are marked with this, and the abstract with its
+# own div
+pub-lang: fr
+description: |
+  A survey of the forest and wood research carried out in INRAE's EcoSocio
+  department, written in French.
+author:
+  - name: Philippe Delacote
+    url: https://sites.google.com/view/philippedelacote/home
+    orcid: 0000-0002-9888-7193
+    affiliation: INRAE, UMR BETA
+  - name: Valentin Mathieu
+    url: https://vlmathieu.github.io
+    orcid: 0000-0002-0696-6979
+    affiliation: INRAE, UMR BETA
+  - name: Claire Montagné-Huck
+    url: https://www.beta-economics.fr/annuaire/318/montagne-huck_claire/
+    orcid: 0009-0000-4142-4828
+    affiliation: INRAE, UMR BETA
+date: 2023-06-26
+date-format: "D MMMM YYYY"
+doi: 10.22004/ag.econ.336034
+topics:
+  - Forest policy
+  - Bioeconomy
+  - Research
+pub-info:
+  links:
+    - name: Full text
+      url: "/files/research/2023-delacote-mathieu-montagne-huck-article.pdf"
+      icon: svg-icon icon-pdf
+    - name: Published version
+      url: "https://doi.org/10.22004/ag.econ.336034"
+      icon: svg-icon icon-published
+citation:
+  type: article-journal
+  citation-key: delacote2023panorama
+  title: "Panorama des recherches sur la forêt et le bois du département EcoSocio INRAE"
+  container-title: "INRAE Sciences Sociales"
+  volume: "2023"
+  page: "1-4"
+  issued: "2023-06-26"
+---
+
+## Abstract
+
+::: {lang=fr}
+Climat et carbone, risques, biodiversité, artificialisation des sols,
+bioéconomie ; les forêts, dans les régions tempérées comme tropicales, sont à
+l’intersection de nombreux enjeux économiques, sociaux et environnementaux. La
+recherche sur la gestion, la conservation et la valorisation de ces écosystèmes
+particulièrement vulnérables offre des perspectives stimulantes pour analyser
+et comprendre comment les sociétés réagissent face aux crises environnementales
+et comment elles redéfinissent leurs rapports aux ressources naturelles.
+:::
+
+## Citation
+
+{{< bibtex >}}

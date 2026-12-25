@@ -1,0 +1,184 @@
+<script>
+// Companion to Quarto's category filtering for pages with multiple listings
+// (blog, research). Quarto filters every listing on the page but leaves empty
+// sections behind and has no obvious way to clear the filter. This:
+//
+// - hides any section (and its TOC entry) whose listing has no matching items
+// - shows a status bar with the active category, a count, and a "Show all" button
+// - splits the one category menu by group: Topics and Methods (research
+//   pages), plus Funders on the Projects page
+window.document.addEventListener("DOMContentLoaded", () => {
+  const listings = window["quarto-listings"];
+  if (!listings) return;
+
+  const firstListing = document.querySelector(".quarto-listing");
+  const anchor = firstListing?.closest("section") ?? firstListing;
+  if (!anchor) return;
+
+  // Status bar, inserted just before the first listing section
+  const bar = document.createElement("div");
+  bar.className = "listing-filter-status";
+  bar.hidden = true;
+  bar.innerHTML = `
+    <span class="listing-filter-label">Filtered to <strong class="listing-filter-category"></strong></span>
+    <span class="listing-filter-count"></span>
+    <button type="button" class="listing-filter-clear btn btn-sm btn-outline-secondary">
+      <i class="bi bi-x-lg"></i> Show all
+    </button>`;
+  anchor.parentNode.insertBefore(bar, anchor);
+
+  bar.querySelector(".listing-filter-clear").addEventListener("click", () => {
+    window.quartoListingCategory(""); // btoa(encodeURIComponent("")) === ""
+    // Drop the leftover "#category=" from the URL
+    history.replaceState(null, "", window.location.pathname + window.location.search);
+    refresh();
+  });
+
+  const currentCategory = () => {
+    const match = window.location.hash.match(/(?:^#|&)category=([^&]*)/);
+    return match ? decodeURIComponent(match[1]) : "";
+  };
+
+  let lastCategory = null;
+
+  const refresh = () => {
+    const category = currentCategory();
+    let total = 0;
+
+    for (const [id, list] of Object.entries(listings)) {
+      const listingEl = document.getElementById(id);
+      const section = listingEl?.closest("section");
+      const count = list.matchingItems.length;
+      total += count;
+
+      if (section) {
+        const empty = category !== "" && count === 0;
+        section.hidden = empty;
+        // Quarto rewrites TOC hrefs to absolute URLs, but keeps the bare
+        // "#id" in data-scroll-target
+        const tocItem = document
+          .querySelector(`#TOC a[data-scroll-target="#${CSS.escape(section.id)}"]`)
+          ?.closest("li");
+        if (tocItem) tocItem.hidden = empty;
+      }
+    }
+
+    bar.hidden = category === "";
+    bar.querySelector(".listing-filter-category").textContent = category;
+    bar.querySelector(".listing-filter-count").textContent =
+      `${total} ${total === 1 ? "item" : "items"}`;
+
+    // When a new category is picked from far down the page, jump back up to
+    // the results instead of leaving the reader in now-empty space
+    if (category !== "" && lastCategory !== null && category !== lastCategory &&
+        bar.getBoundingClientRect().top < 0) {
+      bar.scrollIntoView({ block: "start" });
+    }
+    lastCategory = category;
+  };
+
+  // Quarto filters the list first and updates the URL hash right after, so
+  // wait a tick before reading the hash
+  let scheduled = false;
+  const scheduleRefresh = () => {
+    if (scheduled) return;
+    scheduled = true;
+    setTimeout(() => {
+      scheduled = false;
+      refresh();
+    });
+  };
+
+  for (const list of Object.values(listings)) {
+    list.on("updated", scheduleRefresh);
+  }
+  window.addEventListener("hashchange", scheduleRefresh);
+
+  // Handle a category already in the URL on page load
+  scheduleRefresh();
+});
+
+// Quarto builds one category menu for the whole page, every category of every
+// listing in one alphabetical list. Here a category belongs to a group, so the
+// menu is split under Contents: Topics, with "All" at its head, then Methods,
+// then Funders on the Projects page. The entries are Quarto's own elements,
+// moved rather than rebuilt, so its click handlers and `data-category` come
+// along; every box keeps the class it looks for, which is what makes one
+// filter at a time hold across the menus.
+//
+// Which group a tag is in is read off the entries themselves: the listing
+// templates (html/research/listing.ejs, html/projects/listing.ejs) mark each
+// tag in the page with the field it was written in (`topics:`, `methods:`,
+// `funders:`), wherever it sits -- the funder of a project is in its subtitle
+// rather than in the tag row, and still names its group.
+// So a new method, or a page with no funders at all, means nothing here: a
+// group with no tag gets no menu, which is why Research shows no Funders.
+window.document.addEventListener("DOMContentLoaded", () => {
+  // Topics first and always: a tag with no group of its own is one
+  const LABELS = { topic: "Topics", method: "Methods", funder: "Funders" };
+  const ORDER = ["topic", "method", "funder"];
+  const GROUP_OF = new Map();
+  for (const el of document.querySelectorAll("[data-category-group]")) {
+    GROUP_OF.set(el.textContent.trim(), el.getAttribute("data-category-group"));
+  }
+  const groupOf = (name) => (LABELS[GROUP_OF.get(name)] ? GROUP_OF.get(name) : "topic");
+
+  const menu = document.querySelector(".quarto-listing-category");
+  if (!menu) return;
+  const title = document.querySelector(".quarto-listing-category-title");
+  const entries = Array.from(menu.querySelectorAll(".category"));
+  if (!title || entries.length === 0) return;
+
+  // Quarto base64-encodes the category onto the element, as UTF-8 safe as the
+  // name needs; read it back the same way rather than off the text
+  const nameOf = (el) => decodeURIComponent(atob(el.getAttribute("data-category") || ""));
+  const countOf = (el) => {
+    const count = el.querySelector(".quarto-category-count");
+    return count ? Number(count.textContent.replace(/\D/g, "")) : 0;
+  };
+
+  const all = entries.filter((el) => nameOf(el) === "");
+  const named = entries.filter((el) => nameOf(el) !== "");
+  // Nothing but topics (the blog): leave Quarto's single menu alone
+  if (!named.some((el) => groupOf(nameOf(el)) !== "topic")) return;
+
+  // Busiest first, then alphabetical
+  const byCountThenName = (a, b) =>
+    countOf(b) - countOf(a) || nameOf(a).localeCompare(nameOf(b));
+  const grouped = ORDER.map((group) =>
+    named.filter((el) => groupOf(nameOf(el)) === group).sort(byCountThenName));
+
+  // Reachable by keyboard: Quarto's entries are plain divs with an onclick
+  for (const el of named.concat(all)) {
+    el.setAttribute("role", "button");
+    el.setAttribute("tabindex", "0");
+    el.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        el.click();
+      }
+    });
+  }
+
+  const makeMenu = (label, items) => {
+    const heading = document.createElement("h5");
+    heading.className = title.className;
+    heading.textContent = label;
+    // Quarto gives its own title a click that clears the filter; keep that
+    heading.addEventListener("click", () => window.quartoListingCategory(""));
+    const box = document.createElement("div");
+    box.className = menu.className;
+    for (const el of items) box.appendChild(el);
+    return [heading, box];
+  };
+
+  // "All" clears the filter for every menu, so it sits once, at the head of
+  // the first one
+  const first = grouped.findIndex((g) => g.length > 0);
+  const blocks = ORDER.flatMap((group, i) =>
+    grouped[i].length === 0 ? [] : makeMenu(LABELS[group], (i === first ? all : []).concat(grouped[i])));
+  for (const node of blocks) menu.parentNode.insertBefore(node, menu);
+  title.remove();
+  menu.remove();
+});
+</script>

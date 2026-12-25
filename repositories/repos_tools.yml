@@ -1,0 +1,24 @@
+- title: "Timber trade flows"
+  repo-url: "https://github.com/vlmathieu/timber-trade-flows"
+  details:
+    - JavaScript, Python, and HTML
+    - MIT license
+  description: "An animated world map of the trade in roundwood, sawnwood, and wood-based panels, built from UN Comtrade data."
+  links:
+    - name: Repository
+      url: "https://github.com/vlmathieu/timber-trade-flows"
+      icon: github
+    - name: Project website
+      url: "https://vlmathieu.github.io/timber-trade-flows/"
+      icon: globe
+
+- title: "Data fetch"
+  repo-url: "https://github.com/vlmathieu/data-fetch"
+  details:
+    - Python
+    - MIT license
+  description: "A workflow for dated, traceable, and reproducible data downloads. Each file comes with a record of what was requested and which version of the data was served. It currently covers UN Comtrade."
+  links:
+    - name: Repository
+      url: "https://github.com/vlmathieu/data-fetch"
+      icon: github

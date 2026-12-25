@@ -1,0 +1,128 @@
+```{=html}
+<% /* Raw Font Awesome <i> icons here rely on the Font Awesome (fa) shortcodes in the page footer (_quarto.yml) to load Font Awesome; the svg-icon ones come from html/icons/ */ %>
+<%
+    /* Talks that carry the same `paper:` slug are shown as one entry. Items
+       arrive sorted date desc, so a group takes the place of its most recent
+       talk and its rows are already newest first. */
+    const groups = [];
+    const seen = {};
+    for (const talk of items) {
+        if (talk.paper && seen[talk.paper]) {
+            seen[talk.paper].talks.push(talk);
+            continue;
+        }
+        const group = { talks: [talk] };
+        if (talk.paper) { seen[talk.paper] = group; }
+        groups.push(group);
+    }
+
+    /* `sortableValues.date` is the epoch in ms, the only raw date Quarto hands
+       the template: `date` itself is already formatted by date-format. */
+    const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const dateOf = (talk) => new Date(Number(
+        (talk.sortableValues && talk.sortableValues.date) || Date.parse(talk.date)
+    ));
+    const shortDate = (talk) => {
+        const d = dateOf(talk);
+        return MONTHS[d.getMonth()] + " " + d.getDate();
+    };
+    const dateRange = (group) => {
+        const times = group.talks.map((t) => dateOf(t).getTime());
+        const first = new Date(Math.min.apply(null, times));
+        const last = new Date(Math.max.apply(null, times));
+        if (first.getTime() === last.getTime()) { return group.talks[0].date; }
+        if (first.getMonth() === last.getMonth()) {
+            return MONTHS[first.getMonth()] + " " + first.getFullYear();
+        }
+        return MONTHS[first.getMonth()] + " – " + MONTHS[last.getMonth()] + " " + last.getFullYear();
+    };
+
+    /* Shared links: everything but each talk's own slides, first occurrence wins */
+    const sharedLinks = (group) => {
+        const out = [];
+        const urls = {};
+        for (const talk of group.talks) {
+            for (const link of talk.links || []) {
+                if (link.name === "Slides" || urls[link.url]) { continue; }
+                urls[link.url] = true;
+                out.push(link);
+            }
+        }
+        return out;
+    };
+    const slidesOf = (talk) => (talk.links || []).filter((l) => l.name === "Slides")[0];
+%>
+
+<div class="talks">
+    <% for (const group of groups) { %>
+    <% if (group.talks.length === 1) { %>
+    <% const talk = group.talks[0]; %>
+    <div class="talk-entry">
+        <div class="metadata">
+            <p class="date"><%= talk.date %></p>
+        </div>
+        <div class="body">
+            <p class="title"><%= talk.title %></p>
+            <p class="description"><%= talk.description %> | <%= talk.location %></p>
+
+            <% if (talk.links) { %>
+            <ul class="talk-links">
+                <% for (const link of talk.links) { %>
+                <li class="talk-link">
+                    <a href="<%- link.url %>">
+                        <i class="<%- link.icon %>"></i> <%= link.name %>
+                    </a>
+                </li>
+                <% } %>
+            </ul>
+            <% } %>
+        </div>
+    </div>
+    <% } else { %>
+    <% const shared = sharedLinks(group); %>
+    <div class="talk-entry talk-group">
+        <div class="metadata">
+            <p class="date"><%= dateRange(group) %></p>
+        </div>
+        <div class="body">
+            <p class="title">
+                <%= group.talks[0].title %>
+                <span class="talk-count"><%= group.talks.length %> talks</span>
+            </p>
+            <ul class="talk-occurrences">
+                <% for (const talk of group.talks) { %>
+                <% const slides = slidesOf(talk); %>
+                <li class="talk-occurrence">
+                    <span class="occ-date"><%= shortDate(talk) %></span>
+                    <span class="occ-event"><%= talk.description %> | <%= talk.location %></span>
+                    <% if (slides) { %>
+                    <span class="occ-slides">
+                        <a href="<%- slides.url %>">
+                            <i class="<%- slides.icon %>"></i> <%= slides.name %>
+                        </a>
+                    </span>
+                    <% } %>
+                    <% if (talk.title !== group.talks[0].title) { %>
+                    <span class="occ-title">Earlier title: <%= talk.title %></span>
+                    <% } %>
+                </li>
+                <% } %>
+            </ul>
+
+            <% if (shared.length) { %>
+            <ul class="talk-links">
+                <% for (const link of shared) { %>
+                <li class="talk-link">
+                    <a href="<%- link.url %>">
+                        <i class="<%- link.icon %>"></i> <%= link.name %>
+                    </a>
+                </li>
+                <% } %>
+            </ul>
+            <% } %>
+        </div>
+    </div>
+    <% } %>
+    <% } %>
+</div>
+```

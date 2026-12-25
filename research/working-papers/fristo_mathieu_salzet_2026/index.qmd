@@ -1,0 +1,56 @@
+---
+title: "Economic development potential of cable versus ground-based timber harvesting in France: A spatial and prospective assessment"
+description: |
+  A comparison of aerial cable yarding and ground-based harvesting on French
+  National Forest Office operations, mapping expected price and output across
+  French forests under economic and climate scenarios.
+author:
+  - name: Nicolas Fristo
+    affiliation: INRAE, UMR BETA
+  - name: Valentin Mathieu
+    url: https://vlmathieu.github.io
+    orcid: 0000-0002-0696-6979
+    affiliation: AgroParisTech, UMR Silva, UMR BETA
+  - name: Guillaume Salzet
+    url: https://guillaume-salzet.netlify.app
+    orcid: 0000-0003-4548-5673
+    affiliation: ONF, RDI
+# The month is known, so the page shows it; the folder's date-format prints
+# "MMMM YYYY" and the day is only a placeholder for the sort
+date: 2026-09-01
+topics:
+  - Forest operations
+  - Forest economics
+methods:
+  - Bayesian modeling
+  - Spatial analysis
+pub-status:
+  status: Writing
+  class: writing
+  icon: fa-solid fa-pencil
+citation:
+  type: manuscript
+  title: "Economic development potential of cable versus ground-based timber harvesting in France: A spatial and prospective assessment"
+  # APA says "[Unpublished manuscript]" for anything unpublished; this says
+  # where the paper actually stands
+  genre: "Manuscript in preparation"
+  issued: "2026-09"
+---
+
+## Abstract
+
+Aerial cable yarding protects forest soils better than ground-based machines,
+but it costs more and remains rare in France. This study compares the two
+systems using operations carried out for the French National Forest Office
+between 2022 and 2025, in the same forests. Bayesian models relate the price
+and the daily output of each system to the characteristics of the site and the
+stand. They are then used to map expected performance across French forests and
+to test economic and climate scenarios. Under current conditions, cable yarding
+is on average more expensive and less productive. Its price rises with slope
+and falls with the volume of wood standing per hectare. The gap narrows sharply
+if wetter soils keep machines out of the forest for several months a year, and
+could close on lowland sites in the most severe scenario.
+
+## Related project
+
+- [Scable-dev](/projects/scable-dev/)

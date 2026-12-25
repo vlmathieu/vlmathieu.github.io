@@ -1,0 +1,69 @@
+---
+title: "Forest sector modeling: A critical analysis from the perspective of the notions of space, place, and scale"
+description: |
+  A master's thesis asking what modern trade theories and the notions of space,
+  place, and scale would change in the economic structure of forest sector
+  models.
+author:
+  - name: Valentin Mathieu
+    url: https://vlmathieu.github.io
+    orcid: 0000-0002-0696-6979
+    affiliation: AgroParisTech, INRA, UMR BETA
+date: 2019-09-25
+date-format: "D MMMM YYYY"
+topics:
+  - International trade
+  - Economic geography
+  - Forest sector
+  - Modeling
+keywords:
+  - Forest economics
+  - Forest sector modeling
+  - International trade theories
+  - Economic geography
+  - Spatial economics
+pub-info:
+  hal: hal-04920111
+  links:
+    - name: Full text
+      url: "/files/research/2019-mathieu-report.pdf"
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: "https://hal.science/hal-04920111"
+      icon: svg-icon icon-hal
+citation:
+  type: thesis
+  citation-key: mathieu-hal-04920111
+  title: "Forest sector modeling: A critical analysis from the perspective of the notions of space, place, and scale"
+  genre: "Master's thesis"
+  publisher: "AgroParisTech"
+  url: "https://hal.science/hal-04920111"
+  issued: "2019-09-25"
+---
+
+## Abstract
+
+This work aims to explore the relevance of new economic theories to improve the
+common economic structure of Forest Sector Models and, in particular, its
+spatial representation of wood flows. To do that, we rely on modern
+international trade theories and more especially on the work of P. Krugman and
+the New Economic Geography. We then gain interest in the Economic Geography
+approach that suggests “geographical space” shapes economic activity. Assuming
+that improving the representation of wood flows lies in better representing
+spatial features in economic theories, we define three notions that provide a
+complete comprehension of what implies “geographical space”, from a
+geographical perspective: space, place, and scale. We then derive major
+economic theories of international trade - those of P. Samuelson, P. Armington,
+P. Krugman, and M. J. Melitz - and confront the way they represent spatial
+features with those three geographical notions. We find that new economic
+theories qualitatively improve the spatial representation of wood flows. To
+assess what could be the impact of changing the economic structure of Forest
+Sector Models, we build two simple models describing Armington’s and Krugman’s
+equilibrium respectively that are explicitly comparable. Using FAOSTAT data as
+input, we run the model and test their sensitivity to different key parameters
+in Forest Sector Modeling. The preliminary results suggest shifting toward new
+economic theories may improve the way we model the forest sector.
+
+## Citation
+
+{{< bibtex >}}

@@ -1,0 +1,78 @@
+---
+title: "BACC-ON-TRACC"
+question: "Where does the wood go, and what happens when the system is hit by a shock?"
+description: "Where does the wood go, and what happens when the system is hit by a shock? An ADEME project following wood and carbon through the French forest sector, region by region."
+status: Ongoing
+# Sorts the Projects page; the reader sees `dates` instead
+start: 2026-01-01
+dates: "2026–2029"
+funders:
+  - ADEME
+topics:
+  - Bioeconomy
+  - Forest sector
+  - Shocks
+methods:
+  - Spatial analysis
+  - Economic circuit theory
+role-short:
+  - Lead of task 1.4
+logo: logo.png
+logo-plate: true
+facts:
+  full-title: "Bioéconomie, Analyses de flux de Matière et Contributions Carbone de la filière forêt-bois en contexte de transitiON : étude des maillons Territoriaux et Régionaux"
+  coordinator: "ONF"
+  partners: "ONF, IGN, INRAE (LESSEM), ISIVE, FCBA, TerriFlux, AgroParisTech (UMR BETA), Canadian Forest Service, Université Gustave Eiffel"
+  role: "Lead of task 1.4, on how wood is allocated between industries"
+---
+
+## The issue
+
+Under France's third National Low-Carbon Strategy (SNBC 3), the forest-wood
+sector is expected to play a decisive role in reducing greenhouse gas
+emissions. It does so in three ways: carbon sequestration in forests, storage
+in wood products, and substitution effects. This role is weakened, however, by
+the gradual decline of the forest carbon sink, due to climate change, aging
+stands, and health crises.
+
+At the same time, demand for wood is expected to grow strongly by 2030,
+notably in construction and energy. This will increase tensions between uses
+and make sustainable management of the resource more challenging. A better
+understanding of how the sector works, across regions and over time, is
+needed to reconcile forest adaptation, sustainable wood supply, and climate
+benefits.
+
+## The project
+
+BACC-ON-TRACC develops an integrated framework for the prospective analysis of
+the forest-wood sector. It is based on a material flow analysis that is
+regionalized, dynamic, and partly probabilistic. Its originality lies in
+linking several scales (national, regional, and local) and several dimensions
+(biophysical, economic, and environmental).
+
+Forest dynamics are simulated under contrasting climate and silvicultural
+scenarios. These projections feed regional material flow analyses, used to
+assess how wood flows, uses, and carbon balances evolve. The flows are then
+used in territorial life cycle assessments of transition scenarios. A specific
+strand analyzes how economic and logistical factors influence the spatial
+allocation of the resource.
+
+The project is applied to the Bourgogne-Franche-Comté region, with a focus on
+the Doubs department. It aims to inform public policies and stakeholders'
+strategies, including in times of crisis.
+
+## My part
+
+I lead the task on how wood is shared between industries. A flow analysis shows
+where wood goes, not how the sector reacts to a shock. We borrow a tool from
+electrical engineering, [economic circuit
+theory](https://doi.org/10.1109/ACCESS.2024.3465228): wood flows like a
+current, stocks act as capacitors, and transport costs as resistance. The model
+shows how the sector returns to balance, and how long it takes.
+
+I will also supervise two master's internships on this task:
+
+- **March–August 2027:** prototype of an economic circuit model of the
+  forest-wood sector, applied to Bourgogne-Franche-Comté.
+- **2028 (planned):** extension of the approach to all 13 regions of
+  mainland France.

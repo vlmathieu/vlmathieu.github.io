@@ -1,0 +1,2092 @@
+/*-- scss:defaults --*/
+
+// Shared, colour-free defaults. Every colour lives in html/vm-light.scss and
+// html/vm-dark.scss (and html/_vm-shared-defaults.scss, which derives the rest
+// from them); nothing below may name a colour, and neither may the rules.
+
+// Font: Plus Jakarta Sans for headings, body and UI alike
+$font-family-sans-serif: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !default;
+$headings-font-family: $font-family-sans-serif !default;
+$navbar-font-family:   $font-family-sans-serif !default;
+$toc-font-family:      $font-family-sans-serif !default;
+$footer-font-family:   $font-family-sans-serif !default;
+
+// Golden-ratio type scale
+$phi: 1.618;
+$font-size-base: 1.0625rem;                     // 17px
+$h1-font-size:   $font-size-base * $phi * $phi; // ~44.5px
+$h2-font-size:   $font-size-base * $phi;        // ~27.5px
+$h3-font-size:   $font-size-base * 1.272;       // sqrt(phi), ~21.6px
+$h4-font-size:   $font-size-base;
+$h5-font-size:   $font-size-base;
+$h6-font-size:   $font-size-base;
+$line-height-base:        $phi;
+$headings-line-height:    1.2;
+$headings-font-weight:    600 !default;
+$headings-letter-spacing: -0.01em;
+
+$toc-font-size: 1em;
+
+// Golden-ratio vertical spacing. One scale for the whole site, shared by both
+// modes; the rule is always more space BEFORE a section heading than after it.
+$space-1: 0.618rem;
+$space-2: 1rem;
+$space-3: 1.618rem;
+$space-4: 2.618rem;
+$space-5: 4.236rem;
+
+// The one gap between the links of a research entry's band, horizontally
+// between two links and vertically between two rows when they wrap. In em, so
+// it follows the band's own 0.85em text.
+$link-bar-gap: 1em;
+
+/*-- scss:rules --*/
+
+// The band of links under a talk or a publication: icon and text in the loud
+// colour on $linkbar-bg, no underline at rest, underlined on hover and on
+// keyboard focus, so the cue never rests on colour alone. Every link carries
+// its name, so the icon is decoration.
+@mixin link-bar {
+    background-color: $linkbar-bg;
+    padding: 0.15em 0.5em;
+    margin-bottom: 0;
+
+    li {
+        display: inline-block;
+        white-space: nowrap;
+        margin: 0;
+        padding: 0.5em 1em 0.5em 0;
+        font-size: 0.85em;
+
+        a {
+            color: $loud;
+            text-decoration: none;
+
+            .svg-icon,
+            i {
+                margin-right: 0.3em;
+            }
+
+            &:hover,
+            &:focus-visible {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+// The two research link bars - the band under a listing entry and the row
+// inside a publication's reference box - follow Heiss's entry design in our
+// colours: the band is flush with the entry's 6px bar, and ONE flex gap
+// governs every space between the links, horizontally and between two rows
+// when they wrap, so nothing has to be re-tuned link by link.
+@mixin research-link-bar {
+    @include link-bar;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;  // so "Full details" fills the height of the band
+    column-gap: $link-bar-gap;
+    row-gap: 0;
+    padding: 0;            // flush left: no gap before "Full details"
+
+    li {
+        // Vertical only. The gap does the horizontal spacing, and the two
+        // halves of this padding put a wrapped row $link-bar-gap below the
+        // one above it, so the vertical rhythm matches the horizontal one.
+        padding: 0.5em 0;
+    }
+}
+
+// Quarto tints a callout header 90% towards white, which is nearly invisible in
+// either mode. Use the same $linkbar-bg as the link bars, so the two tinted
+// bands on the site match. Only `note` is in the palette: warning, caution,
+// important and tip keep Bootstrap's colours, because a warning must read as
+// one.
+div.callout-note.callout-style-default > .callout-header {
+    background-color: $linkbar-bg;
+}
+
+// Self-hosted variable webfonts (originally from Google Fonts), latin and
+// latin-ext subsets only. The latin files are also preloaded in the <head>
+// (see include-in-header in _quarto.yml), so keep these paths in sync.
+$unicode-latin: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+$unicode-latin-ext: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+
+@mixin webfont($family, $file, $style, $range) {
+    @font-face {
+        font-family: $family;
+        font-style: $style;
+        font-weight: 100 900;
+        font-display: swap;
+        src: url("/html/fonts/#{$file}.woff2") format("woff2");
+        unicode-range: $range;
+    }
+}
+
+@include webfont("Plus Jakarta Sans", "plus-jakarta-sans-latin", normal, $unicode-latin);
+@include webfont("Plus Jakarta Sans", "plus-jakarta-sans-latin-ext", normal, $unicode-latin-ext);
+@include webfont("Plus Jakarta Sans", "plus-jakarta-sans-italic-latin", italic, $unicode-latin);
+@include webfont("Plus Jakarta Sans", "plus-jakarta-sans-italic-latin-ext", italic, $unicode-latin-ext);
+
+body {
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    letter-spacing: $headings-letter-spacing;
+}
+
+
+// Shrink blocks of code
+pre.text, pre.sourceCode, .cell-output pre {
+    font-size: 0.775em;
+}
+
+// Fix the doubled code block background color in the nested list
+// It was displaying with light gray inside the dark monokai area
+// Related to https://github.com/quarto-dev/quarto-cli/issues/13390
+p code.sourceCode, li code.sourceCode, td code.sourceCode {
+    background-color: inherit;
+}
+
+.navbar {
+    font-family: $navbar-font-family;
+}
+
+// Put all the icons in a single row in the hamburger menu
+.navbar-nav.navbar-nav-scroll.ms-auto {
+    flex-direction: row;
+}
+
+#TOC {
+    font-family: $toc-font-family;
+    font-weight: 300;
+
+    .active {
+        font-weight: 400;
+    }
+
+    // The space between the end of this list and the menu title below it on a
+    // listing page comes from that title's own margin-top ($space-2, set
+    // further down) and from there alone, so the Contents -> Topics gap and
+    // the Topics -> Methods gap are the same. Bootstrap's margin under the
+    // list would add to the first one only.
+    > ul {
+        margin-bottom: 0;
+    }
+
+    #toc-title {
+        font-weight: 600;
+        margin-top: 0;  // so the TOC starts level with the first paragraph
+    }
+}
+
+.sidebar nav[role="doc-toc"]>ul li a {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+}
+
+// The category menus in the sidebar: one on the blog, two on the research
+// pages (Topics and Methods, split by html/listing-filter.html). An entry and
+// its count read in the text colour, like the Contents links above them, which
+// inherit it; only the active entry is in the loud colour, and it also gains
+// weight, so colour is never the only signal. Contents, Topics and Methods sit
+// on one left edge, the TOC's own, and the three lists' vertical lines on
+// Quarto's TOC indent (`.sidebar nav[role=doc-toc]>ul`, 0.45em), so the menus
+// read as one column.
+#quarto-margin-sidebar {
+    .quarto-listing-category-title {
+        margin-left: 0;
+        margin-top: $space-2;  // the one gap between a list and the next title
+    }
+
+    .quarto-listing-category {
+        font-family: $toc-font-family;
+        font-weight: 300;
+        font-size: 1em;
+        line-height: 1.1;
+        padding-left: 0.6rem;
+        margin-left: 0.45em;
+        border-left: 1px solid $hairline;
+
+        .category {
+            padding-bottom: 0.5rem;
+            color: $body-color;
+        }
+
+        .active {
+            font-weight: 500;
+            color: $loud;
+        }
+
+        .quarto-category-count {
+            font-weight: 200;
+            font-size: 0.8em;
+        }
+    }
+}
+
+.nav-footer {
+    align-items: flex-start;  // Align all flex items to the top
+    min-height: 3em;
+    font-family: $footer-font-family;
+
+    a {
+        color: $nav-fg;
+    }
+
+    a:hover,
+    a:focus-visible {
+        color: $nav-hl;  // spring green, 7.98:1 on bark
+    }
+
+    .footer-secondary {
+        color: $nav-muted;
+    }
+
+    .faux-block {
+        display: block;
+        padding-bottom: 0.4em;
+    }
+
+    .nav-footer-left,
+    .nav-footer-right,
+    .nav-footer-center {
+        min-height: 2em;
+    }
+
+    // Quarto already lays these out three across (left/center/right) from md
+    // up. Below md, it stacks them but moves the center chunk to the end; keep
+    // them full width and in source order instead
+    @include media-breakpoint-down(md) {
+        .nav-footer-left,
+        .nav-footer-right,
+        .nav-footer-center {
+            flex: 100%;
+        }
+
+        .nav-footer-center {
+            order: 0;
+            margin-top: 0.5em;
+            margin-bottom: 1.5em;
+        }
+    }
+}
+
+// Blog
+.blog {
+    .blog-entry {
+        display: flex;
+        flex-direction: row;
+        font-family: $headings-font-family;
+        line-height: 1.3;
+        margin-bottom: $space-3;
+        column-gap: 1em;
+
+        .metadata {
+            flex: 0 0 8%;
+        }
+
+        .body {
+            flex: 1 1 auto;
+        }
+
+        .thumbnail {
+            flex: 0 0 25%;
+
+            img {
+                width: 100%;
+                object-fit: cover;
+                max-height: 120px;
+            }
+        }
+
+        .title {
+            font-weight: 500;
+            font-size: 1.272em;  // sqrt(phi), same step as h3
+            margin-bottom: 0.2em;
+            line-height: 1.2;
+        }
+
+        .description {
+            font-weight: 300;
+            font-size: 1em;
+            margin-bottom: 0.3em;
+        }
+
+        .date {
+            font-weight: 300;
+            font-size: 0.85em;
+            margin-top: 0.3em;
+            text-align: right;
+        }
+
+        .post-categories {
+            display: flex;
+            flex-wrap: wrap;
+            row-gap: 0.4em;
+            column-gap: 0.4em;
+            margin: 0.5em 0;
+
+            .post-category {
+                color: $muted;
+                border: 1px solid $hairline;
+                border-radius: 0.25rem;
+                text-transform: uppercase;
+                font-size: 0.65em;
+                padding: 0.15em 0.5em;
+
+                &:hover {
+                    text-decoration: none;
+                    border-color: $loud;
+                }
+            }
+        }
+               
+        .post-doi {
+            font-weight: 300;
+            font-size: 0.85em;
+            margin: 0.5em 0;
+            text-align: right;
+            
+            .doi-icon {
+                width: 1.1em;
+                padding-bottom: 1px;
+            }
+            
+            a {
+                color: $muted;
+            }
+        }
+    }
+}
+
+// Blog posts (.blog-post is added to <body> via body-classes in blog/_metadata.yml)
+.blog-post {
+    .quarto-title .quarto-categories {
+        margin-top: 1.5em;
+
+        .quarto-category {
+            background-color: transparent;
+            border-color: $loud;
+            color: $loud;
+            font-size: 0.65em;
+            opacity: 1;
+        }
+    }
+    
+    .quarto-title-author-orcid img {
+        margin-bottom: -3px;
+    }
+    
+    .quarto-title-meta-contents .doi::before {
+        content: "";
+        background-image: url(/html/icons/doi.svg);
+        background-size: 1.1em;
+        display: inline-block;
+        width: 1.1em;
+        height: 1.1em;
+        margin-bottom: -3px;
+    }
+}
+
+
+// Research
+.quarto-title-block {
+    .haiku {
+        text-align: right;
+        font-family: $headings-font-family;
+        margin: 1.3em 0;
+        font-size: 1.6em;
+        font-weight: 300;
+        font-style: italic;
+    }
+
+    .quarto-title .quarto-categories {
+        padding-bottom: 0;
+        flex-wrap: wrap;
+        row-gap: 0.4em;
+    }
+
+    .project-details {
+        background-color: $loud-pale;
+        padding: 0.75em;
+        margin: 1em 0;
+    }
+
+    .quarto-title-meta-heading.manual {
+        margin-top: 2em !important;
+    }
+
+    ul.project-links {
+        @include research-link-bar;
+        // The box is already pale green, so the links need no band of their
+        // own: they line up under the reference instead of bleeding out of it
+        background-color: transparent;
+        margin: 0.25em 0 0;
+    }
+
+}
+
+// A publication's own page, which is a reference first and a title second:
+// the title steps down from the site's h1 and the tags step up, so the two
+// read in that order.
+// `publication` is set by html/research/title-block.html on an item page only,
+// so the Research page and every other title are untouched.
+#title-block-header.publication {
+    .title {
+        // One step of the scale (sqrt(phi)) above the h2 below it, so the two
+        // never read as the same size
+        font-size: 2.19rem;
+    }
+
+    .quarto-title .quarto-categories .vm-category {
+        font-size: 0.8rem;
+    }
+}
+
+.back-nav {
+    margin-bottom: 1.5em;
+}
+
+.research,
+.projects {
+    // The tags under the title, and the same list in the listing below:
+    // small capitals in the loud colour, no chip around them. `vm-category`
+    // and not `quarto-category`, so Quarto does not wrap a second link around
+    // the one the title block already wrote (html/research/title-block.html).
+    .quarto-title .quarto-categories .vm-category {
+        background-color: transparent;
+        border: 0;
+        padding: 0 0.75em 0 0;
+        color: $loud;
+        font-size: 0.65rem;
+        text-transform: uppercase;
+        opacity: 1;
+    }
+
+    // A DOI is one long unbreakable word, in the reference of a listing
+    // entry and on its own line in a publication's metadata. Let it wrap, or
+    // it pushes the whole page sideways on a phone. Only DOIs, so no ordinary
+    // link text can ever be split mid-word.
+    a[href^="https://doi.org/"] {
+        overflow-wrap: anywhere;
+    }
+
+    // The ORCID mark after an author's name, in the loud colour like the
+    // keywords; the link itself carries the name (html/research/
+    // _title-meta-author.html)
+    .quarto-title-author-orcid .svg-icon {
+        color: $loud;
+        font-size: 0.9em;
+    }
+
+    .project-categories {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0.35em 0 0.35em;
+        padding-top: 0.35em;
+        padding-left: 0.5em;
+        padding-bottom: 0;
+        row-gap: 0.4em;
+        column-gap: 0.4em;
+        font-family: $headings-font-family;
+
+        .project-category {
+            padding: 0.25em 0.75em 0.25em 0em;
+            font-size: 0.65rem;
+            text-transform: uppercase;
+
+            a {
+                color: $loud;
+            }
+        }
+    }
+}
+
+.project-list {
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+
+        li.project {
+            margin-bottom: $space-3;
+            border-left: 6px solid $loud-pale;
+
+            // An entry reached by its `#<bib key>` anchor has to clear the
+            // fixed navbar itself: quarto-nav.js only injects its spacer for a
+            // `section:target`, and a listing entry is a list item. The figure
+            // is the one .listing-filter-status already uses, for the same
+            // reason, and html's scroll-padding-top adds $space-4 on top.
+            &[id] {
+                scroll-margin-top: 5rem;
+            }
+        }
+    }
+
+    .project-content {
+        padding-left: 0.5em;
+
+        p {
+            margin: 0;
+
+            // Space between the pub-status badge and the reference
+            &.pub-status {
+                margin-bottom: 0.5em;
+            }
+        }
+    }
+
+    .haiku {
+        margin: 0.4rem 0 0rem;
+        font-family: $headings-font-family;
+        font-weight: 300;
+        font-style: italic;
+        text-align: right;
+        color: $muted;
+        font-size: 1.1em;
+
+        @media (max-width: map-get($grid-breakpoints, md)) {
+            font-size: 0.95rem;
+        }
+    }
+
+    ul.project-links {
+        margin-bottom: 0;
+    }
+
+    .project-details-listing {
+        margin-top: 0.8em;
+
+        ul.project-links {
+            @include research-link-bar;
+            background-color: $loud-pale;
+
+            // "Full details" is the main action: a loud fill with $on-loud
+            // text, so its icon takes $on-loud too, not the loud colour. It
+            // starts at the band's left edge, against the entry's bar, and the
+            // same gap again separates its right edge from the next link.
+            .details {
+                background-color: $loud;
+                padding: 0.5em $link-bar-gap;
+
+                a,
+                a i,
+                a .svg-icon {
+                    color: $on-loud;
+                }
+            }
+        }
+    }
+}
+
+// Projects. A listing entry is the research entry above, whole: the 6px bar,
+// the tag row and the pale band of links are .project-list and .research, and
+// the status badge is .pub-status-badge. What is added here is the logo
+// column, the three lines of text beside it, and -- on a project's own page --
+// the logo beside the title and the facts box, which is the reference box of
+// a publication page with a description list in it.
+.projects {
+    .project-entry {
+        display: flex;
+        flex-direction: row;
+        column-gap: 1em;
+        // Level with the reference of a research entry, clear of the 6px bar
+        padding-left: 0.5em;
+
+        .logo {
+            flex: 0 0 72px;
+
+            img {
+                width: 72px;
+                height: auto;
+            }
+        }
+
+        .body {
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+
+        @media (max-width: map-get($grid-breakpoints, sm)) {
+            column-gap: 0.7em;
+
+            .logo {
+                flex-basis: 52px;
+
+                img {
+                    width: 52px;
+                }
+            }
+        }
+    }
+
+    .project-title {
+        font-family: $headings-font-family;
+        font-weight: 500;
+        font-size: 1.272em;  // sqrt(phi), same step as h3, as on Teaching
+        line-height: 1.2;
+        margin: 0 0 0.25em;
+
+        // On the title's line, so it reads as part of the name
+        .pub-status {
+            margin-left: 0.5em;
+            white-space: nowrap;
+        }
+    }
+
+    .project-meta {
+        font-family: $headings-font-family;
+        font-weight: 300;
+        font-size: 0.9em;
+        color: $muted;
+        margin: 0 0 0.4em;
+    }
+
+    .project-question {
+        margin: 0 0 0.4em;
+        // A question is two or three lines at most: balance them, so none
+        // ends on a single word
+        text-wrap: balance;
+    }
+
+    // The funder: a tag like any other, but shown once, in the line above,
+    // rather than a second time in the tag row
+    .project-funder {
+        color: $loud;
+    }
+}
+
+.project-header {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    column-gap: 1.25em;
+
+    // 88px tall whatever its shape: BACC-ON-TRACC's logo is twice as wide as
+    // it is high, so the height is what has to be the same from page to page.
+    .project-logo {
+        flex: 0 0 auto;
+
+        img {
+            height: 88px;
+            width: auto;
+        }
+    }
+
+    // An official logo drawn in dark ink keeps its own colours, so in dark
+    // mode it gets the white page it was drawn for. $logo-plate is
+    // transparent in light mode, where the padding is invisible.
+    .logo-plate {
+        background-color: $logo-plate;
+        border-radius: 0.25rem;
+        padding: 0.4em;
+    }
+
+    .project-head {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .project-question {
+        color: $muted;
+        font-size: 0.95em;
+        font-weight: 300;
+        margin: 0.6em 0 0;
+        text-wrap: balance;
+    }
+
+    p.pub-status {
+        margin: 0.6em 0 0;
+    }
+
+    // A wide logo and a title side by side leave neither room enough on a
+    // phone, so they stack
+    @media (max-width: map-get($grid-breakpoints, sm)) {
+        flex-direction: column;
+        row-gap: 0.8em;
+
+        .project-logo img {
+            height: 64px;
+        }
+    }
+}
+
+.project-facts {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: $space-2;
+    row-gap: 0.35em;
+    margin: 0;
+    font-size: 0.95em;
+
+    dt {
+        font-weight: 500;
+        color: $muted;
+    }
+
+    dd {
+        margin: 0;
+    }
+
+    // Two columns need more width than a phone has: the label goes above its
+    // value instead
+    @media (max-width: map-get($grid-breakpoints, sm)) {
+        grid-template-columns: 1fr;
+        row-gap: 0;
+
+        dd {
+            margin-bottom: 0.5em;
+        }
+    }
+}
+
+// Pages that use a `description` key for metadata but hide it in the actual page
+// Use it by adding `body-classes: hide-desc` in the YAML front matter
+.hide-desc #title-block-header .description {
+    display: none;
+}
+
+// For a long time, I could set metadata in a folder in _metadata.yml and all
+// the .qmd files would inherit the settings, and then I could override entries
+// in individual posts. But now, since PR #14996, front matter merges with
+// folder metadata, so doing something like `author: ""` to suppress the author
+// doesn't work. So instead, I've got to use CSS to hide the metadata section on
+// pages like blog/index.qmd. Use `body-classes: hide-meta` 
+.hide-meta #title-block-header.quarto-title-block.default .quarto-title-meta {
+    display: none;
+}
+
+// Letter-sized embedded PDFs
+iframe.pdf-embed {
+    width: 100%;
+    aspect-ratio: 8.5 / 11;
+
+    // Not on a phone: mobile Safari renders nothing inside an inline PDF, so
+    // the embed was a tall empty rectangle. The download button above it is
+    // what opens the file there. The iframe carries `loading="lazy"`, so a
+    // phone does not spend 1MB fetching a frame it will never show.
+    // shortcut: a display:none lazy iframe is not fetched in Chrome and
+    // Safari but the spec does not promise it; if a browser fetches it
+    // anyway, move the embed behind a `matchMedia` check in cv/index.qmd.
+    @media (max-width: map-get($grid-breakpoints, sm)) {
+        display: none;
+    }
+}
+
+// Status bar for category filtering on multi-listing pages (html/listing-filter.html)
+.listing-filter-status {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4em 1em;
+    margin: 1.5em 0;
+    padding: 0.6em 1em;
+    background-color: $linkbar-bg;
+    border-left: 4px solid $loud;
+    font-family: $headings-font-family;
+    scroll-margin-top: 5rem;
+
+    &[hidden] {
+        display: none;
+    }
+
+    .listing-filter-count {
+        font-weight: 300;
+        color: $muted;
+    }
+
+    .listing-filter-clear {
+        margin-left: auto;
+    }
+}
+
+.teaching {
+    .course-entry {
+        display: flex;
+        flex-direction: row;
+        font-family: $headings-font-family;
+        line-height: 1.3;
+        margin-bottom: $space-3;
+        column-gap: 0.7em;
+
+        .body {
+            flex: 1 1 auto;
+        }
+
+        .logo {
+            flex: 0 0 140px;
+
+            img {
+                width: 100%;
+            }
+        }
+
+        .course-title {
+            font-weight: 500;
+            font-size: 1.272em;  // sqrt(phi), same step as h3
+            margin-bottom: 0.2em;
+        }
+        
+        .course-details {
+            font-weight: 300;
+            font-size: 0.9em;
+            margin-bottom: 0.5em;
+            color: $muted;
+        }
+
+        .course-description {
+            font-weight: 300;
+            font-size: 1.1em;
+            margin-bottom: 0.5em;
+        }
+
+        .course-role {
+            font-weight: 500;
+        }
+
+        ul.course-semesters {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 0;
+
+            li {
+                display: inline-block;
+                white-space: nowrap;
+                font-size: 0.85em;
+
+                &.no-link {
+                    color: $muted;
+                }
+            }
+        }
+
+        .course-years {
+            display: flex;
+            flex-wrap: wrap;
+            column-gap: 1.75em;
+            row-gap: 0.4em;
+            padding: 0.5em 0.75em;
+            background-color: $linkbar-bg;
+        }
+
+        .course-year {
+            display: flex;
+            align-items: baseline;
+            column-gap: 0.4em;
+
+            .year-label {
+                font-weight: 500;
+                font-size: 0.85em;
+                color: $muted;
+                white-space: nowrap;
+            }
+
+            ul.course-semesters {
+                display: flex;
+                column-gap: 0.75em;
+            }
+        }
+    }
+}
+
+// Self-hosted SVG icons, drawn as CSS masks so they take the surrounding text
+// colour. Files and licences are in html/icons/ (served via `resources` in
+// _quarto.yml). A mask fails silently when the URL is wrong, so check the
+// icons really appear after changing a path.
+.svg-icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.125em;
+    background-color: currentColor;
+    -webkit-mask: var(--icon) no-repeat center / contain;
+    mask: var(--icon) no-repeat center / contain;
+}
+
+.icon-slides    { --icon: url("/html/icons/presentation.svg"); }
+.icon-published { --icon: url("/html/icons/book.svg"); }
+.icon-pdf       { --icon: url("/html/icons/file-type-pdf.svg"); }
+.icon-hal       { --icon: url("/html/icons/hal.svg"); }
+.icon-orcid     { --icon: url("/html/icons/orcid.svg"); }
+.icon-table     { --icon: url("/html/icons/table.svg"); }
+
+.talks {
+    .talk-entry {
+        display: flex;
+        flex-direction: row;
+        font-family: $headings-font-family;
+        line-height: 1.3;
+        margin-bottom: $space-3;
+        column-gap: 1em;
+
+        // 80/20, and they may shrink: the two bases already fill the row,
+        // so with `flex-shrink: 0` the 1em gutter had nowhere to come from
+        // and every entry ran 16px past the page -- which is what pushed a
+        // phone sideways. Shrinking takes the gutter out of the two columns
+        // in proportion, so the split is unchanged to within three pixels.
+        .body {
+            flex: 1 1 80%;
+        }
+
+        .metadata {
+            flex: 1 1 20%;
+        }
+
+        .title {
+            font-weight: 500;
+            font-size: 1.272em;  // sqrt(phi), same step as h3
+            margin-bottom: 0.2em;
+            line-height: 1.2;
+        }
+
+        .description {
+            font-weight: 300;
+            font-size: 1em;
+            margin-bottom: 0.3em;
+        }
+
+        .date {
+            font-weight: 300;
+            font-size: 0.85em;
+            margin-top: 0.3em;
+            text-align: right;
+            color: $muted;
+        }
+
+        ul.talk-links {
+            @include link-bar;
+        }
+
+        // On a phone the 20/80 split left the title about 200px, so a long
+        // one ran to six lines. Below `sm` the entry is one column: the date
+        // is already first in the source, so it lands above the title by
+        // itself, and the text gets the whole width. Nothing above `sm`
+        // changes.
+        @media (max-width: map-get($grid-breakpoints, sm)) {
+            flex-direction: column;
+
+            .date {
+                text-align: left;
+                margin-top: 0;
+                margin-bottom: 0.3em;
+            }
+        }
+    }
+
+    // Several talks on the same paper, shown as one entry (`paper:` in the
+    // YAML). One row per talk, with its own slides; everything else sits once
+    // in the shared link bar underneath.
+    .talk-group {
+        .talk-count {
+            display: inline-block;
+            background-color: $loud;
+            color: $on-loud;
+            font-size: 0.6em;
+            font-weight: 500;
+            letter-spacing: 0;
+            white-space: nowrap;
+            padding: 0.25em 0.7em;
+            border-radius: 1em;
+            margin-left: 0.4em;
+            vertical-align: 0.25em;
+        }
+
+        ul.talk-occurrences {
+            list-style: none;
+            padding: 0;
+            margin: 0.3em 0 0;
+        }
+
+        .talk-occurrence {
+            display: grid;
+            grid-template-columns: 4.5em 1fr auto;
+            column-gap: 0.8em;
+            align-items: baseline;
+            padding: 0.45em 0;
+            border-top: 1px dashed $hairline;
+            font-weight: 300;
+
+            &:first-child {
+                border-top: none;
+            }
+
+            .occ-date {
+                color: $muted;
+                font-size: 0.85em;
+                white-space: nowrap;
+            }
+
+            .occ-slides {
+                white-space: nowrap;
+                font-size: 0.85em;
+            }
+
+            .occ-title {
+                grid-column: 2 / -1;
+                margin-top: 0.2em;
+                font-size: 0.85em;
+                color: $muted;
+            }
+
+            // One column on narrow screens: the date goes above the event,
+            // which then has the whole width instead of about 130px.
+            @media (max-width: map-get($grid-breakpoints, sm)) {
+                grid-template-columns: 1fr;
+
+                // `grid-column` is named on each child, not through `> *`:
+                // the base `.occ-title { grid-column: 2 / -1 }` is one class
+                // more specific and would otherwise open a second column.
+                .occ-event,
+                .occ-slides,
+                .occ-title {
+                    grid-column: 1;
+                    margin-top: 0.2em;
+                }
+            }
+        }
+    }
+}
+
+// Teaching listings (html/teaching/listing.ejs). An entry carrying a logo gets
+// the two-column layout; one with no logo, no description and no links is a
+// single line, which is what the "past and occasional" list is made of.
+.teaching {
+    .course-entry {
+        display: flex;
+        flex-direction: row;
+        font-family: $headings-font-family;
+        line-height: 1.3;
+        margin-bottom: $space-3;
+        column-gap: 1.25em;
+
+        .logo {
+            flex: 0 0 90px;
+
+            img {
+                width: 90px;
+                height: auto;
+            }
+        }
+
+        .body {
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+
+        .course-title {
+            font-weight: 500;
+            font-size: 1.272em;  // sqrt(phi), same step as h3
+            margin-bottom: 0.2em;
+            line-height: 1.2;
+        }
+
+        .course-details,
+        .course-with {
+            font-weight: 300;
+            font-size: 0.85em;
+            color: $muted;
+            margin-bottom: 0.2em;
+        }
+
+        .course-description {
+            font-weight: 300;
+            margin-bottom: 0.5em;
+        }
+
+        ul.course-links {
+            @include link-bar;
+        }
+
+        // On a phone the logo column took 90 of 320px and the description
+        // became a ribbon. Below `sm` the card is one column and the logo is
+        // a 40px mark above the title. `flex: 0 0 auto` and the gap on the
+        // image, not the box, so the empty `.logo` div of an entry with no
+        // logo collapses to nothing instead of reserving a row.
+        @media (max-width: map-get($grid-breakpoints, sm)) {
+            flex-direction: column;
+
+            .logo {
+                flex: 0 0 auto;
+
+                img {
+                    display: block;
+                    width: 40px;
+                    margin-bottom: 0.4em;
+                }
+            }
+        }
+    }
+
+    .course-compact {
+        display: block;
+        margin-bottom: $space-2;
+
+        .course-title {
+            font-size: 1em;
+            font-weight: 500;
+            margin-bottom: 0;
+        }
+
+        .course-details {
+            font-weight: 300;
+            font-size: 0.85em;
+            color: $muted;
+            margin-bottom: 0;
+        }
+    }
+}
+
+// The Repositories listing (html/repositories/listing.ejs): a teaching card
+// without the logo column, since a repository has no logo to show. Same
+// tokens, same sizes and the same link-bar mixin, so the two pages keep one
+// rhythm; a block of its own rather than a second selector on .teaching, so
+// nothing here can reach the Teaching page.
+.repositories {
+    .repo-entry {
+        font-family: $headings-font-family;
+        line-height: 1.3;
+        margin-bottom: $space-3;
+
+        .repo-title {
+            font-weight: 500;
+            font-size: 1.272em;  // sqrt(phi), same step as h3
+            margin-bottom: 0.2em;
+            line-height: 1.2;
+        }
+
+        .repo-details {
+            font-weight: 300;
+            font-size: 0.85em;
+            color: $muted;
+            margin-bottom: 0.2em;
+        }
+
+        .repo-description {
+            font-weight: 300;
+            margin-bottom: 0.5em;
+        }
+
+        ul.repo-links {
+            @include link-bar;
+        }
+    }
+
+    // The last entry of a listing carries no margin (see the .quarto-listing
+    // rule below), so the line that follows the Tools section brings its own
+    // space, on one element only.
+    &-more {
+        margin-top: $space-3;
+    }
+}
+
+// The shared header of a course page (html/teaching/title-block.html), built
+// from the page's `course:` front matter. The loud bar under the title comes
+// from the #title-block-header .title rule, as on every other page.
+.course-header {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    column-gap: 1.25em;
+
+    // In the header the box is dropped when there is no logo: nothing on the
+    // page would line up with it, and the title then sits over the body text.
+    // In the listing (.teaching .logo above) it is kept, because the cards do
+    // have each other to line up with.
+    .course-logo {
+        flex: 0 0 84px;
+        width: 84px;
+
+        img {
+            width: 84px;
+            height: auto;
+        }
+    }
+
+    .course-head {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .course-details,
+    .course-with,
+    .course-languages {
+        color: $muted;
+        font-size: 0.95em;
+        font-weight: 300;
+        margin-top: 0.6em;
+        margin-bottom: 0;
+    }
+
+    .course-with,
+    .course-languages {
+        margin-top: 0.2em;
+    }
+
+    @media (max-width: map-get($grid-breakpoints, sm)) {
+        column-gap: 1em;
+
+        .course-logo {
+            flex-basis: 64px;
+            width: 64px;
+
+            img {
+                width: 64px;
+            }
+        }
+    }
+}
+
+// The key facts band of a course page (html/teaching/title-block.html): the
+// programme, the level, the language and the co-lead, then the course's
+// documents as buttons. All of them share one design, the loud fill of
+// .btn-primary, so no document reads as less of a document than another.
+.course-facts {
+    background-color: $linkbar-bg;
+    border-radius: 0.5rem;
+    padding: $space-2;
+    // no margin-bottom: the first section heading's own $space-5 is the gap
+    margin-bottom: 0;
+
+    .course-facts-line {
+        margin: 0;
+        color: $muted;
+        font-size: 0.95em;
+        font-weight: 300;
+    }
+
+    .course-facts-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: $space-1;
+        margin: $space-2 0 0;
+    }
+}
+
+// The banner's padding-bottom is the title-to-content gap; when the key facts
+// band follows the banner, the band's own margin-bottom takes that role.
+.quarto-title-banner:has(+ .course-facts) {
+    padding-bottom: $space-3;
+}
+
+// The FIRS page's "A year in three moves" (teaching/firs/index.qmd). FIRS
+// presents a whole programme, not a course, so it is the only page with this
+// section: one unit per line, its code in a narrow column of its own, so the
+// titles line up and a long one wraps under itself and never under the code.
+// Same idea as the date column of .course-sessions, without its rule between
+// rows.
+.firs-note {
+    color: $muted;
+    font-size: 0.9em;
+    margin-bottom: $space-3;
+}
+
+// The role each career path of "Where FIRS leads" leads to, under its heading
+.firs-role {
+    color: $muted;
+}
+
+.firs-units {
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: $space-2 0 0;
+    }
+
+    li {
+        display: flex;
+        column-gap: $space-1;
+        padding: 0.2em 0;
+    }
+
+    // Empty on the lines that have no code, so the titles stay in line
+    .unit-code {
+        flex: 0 0 4.5em;
+        color: $muted;
+        font-size: 0.95em;
+    }
+}
+
+// Quarto paints every <summary> #6c757d, a grey that belongs to no palette of
+// ours and reads 3.88:1 on bark black -- under the 4.5 floor, and the year
+// heads of the programme lists are summaries. `inherit` is the text colour in
+// both modes, and names no colour here (CLAUDE.md, Design).
+details > summary {
+    color: inherit;
+}
+
+// Programme and project lists, grouped by academic year
+// (html/teaching/sessions.ejs and html/teaching/projects.ejs). The newest year
+// is open, the earlier ones are closed; <summary> is focusable as it stands,
+// and Enter or Space opens it, so no script and no tabindex are needed.
+.year-group {
+    margin-bottom: $space-2;
+
+    > .year-head {
+        font-family: $headings-font-family;
+        font-size: 1.1em;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        padding: 0.2em 0;
+        cursor: pointer;
+
+        &::marker {
+            color: $loud;
+        }
+
+        &:hover,
+        &:focus-visible {
+            text-decoration: underline;
+        }
+    }
+}
+
+.course-sessions,
+.course-projects {
+    list-style: none;
+    margin: $space-1 0 $space-3;
+    padding: 0;
+}
+
+// A year of the FIRS page is split into projects (projects.ejs, optional
+// `project` field); the other courses have no such grouping and no heading.
+.project-head {
+    font-weight: 600;
+    margin: $space-2 0 0;
+}
+
+// The commissioning organisation of a topic (optional `client` field)
+.project-client {
+    display: block;
+    color: $muted;
+    font-size: 0.9em;
+}
+
+.course-projects > li,
+.course-sessions > .session {
+    padding: $space-1 0;
+    border-top: 1px solid $hairline;
+}
+
+// A session is a date column and the session itself; below sm the date moves
+// onto its own line, so a long title never pushes the page sideways.
+.course-sessions > .session {
+    display: flex;
+    flex-direction: row;
+    column-gap: $space-2;
+
+    .session-date {
+        flex: 0 0 6.5em;
+        margin: 0;
+        font-family: $headings-font-family;
+        font-size: 0.9em;
+        font-weight: 600;
+    }
+
+    .session-body {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .session-title {
+        margin: 0;
+    }
+
+    .session-speaker {
+        margin: 0.15em 0 0;
+        color: $muted;
+        font-size: 0.9em;
+        font-weight: 300;
+    }
+
+    ul.session-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.2em $space-2;
+        list-style: none;
+        margin: 0.3em 0 0;
+        padding: 0;
+        font-size: 0.9em;
+    }
+
+    @media (max-width: map-get($grid-breakpoints, sm)) {
+        flex-direction: column;
+        row-gap: 0.1em;
+
+        // `flex: 0 0 6.5em` is a width in a row and a *height* in a column:
+        // left as it stood, the date kept a 6.5em-tall box of its own and a
+        // blank gap opened under it. The basis goes back to the content.
+        .session-date {
+            flex-basis: auto;
+        }
+    }
+}
+
+// The date a course page was last checked, from its `updated:` front matter.
+// The muted line that closes a page: "Last updated" on a course page, "This
+// is a now page" on Now. One rule, so the two never drift apart.
+.course-updated,
+.now-note {
+    margin-top: $space-5;
+    color: $muted;
+    font-size: 0.85em;
+    font-weight: 300;
+}
+
+// A bare URL printed in running text has no break opportunity of its own and
+// pushes a phone screen sideways. Let it break anywhere.
+a.uri {
+    overflow-wrap: anywhere;
+}
+
+// A step of "How a game unfolds" on the SIGNAL page: its text, and the card it
+// shows beside it from the wide breakpoint up, under it on a phone. Step 3 has
+// no card and is a plain paragraph.
+.signal-step {
+    display: grid;
+    gap: $space-2;
+    margin: $space-3 0;
+
+    figure {
+        margin: 0;
+    }
+
+    @media (min-width: map-get($grid-breakpoints, md)) {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
+    }
+}
+
+// The ten files of the SIGNAL kit. A size stays on one line, and on a narrow
+// screen the table scrolls on its own rather than widening the page.
+.signal-files {
+    overflow-x: auto;
+
+    table {
+        min-width: 32rem;
+    }
+
+    th:nth-child(n + 3),
+    td:nth-child(n + 3) {
+        white-space: nowrap;
+    }
+}
+
+// The SIGNAL chain diagram (teaching/signal/): five links, real text, no image.
+// Stacked with a down arrow on a phone, in a row with right arrows from the
+// wide breakpoint up. The arrows are decoration, so their alternative text is
+// empty and the reading order of the list carries the meaning.
+.signal-chain {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+    margin: $space-3 0;
+    padding: 0;
+    list-style: none;
+
+    > li {
+        position: relative;
+        padding: $space-1 $space-2;
+        background-color: $linkbar-bg;
+        border-left: 3px solid $loud;
+    }
+
+    > li + li::before {
+        content: "\2193" / "";
+        position: absolute;
+        top: -1.2rem;
+        left: $space-2;
+        line-height: 1;
+        color: $loud;
+    }
+
+    .chain-order {
+        display: block;
+        font-family: $headings-font-family;
+        font-size: 0.72em;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: $loud;
+    }
+
+    .chain-name {
+        display: block;
+        font-family: $headings-font-family;
+        font-weight: 600;
+    }
+
+    .chain-note {
+        display: block;
+        font-size: 0.85em;
+        color: $muted;
+    }
+
+    @media (min-width: map-get($grid-breakpoints, lg)) {
+        flex-direction: row;
+
+        > li {
+            flex: 1 1 0;
+        }
+
+        > li + li::before {
+            content: "\2192" / "";
+            top: 50%;
+            left: -1.15rem;
+            transform: translateY(-50%);
+        }
+    }
+}
+
+.cv-download {
+    font-family: $headings-font-family;
+}
+
+.code-tools-button {
+    position: relative;
+    left: 5em;
+
+    @media (max-width: map-get($grid-breakpoints, md)) {
+        left: 0;
+    }
+}
+
+// Dinkus section breaks in blog posts (<hr class="dinkus">)
+hr.dinkus {
+    width: 50px;
+    margin: 2em auto 2em;
+    border-top: 5px dotted $loud;
+}
+
+div.column-margin + hr.dinkus {
+    margin: 1em auto 2em;
+}
+
+// Short descriptions under the cards on the teaching page
+.card-description {
+    font-size: 0.85em;
+    font-weight: 300;
+    color: $muted;
+}
+
+// Research publication status badges (`pub-status:` in working papers). Same
+// shape as the listing category tags, but tinted with the status color
+.publication-content p.pub-status {
+    margin-bottom: 0.5em;
+}
+
+.pub-status .pub-status-badge {
+    display: inline-block;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    padding: 0.15em 0.5em;
+    border: 1px solid $loud;
+    border-radius: 0.25rem;
+    background-color: $linkbar-bg;
+    // Where a paper stands is not a warning or a success, so the five statuses
+    // share the loud colour: text, border and icon alike
+    color: $loud;
+
+    i {
+        color: $loud;
+        margin-right: 0.35em;
+    }
+
+    // In the reference box the badge's own tint sits on top of $loud-pale, and
+    // two tints take fir down to 4.19:1 at this size, under the 4.5 floor. On
+    // the pale box alone it is 4.62:1, the figure the link bar keeps
+    // (CLAUDE.md, Design). The border still draws the badge.
+    .project-details & {
+        background-color: transparent;
+    }
+}
+
+
+// ---- Design tokens (_dev/design-tokens.scss) --------------------------------
+
+// ---- Vertical rhythm --------------------------------------------------------
+
+// Title bar -> first content: exactly $space-4. Quarto builds that gap out of
+// five stacked values (banner padding-bottom and margin-bottom, the title
+// block's margin-block-end, main's margin-top, and the 14px padding-top it
+// gives every child of #quarto-content). Zero the other four here, so the
+// banner's padding-bottom is the only one left and the figure is readable.
+header#title-block-header {
+    margin-block-end: 0;
+}
+
+main.content {
+    margin-top: 0;
+    margin-bottom: $space-5;  // end of the content to the footer
+}
+
+// Sticky footer. Quarto reserves the page height on .quarto-container: the
+// stylesheet says min-height: calc(100vh - 132px), and quarto-nav.js then
+// overwrites it inline on load and on every resize with
+// calc(100vh - navbar - footer). Neither figure knows about the title block,
+// which sits outside the container now that the banner is on, so every page
+// ran past the bottom of the window by the banner's height (~158px) and short
+// pages scrolled on empty space. Let flexbox measure the page instead; only
+// !important reaches the inline style the script writes.
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+#quarto-content.quarto-container {
+    flex: 1 0 auto;
+    min-height: 0 !important;
+}
+
+footer.footer {
+    flex-shrink: 0;
+}
+
+// main and the margin sidebar alike, so the TOC starts level with the text
+#quarto-content > * {
+    padding-top: 0;
+}
+
+// A gap between the navbar and whatever scrolls under it: $space-4 of clear
+// space above the stuck TOC, and the same height of fading page colour over
+// the content.
+//
+// The TOC's sticky offset cannot be set from here. quarto-nav.js writes
+// `top: <navbar height>px` and `max-height: calc(100vh - <navbar height>px)`
+// inline on every .sidebar, on load and on every resize, and the stylesheet
+// does not know that height. So the box keeps Quarto's offset and the TOC is
+// inset from its top edge instead. The inset is a transparent border, not
+// padding: a border does not scroll away, so a TOC too long for the window
+// is clipped at the padding edge and never shows through the fading strip,
+// and because box-sizing is border-box it comes out of the inline max-height
+// as well, which keeps the box inside the window and its last entry
+// reachable. The negative margin takes the inset back off at the top of the
+// page, where the TOC has to stay level with the first paragraph.
+#quarto-margin-sidebar {
+    margin-top: -$space-4;
+    border-top: $space-4 solid transparent;
+}
+
+// The strip itself, hung under the fixed header. Solid page colour for the
+// first 45% so a line of text is covered rather than ghosted, then out to
+// nothing.
+#quarto-header::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: $space-4;
+    pointer-events: none;
+    background: linear-gradient(to bottom, $body-bg 45%, rgba($body-bg, 0));
+}
+
+// A heading reached from the TOC clears the navbar and the strip. Only the
+// strip's height is named: quarto-nav.js already offsets a targeted section
+// by the navbar height (the `section:target::before` spacer it injects), and
+// these two add up to the navbar plus $space-4.
+html {
+    scroll-padding-top: $space-4;
+}
+
+// Section headings: more space before than after.
+#quarto-content main.content {
+    h2, .h2 {
+        margin-top: $space-5;
+        margin-bottom: $space-2;
+    }
+
+    // Quarto zeroes the first heading of a page, and below 992px gives it 1rem
+    // from a rule specific enough to win; match it so the first year keeps the
+    // same space as the others at every width
+    section:first-of-type > h2:first-of-type,
+    section:first-of-type > .h2:first-of-type {
+        margin-top: $space-5;
+    }
+
+    .callout {
+        margin-top: $space-2;
+        margin-bottom: $space-2;
+    }
+}
+
+// A wide schedule table pushed the whole page sideways on a phone (the
+// filiere pages ran to 516px inside a 375px viewport). Below md the table
+// scrolls inside its own box instead; `display: block` is what gives it a
+// scrollable box, the rows still lay out as a table inside it.
+@media (max-width: map-get($grid-breakpoints, md)) {
+    #quarto-content main.content table {
+        display: block;
+        overflow-x: auto;
+        max-width: 100%;
+    }
+
+    // The caption and the colgroup would otherwise build an anonymous table
+    // box of their own, wider than the scroll box around them
+    #quarto-content main.content caption {
+        display: block;
+    }
+
+    #quarto-content main.content colgroup {
+        display: none;
+    }
+}
+
+// Nothing trails a listing: no bottom padding, and no margin under its last
+// item, so the only gap between two year sections is the next heading's
+// margin-top, and the only gap before the footer is main's margin-bottom
+.quarto-listing {
+    padding-bottom: 0;
+}
+
+.talk-entry:last-child,
+.blog-entry:last-child,
+.course-entry:last-child,
+.repo-entry:last-child,
+li.project:last-child,
+div.quarto-post:last-child {
+    margin-bottom: 0;
+}
+
+// Quarto's content grid keeps a 60px row under the content for a footer that
+// sits inside it. Ours is a sibling of #quarto-content, so that row is dead
+// space between the last line of the page and the footer.
+#quarto-content.page-rows-contents {
+    grid-template-rows:
+        [content-top] minmax(max-content, 1fr)
+        [content-bottom] minmax(0, max-content)
+        [page-bottom];
+}
+
+// Title banner in the page colour: it carries no colour of its own, it is there
+// so Quarto starts the right-hand TOC below the title instead of level with it.
+.quarto-title-banner {
+    background-color: $body-bg;
+    color: $body-color;
+    padding-top: 2.5rem;
+    padding-bottom: $space-4;
+    margin-bottom: 0;
+
+    .title {
+        color: $body-color;
+    }
+
+    // Quarto styles these for a coloured banner, which would make them
+    // invisible on the page colour
+    a {
+        color: $link-color;
+    }
+
+    .code-tools-button,
+    .code-tools-button:hover {
+        color: $muted;
+    }
+}
+
+// The page title is text colour, with a short bar in the loud colour under it
+// and the subtitle in secondary text.
+// The authors block of a publication page is Quarto's own two-column grid
+// (`minmax(max-content, 1fr) 1fr`). On the eleven-author paper that left the
+// affiliation about 110px wide, wrapping to five lines apiece, and the block
+// ran some 1400px before the abstract began (QUESTIONS 64). Below `sm` it
+// becomes one column, so each affiliation reads as a sub-line of the name
+// above it.
+@media (max-width: map-get($grid-breakpoints, sm)) {
+    #title-block-header .quarto-title-meta-author {
+        // The one `!important` outside `@media print`, and it is here for a
+        // reason. Quarto's own rule is
+        // `#title-block-header.quarto-title-block.default
+        // .quarto-title-meta-author { grid-template-columns: minmax(max-content,
+        // 1fr) 1fr }` -- an id and three classes -- so nothing short of
+        // repeating its exact selector outweighs it, and repeating it would
+        // fail silently the day Quarto stops writing `.default`. Getting this
+        // wrong is not a small thing: the hidden heading below shifts every
+        // item one place, the affiliations land in a `max-content` column
+        // 525px wide, and a 375px page runs 293px sideways. Measured both ways.
+        grid-template-columns: 1fr !important;
+
+        // The children are, in order: the "Authors" heading, the
+        // "Affiliations" heading, then a name and an affiliation for each
+        // author. In one column the second heading would sit under the first
+        // and label nothing, so it goes; the names are then every odd child
+        // from the third on, and the affiliations every even one.
+        > .quarto-title-meta-heading:nth-child(2) {
+            display: none;
+        }
+
+        > .quarto-title-meta-contents:nth-child(odd) {
+            margin-top: $space-1;
+        }
+    }
+}
+
+#title-block-header {
+    .quarto-title-banner {
+        font-family: $headings-font-family;
+    }
+
+    .title {
+        // A word that cannot fit its line is broken rather than left to run
+        // off the page: on a phone a course page gives the title only ~240px,
+        // the logo taking the rest, and "Commercialisation" is wider than that
+        // even at the size Bootstrap has shrunk it to. This can only act on a
+        // word that would overflow anyway, so no title that fits is touched.
+        overflow-wrap: break-word;
+
+        // No automatic hyphenation, at any width (QUESTIONS 62). `hyphens:
+        // auto` was tried here and read badly: at 375px it broke most titles
+        // on the site -- "traçabili-té", "biore-finery", "devel-opment",
+        // "re-cherches" -- and a hyphen inside the title of a paper looks
+        // like a mistake to a reader who does not know the browser put it
+        // there. A ragged right edge is the normal look of a narrow column,
+        // so that is what a title gets. `overflow-wrap` above stays as the
+        // safety net: a word too wide for the line is still broken rather
+        // than left to run off the page. `manual` is written out rather than
+        // left to the default, because Bootstrap or Quarto setting `auto`
+        // further up would otherwise win silently.
+        hyphens: manual;
+
+        // Only from the wide breakpoint up. Below it, leave Bootstrap's
+        // responsive font sizing to shrink the title, as it already does for
+        // every other heading: a single long word ("bioeconomy") in a page
+        // title runs off a 375px screen at the full golden-ratio size.
+        @media (min-width: 1200px) {
+            font-size: $h1-font-size;
+        }
+
+        &::after {
+            content: "";
+            display: block;
+            width: 56px;
+            height: 4px;
+            background-color: $loud;
+            margin: 0.6rem 0 0;
+        }
+    }
+
+    .subtitle,
+    .description {
+        color: $muted;
+        font-size: 1.1em;
+        margin-top: 0.6em !important;
+    }
+}
+
+// Links: loud colour, medium weight, underlined only on hover and on keyboard
+// focus, so the cue never rests on colour alone
+a {
+    font-weight: 500;
+    text-underline-offset: 0.2em;
+
+    &:focus-visible {
+        text-decoration: underline;
+    }
+}
+
+// Headings, listing titles and other places that are links by accident keep
+// the surrounding weight and colour
+h1 a, h2 a, h3 a, h4 a, h5 a, h6 a,
+.quarto-title a,
+.nav-footer a,
+.navbar a,
+.quarto-listing a.listing-title,
+.talks .title a,
+.blog .title a {
+    font-weight: inherit;
+}
+
+// Navbar and footer are bark black in both modes; in dark mode the page is the
+// same colour, so a hairline tells them apart
+.navbar {
+    border-bottom: 1px solid $nav-border;
+}
+
+.nav-footer {
+    border-top: 1px solid $nav-border;
+}
+
+// Active nav item: spring green (7.98:1 on bark), an underline and a heavier
+// weight, so it never relies on colour alone
+.navbar .nav-link.active {
+    color: $nav-hl;
+    font-weight: 500;
+    border-bottom: 2px solid $nav-hl;
+}
+
+// Navbar icon links and the light/dark toggle
+.navbar .quarto-navbar-tools .nav-link,
+.navbar .navbar-nav .nav-link .ai,
+.navbar .navbar-nav .nav-link .svg-icon {
+    font-size: 1.1em;
+}
+
+.dropdown-menu {
+    --bs-dropdown-link-active-bg: #{$loud};
+    --bs-dropdown-link-active-color: #{$on-loud};
+}
+
+// Buttons. Bootstrap 5.3 drives button colours through --bs-btn-* variables,
+// so set those rather than plain declarations, or the hover and active states
+// keep Bootstrap's own values.
+.btn-primary,
+.cv-download {
+    --bs-btn-color: #{$on-loud};
+    --bs-btn-bg: #{$loud};
+    --bs-btn-border-color: #{$loud};
+    --bs-btn-hover-color: #{$on-loud};
+    --bs-btn-hover-bg: #{$loud};
+    --bs-btn-hover-border-color: #{$loud};
+    --bs-btn-active-color: #{$on-loud};
+    --bs-btn-active-bg: #{$loud};
+    --bs-btn-active-border-color: #{$loud};
+    font-weight: 500;
+}
+
+.btn-primary:hover,
+.cv-download:hover {
+    text-decoration: underline;
+}
+
+// Secondary button: a 1px loud outline and loud text on a transparent page
+.btn-secondary {
+    --bs-btn-color: #{$loud};
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: #{$loud};
+    --bs-btn-hover-color: #{$on-loud};
+    --bs-btn-hover-bg: #{$loud};
+    --bs-btn-hover-border-color: #{$loud};
+    --bs-btn-active-color: #{$on-loud};
+    --bs-btn-active-bg: #{$loud};
+    --bs-btn-active-border-color: #{$loud};
+    font-weight: 500;
+}
+
+// ---------------------------------------------------------------------------
+// Print. Paper is white in both modes, so a page printed from dark mode prints
+// the light palette: without this, pale fog text lands on white paper, because
+// a browser drops backgrounds when it prints and keeps the text colour. The
+// three values come from $print-bg, $print-fg and $print-loud, which both mode
+// files set to the same thing, so no colour is named here.
+//
+// Off the page: the navbar, the footer, the search box, the right-hand TOC,
+// the category menus and the filter bar, the buttons, and "Full details »" --
+// a reader holding paper cannot click any of them. What is left is the title,
+// the text, and the links, underlined and in the loud colour, with their
+// addresses still readable on screen in the PDF.
+@media print {
+    html,
+    body {
+        background: $print-bg !important;
+        color: $print-fg !important;
+        // The flex column that pins the footer to the bottom of a short window
+        // has nothing to do on paper, and leaves a blank page when it is wrong
+        display: block !important;
+        min-height: 0 !important;
+        font-size: 11pt;
+    }
+
+    #quarto-header,
+    .navbar,
+    #quarto-search,
+    footer.footer,
+    .nav-footer,
+    #quarto-margin-sidebar,
+    nav#TOC,
+    #quarto-back-to-top,
+    .quarto-listing-category,
+    .quarto-listing-category-title,
+    .listing-filter-status,
+    .btn,
+    .project-link.details,
+    .course-buttons,
+    .quarto-color-scheme-toggle {
+        display: none !important;
+    }
+
+    // Quarto's own layout keeps a column for the sidebar it no longer shows
+    #quarto-content,
+    .quarto-container,
+    main.content {
+        display: block !important;
+        width: auto !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    .quarto-title h1.title {
+        color: $print-fg !important;
+    }
+
+    // A heading never ends a page on its own, and no paragraph leaves one line
+    // behind: break-after keeps the heading with what follows, orphans and
+    // widows keep three lines together.
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        break-after: avoid-page;
+        break-inside: avoid;
+    }
+
+    p,
+    li,
+    blockquote {
+        orphans: 3;
+        widows: 3;
+    }
+
+    // An entry, a figure or a table is read as one block or not at all
+    .project-entry,
+    .research-entry,
+    .teaching-entry,
+    .talk-entry,
+    figure,
+    table,
+    .project-details,
+    details {
+        break-inside: avoid;
+    }
+
+    // A closed <details> hides a whole year of a programme; on paper every
+    // year is open, because there is nothing to click
+    details > *:not(summary) {
+        display: revert !important;
+    }
+
+    // !important because the link-bar mixin takes the underline off at rest,
+    // and on paper there is no hover to put it back
+    a,
+    a:link,
+    a:visited {
+        color: $print-loud !important;
+        text-decoration: underline !important;
+    }
+
+    // The tinted bands print as plain text: a browser drops the background by
+    // default, and white-on-fir text would come out white on white paper
+    .project-links,
+    .research-link-bar,
+    .project-details,
+    .pub-reference,
+    .course-facts,
+    .pub-status-badge {
+        background: transparent !important;
+        color: $print-fg !important;
+    }
+
+    .pub-status-badge,
+    .pub-status-badge i {
+        color: $print-loud !important;
+    }
+}

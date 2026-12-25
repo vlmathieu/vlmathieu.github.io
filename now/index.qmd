@@ -1,0 +1,24 @@
+---
+title: "What I'm doing now"
+description: "What Valentin Mathieu is working on at the moment"
+# No `date:`: the page carries its date in its own first line, so there is one
+# date to change and never two that disagree.
+toc: false
+body-classes: hide-desc
+author-meta: "Valentin Mathieu"
+# The old Jekyll news listing: this is the nearest live equivalent.
+aliases:
+  - /news/
+---
+
+**As of December 25, 2026, I'm spending most of my time:**
+
+- Raising a puppy, and protecting the cat from its enthusiasm
+- Living in Nancy, France, and enjoying the good coffee of the town's wonderful coffee shops
+- Teaching the very first [FIRS](/teaching/firs/) cohort for two more months, before the students leave for their master's thesis: coordinating the program, supervising projects, giving classes, and organizing a field trip
+- [Researching](/research/) the development of [cable yarding](/projects/scable-dev/), forest-wood sector modeling, discrepancies in trade data, and long-term series of wood consumption in Europe (for the moment)
+- Helping reform the forestry training part of AgroParisTech's engineering curriculum
+
+::: {.now-note}
+This is a [now page](https://nownownow.com/about), inspired by Derek Sivers.
+:::

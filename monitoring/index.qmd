@@ -1,0 +1,7 @@
+---
+title: "Literature monitoring"
+toc: false
+author-meta: "Valentin Mathieu"
+---
+
+**TODO (Phase 9):** the planned weekly screening (journals × keywords).

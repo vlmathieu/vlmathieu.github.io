@@ -1,0 +1,214 @@
+project:
+  type: website
+
+  pre-render:
+    # Builds each research item's formatted reference from its `citation:`
+    # metadata into gitignored research/*/*/_metadata.yml files that Quarto then
+    # reads when building the site
+    - html/research/build-references.lua
+    # Builds the PDF of the CV from the publications, projects, teaching and
+    # talks of the site (see cv/build-cv.lua). After build-references.lua,
+    # whose formatted references it reads, so the CV and the Research page can
+    # never say different things.
+    - cv/build-cv.lua
+
+  # Copies the ten old Jekyll file addresses into _site/ from their current
+  # file in files/ (see html/keep-old-urls.lua). It runs after the sitemap and
+  # the search index are written, so the copies are in neither.
+  post-render: html/keep-old-urls.lua
+
+  preview:
+    port: 5555
+    browser: true
+    watch-inputs: true
+    navigate: true
+
+  render:
+    - "*.qmd"
+    - "*.md"
+    - "!CLAUDE.md"
+    - "!README.md"
+    - "!_dev/"
+    # Published course material is copied as a resource, never rendered: a deck
+    # that is a single .html file must reach the site exactly as it was handed
+    # out (files/teaching/slides/).
+    - "!files/"
+    # Blog and Literature monitoring have nothing in them yet. Excluding the
+    # two folders is all it takes to hide them completely: Quarto never writes
+    # them into _site/, so they are absent from the sitemap and the search
+    # index, and a blog with no listing has no feed either. The sources stay
+    # in the repository; deleting a line here brings a page back.
+    - "!blog/"
+    - "!monitoring/"
+
+  resources:
+    - "files/**"
+    - "html/fonts/**"
+    - "html/icons/**"  # the SVGs the .svg-icon CSS masks point at
+    # The green project logos. A page that uses one names it relatively and
+    # Quarto finds it, but the Projects listing builds the path from the
+    # project's slug, and a path a template writes is not discovered.
+    - "projects/logos/**"
+
+freeze: auto
+
+# Metadata stuff
+canonical-url: true
+
+# American English everywhere (see CLAUDE.md, Conventions). It sets
+# <html lang>, and a French page overrides it with its own `lang: fr`.
+# html/research/build-references.lua already renders APA with lang "en-US".
+lang: en-US
+
+# The picture a link to this site shows when it is shared. Without it Quarto
+# picks the first image of the page, which on a course or a project page is
+# the logo -- an SVG, which Facebook, LinkedIn, Bluesky, Slack, WhatsApp and
+# Mastodon all refuse, so those pages previewed with no picture at all. A page
+# that wants its own card sets `image:` in its front matter.
+image: "/files/img/valentin-mathieu.jpg"
+image-alt: "Portrait of Valentin Mathieu"
+
+website:
+  title: "Valentin Mathieu"
+  description: "Valentin Mathieu is a forest economist at AgroParisTech (UMR BETA, UMR Silva) in Nancy, researching timber trade and forest sector modeling."
+  favicon: "/files/img/favicon.svg"
+  site-url: "https://vlmathieu.github.io"
+  repo-url: "https://github.com/vlmathieu/vlmathieu.github.io"
+
+  draft-mode: unlinked
+
+  open-graph:
+    locale: en_US
+
+  navbar:
+    pinned: true
+    # The burger menu up to 1200px, not Bootstrap's default 992px: between 992
+    # and about 1100px the full menu is wider than the window, and the fixed
+    # header clips it -- the site name goes off the left and the search icon is
+    # cut in half. Quarto's own option, so no breakpoint is written into our
+    # stylesheet.
+    collapse-below: xl
+
+    left:
+      - text: "About"
+        href: "index.qmd"
+      - text: "Research"
+        file: research/index.qmd
+      - text: "Projects"
+        file: projects/index.qmd
+      - text: "Teaching"
+        href: "teaching/index.qmd"
+      - text: "Talks"
+        href: "talks/index.qmd"
+      # Blog and Literature monitoring are not rendered while they are empty
+      # (see `render` above), so they are not in the menu either. The "More"
+      # dropdown held them and Repositories; with two of the three gone, eight
+      # items fit on one row and Repositories is top-level again. Put the
+      # dropdown back when either page returns.
+      - text: "Repositories"
+        file: repositories/index.qmd
+      - text: "Now"
+        href: now/index.qmd
+      - text: "CV"
+        href: "cv/index.qmd"
+
+    # Google Scholar and ResearchGate come from the academicons extension,
+    # e-mail, GitHub and Bluesky from Bootstrap Icons, ORCID and HAL from the
+    # self-hosted SVG masks in html/icons/. The academicons shortcode writes the
+    # aria-label onto the icon; the SVG spans carry their own.
+    right:
+      - icon: envelope
+        aria-label: E-mail
+        href: "mailto:{{< var email >}}"
+      - text: '<span class="svg-icon icon-orcid" role="img" aria-label="ORCID" title="ORCID"></span>'
+        href: https://orcid.org/{{< var orcid >}}
+        rel: me
+      - text: '{{< ai google-scholar label="Google Scholar" title="Google Scholar" >}}'
+        href: https://scholar.google.com/citations?user={{< var scholar >}}
+        rel: me
+      - text: '<span class="svg-icon icon-hal" role="img" aria-label="HAL" title="HAL"></span>'
+        href: https://hal.science/search/index/q/*/authIdHal_s/{{< var hal >}}
+        rel: me
+      - icon: github
+        aria-label: GitHub
+        href: https://github.com/{{< var github >}}
+        rel: me
+      - icon: bluesky
+        aria-label: Bluesky
+        href: https://bsky.app/profile/{{< var bluesky >}}
+        rel: me
+      - text: '{{< ai researchgate label="ResearchGate" title="ResearchGate" >}}'
+        href: https://www.researchgate.net/profile/{{< var researchgate >}}
+        rel: me
+
+  # Bark black in both modes: $nav-fg text (white in light, pale fog in dark),
+  # $nav-muted on the secondary lines, spring green on hover. The {{< fa >}}
+  # shortcodes here are what load Font Awesome on every page.
+  page-footer:
+    left: |
+      <span class="faux-block">{{< fa brands creative-commons >}} {{< var years >}} Valentin Mathieu</span>
+      <span class="faux-block footer-secondary">All content licensed under<br>[{{< fa brands creative-commons >}} {{< fa brands creative-commons-by >}} Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)</span>
+    center: |
+      <span class="faux-block">{{< fa brands orcid >}} <strong>ORCID</strong> [{{< var orcid >}}](https://orcid.org/{{< var orcid >}})</span>
+      <span class="faux-block footer-secondary">Site design adapted from [Andrew Heiss](https://www.andrewheiss.com/) (CC BY 4.0)</span>
+    right: |
+      <span class="faux-block footer-secondary">Built with [Quarto](https://quarto.org/)</span>
+      <span class="faux-block footer-secondary">[View the source at {{< fa brands github >}} GitHub]({{< var github-url >}})</span>
+
+format:
+  html:
+    # Light and dark share html/vm.scss (rules only); the mode files hold every
+    # colour. See CLAUDE.md, Design.
+    theme:
+      light:
+        - html/vm-light.scss
+        - html/vm.scss
+      dark:
+        - html/vm-dark.scss
+        - html/vm.scss
+    # Follow the visitor's system setting, falling back to light
+    respect-user-color-scheme: true
+    grid:
+      body-width: 900px
+    toc: false
+    # A link that leaves the site opens in a new tab. Quarto 1.8.25 reads this
+    # option into its format options and never acts on it -- verified on a
+    # bare external link -- so html/external-links.html below is what actually
+    # applies the rule. Kept so the intent is declared where a reader looks
+    # first, and so a later Quarto that honours it agrees with the script.
+    link-external-newwindow: true
+    # No arrow or box next to an external link: the new tab is announced to
+    # screen readers only (see html/external-links.html).
+    link-external-icon: false
+    code-link: true
+    # No page on the site has any math, but Quarto loaded MathJax from
+    # cdn.jsdelivr.net, with a polyfill from cdnjs.cloudflare.com, on the 16
+    # pages that carry a listing -- about 1 MB from two third parties, for
+    # nothing. `plain` drops both; nothing else on the site changes. Set this
+    # back to the default if a page ever needs a formula.
+    html-math-method: plain
+    anchor-sections: true
+    fig-cap-location: margin
+    reference-location: margin
+    footnotes-hover: true
+    syntax-highlighting: monokai
+    # Title banner in the page colour, so it shows as no band: Quarto then
+    # starts the right-hand TOC below the title. Set no colour here, it comes
+    # from the theme files (see CLAUDE.md, Design).
+    title-block-banner: true
+    # Preload the self-hosted latin font so it starts downloading before the
+    # big bootstrap CSS file finishes. Keep in sync with the @include webfont
+    # lines in html/vm.scss.
+    include-in-header:
+      - text: |
+          <link rel="preload" href="/html/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+          <link rel="icon" type="image/png" sizes="32x32" href="/files/img/favicon-32.png">
+          <link rel="apple-touch-icon" href="/files/img/apple-touch-icon.png">
+    # Add .active class to navbar items on subpages (like, highlight "Research"
+    # when on a research item)
+    include-after-body:
+      - html/navbar-active.html
+      # Links that leave the site open in a new tab (see CLAUDE.md,
+      # Conventions). This is where the rule is actually enforced:
+      # link-external-newwindow above is inert in Quarto 1.8.25.
+      - html/external-links.html

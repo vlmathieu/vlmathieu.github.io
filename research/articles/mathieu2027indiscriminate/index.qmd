@@ -1,0 +1,81 @@
+---
+title: "Indiscriminate barriers: The trade effects of due diligence policies in global timber markets"
+description: |
+  A structural gravity model of global timber trade from 2000 to 2021, showing
+  that due diligence policies deter trade from compliant and high-risk
+  exporters alike.
+author:
+  - name: Valentin Mathieu
+    url: https://vlmathieu.github.io
+    orcid: 0000-0002-0696-6979
+    affiliation: AgroParisTech, UMR Silva, UMR BETA
+  - name: Clément Nedoncelle
+    url: https://sites.google.com/view/nedoncelle
+    orcid: 0000-0001-7828-710X
+    affiliation: INRAE, UMR BETA
+date: 2027-01-01
+doi: 10.1016/j.ecolecon.2026.109184
+topics:
+  - International trade
+  - Forest policy
+methods:
+  - Gravity model
+keywords:
+  - Due diligence policies
+  - Illegal logging
+  - Wood products
+  - International trade
+  - Gravity model
+pub-info:
+  links:
+    - name: Preprint
+      url: "/files/research/2027-mathieu-nedoncelle-preprint.pdf"
+      icon: svg-icon icon-pdf
+    - name: Published version
+      url: "https://doi.org/10.1016/j.ecolecon.2026.109184"
+      icon: svg-icon icon-published
+    - name: HAL
+      url: "https://hal.science/hal-05708088"
+      icon: svg-icon icon-hal
+  extra: "Available online: 30 July 2026"
+citation:
+  type: article-journal
+  citation-key: mathieu2027indiscriminate
+  title: "Indiscriminate barriers: The trade effects of due diligence policies in global timber markets"
+  container-title: "Ecological Economics"
+  volume: "251"
+  page: "109184"
+  issued: "2027-01"
+# The old Jekyll news item that announced this article.
+aliases:
+  - /news/announcement_3/
+---
+
+## Abstract
+
+This paper offers the first comprehensive assessment of the trade effects of
+due diligence policies (e.g., the U.S. Lacey Act and the EU Timber Regulation)
+which are motivated by concerns over illegal logging in global timber markets.
+We use a structural gravity model with global timber trade data from 2000 to
+2021 to estimate the impact of these regulations, differentiating effects based
+on an exporter’s risk profile and product type. We find that these policies act
+as a significant non-tariff barrier. Crucially, this deterrent effect is
+indiscriminate: we find no evidence that high-risk exporters are more
+constrained than compliant, low-risk exporters. This suggests that the
+substantial compliance costs and procedural barriers limit trade for all
+suppliers. We also show that these policies most strongly affect raw and
+lightly processed timber. Counterfactual simulations confirm that a
+risk-targeted policy–one that restricts due diligence obligations to high-risk
+exporters–could preserve overall trade volumes while effectively shifting
+sourcing away from risky suppliers. Our findings offer timely insights for
+global trade and environmental policy design, highlighting the need for
+refined, risk-calibrated mechanisms in emerging regulations such as the EU
+Deforestation Regulation (EUDR).
+
+## Related teaching
+
+- [International markets of wood (UC 3.2)](/teaching/uc32-trade/)
+
+## Citation
+
+{{< bibtex >}}

@@ -1,0 +1,123 @@
+# Programme, one row per session. Newest year first is handled by the template
+# (html/teaching/sessions.ejs). No times, no rooms, no student names.
+# Fields: year, date (ISO), date_end (optional, merges consecutive slots of one
+# theme), title_en, title_fr, speaker, slides (HTML deck), slides_pdf,
+# slides_pdf_size, link + link_label. Only Valentin Mathieu's own decks are
+# published.
+
+# ---- 2026-27 ---------------------------------------------------------------
+- year: "2026-2027"
+  date: 2026-09-21
+  title_en: "Introduction: wood use through time"
+  title_fr: "Introduction : l'usage du bois à travers le temps"
+  speaker: Valentin Mathieu (AgroParisTech)
+  slides: /files/teaching/slides/filiere-foret-bois/2026-2027/2026-09-21-usages-bois.html
+  slides_pdf: /files/teaching/slides/filiere-foret-bois/2026-2027/2026-09-21-usages-bois.pdf
+  slides_pdf_size: 5.4 MB
+
+- year: "2026-2027"
+  date: 2026-09-28
+  title_en: The actors of the forest-wood sector
+  title_fr: Les acteurs de la filière forêt-bois
+  speaker: Marieke Blondet (AgroParisTech)
+
+- year: "2026-2027"
+  date: 2026-10-19
+  title_en: The sector and its value chain
+  title_fr: Filière et chaîne de valeur
+  speaker: Valentin Mathieu (AgroParisTech)
+
+- year: "2026-2027"
+  date: 2026-11-10
+  title_en: International trade in wood products
+  title_fr: Commerce international du bois
+  speaker: Valentin Mathieu (AgroParisTech)
+  slides_pdf: /files/teaching/slides/filiere-foret-bois/2026-2027/2026-11-08-commerce-international.pdf
+  slides_pdf_size: 10.3 MB
+
+- year: "2026-2027"
+  date: 2026-11-12
+  title_en: Sustainable forest management worldwide
+  title_fr: Gestion durable des forêts à l'international
+  speaker: Maya Leroy (AgroParisTech)
+
+- year: "2026-2027"
+  date: 2026-11-19
+  title_en: Timber marketing
+  title_fr: Commercialisation des bois
+  speaker: Olivier Sévéléder (ONF), Antoine Daclin (Forêt d'Ici)
+
+- year: "2026-2027"
+  date: 2027-01-05
+  title_en: Timber marketing for export
+  title_fr: Commercialisation des bois à l'international
+  speaker: Benoît Gommet (France Timber)
+
+- year: "2026-2027"
+  date: 2027-01-05
+  title_en: International Trade Game
+  title_fr: Jeu de commerce
+  speaker: Valentin Mathieu (AgroParisTech)
+  link: https://doi.org/10.53593/n141a
+  link_label: Game
+
+- year: "2026-2027"
+  date: 2027-01-14
+  title_en: Sawmill visits
+  title_fr: Visites de scieries
+  speaker: Siat Braun (Urmatt), Chêne de l'Est (Hambach)
+
+# ---- 2025-26 ---------------------------------------------------------------
+- year: "2025-2026"
+  date: 2025-09-18
+  title_en: Wood quality and grading; harvesting and wood supply
+  title_fr: Qualité et classement des bois ; exploitation et mobilisation forestière
+  speaker: Maxence Arnould (AgroParisTech)
+
+- year: "2025-2026"
+  date: 2025-11-12
+  title_en: "International trade in wood products: introduction"
+  title_fr: "Commerce international du bois : introduction"
+  speaker: Valentin Mathieu (AgroParisTech)
+  slides_pdf: /files/teaching/slides/filiere-foret-bois/2025-2026/2025-11-12-commerce-international.pdf
+  slides_pdf_size: 9.9 MB
+
+- year: "2025-2026"
+  date: 2025-11-18
+  title_en: Sustainable forest management worldwide (lecture)
+  title_fr: Conférence — Gestion durable des forêts à l'international
+  speaker: Maya Leroy (AgroParisTech)
+
+- year: "2025-2026"
+  date: 2025-11-21
+  title_en: Timber marketing
+  title_fr: Commercialisation des bois
+  speaker: Olivier Sévéléder (ONF), Antoine Daclin (Forêt d'Ici)
+
+- year: "2025-2026"
+  date: 2025-11-21
+  title_en: The actors of the forest-wood sector
+  title_fr: Les acteurs de la filière forêt-bois
+  speaker: Marieke Blondet (AgroParisTech)
+
+- year: "2025-2026"
+  date: 2026-01-05
+  title_en: "International trade in wood products: digging into trade data"
+  title_fr: "Commerce international du bois : creuser les données de commerce"
+  speaker: Valentin Mathieu (AgroParisTech)
+  slides_pdf: /files/teaching/slides/filiere-foret-bois/2025-2026/2026-01-05-trade-data.pdf
+  slides_pdf_size: 4.9 MB
+
+- year: "2025-2026"
+  date: 2026-01-14
+  title_en: Sawmill visits
+  title_fr: Visites de scieries
+  speaker: Siat Braun (Urmatt), Chêne de l'Est (Hambach)
+
+- year: "2025-2026"
+  date: 2026-01-16
+  title_en: International Trade Game
+  title_fr: Jeu de commerce
+  speaker: Valentin Mathieu (AgroParisTech)
+  link: https://doi.org/10.53593/n141a
+  link_label: Game

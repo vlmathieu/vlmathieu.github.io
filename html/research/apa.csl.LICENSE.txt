@@ -1,0 +1,20 @@
+apa.csl
+=======
+
+APA Style 7th edition, the official style from the Citation Style Language
+project.
+
+Source   https://github.com/citation-style-language/styles, file apa.csl
+Version  the style's own <updated> is 2026-02-07; fetched 23 December 2026
+Authors  Brenton M. Wiernik, Andrew Dunning and Jay Pfaffman (the <info> block
+         of the file names them)
+Licence  Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0),
+         https://creativecommons.org/licenses/by-sa/3.0/
+         The licence is declared inside the file itself, in <rights>.
+
+The file is read at pre-render time by html/research/build-references.lua to
+format the reference of each research item. It is not served: html/research/ is
+not in the `resources` list of _quarto.yml.
+
+Any change made to apa.csl itself has to be published under the same licence.
+None has been made: the file is the upstream one, byte for byte.

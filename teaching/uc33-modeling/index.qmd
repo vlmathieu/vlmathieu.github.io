@@ -1,0 +1,111 @@
+---
+title: "Modeling and model-assisted prospective for forests and forest sectors"
+description: "FIRS course unit 3.3 at AgroParisTech: designing, running, and criticizing quantitative models of forests and forest sectors, reproducibly."
+course:
+  logo: ../logos/uc33-modeling.svg
+  facts:
+    - AgroParisTech
+    - FIRS (M.Sc. 2)
+    - English
+    - Since 2026
+  with: Antonello Lobianco
+  with-url: "https://github.com/sylvaticus"
+  buttons:
+    - label: Course materials
+      url: "https://github.com/vlmathieu/firs-uc33-modeling"
+      icon: fa-brands fa-github
+    - label: Syllabus
+      url: /files/teaching/syllabus/uc33-syllabus-modeling.pdf
+      icon: svg-icon icon-pdf
+listing:
+  - id: sessions
+    contents: sessions.yml
+    template: ../../html/teaching/sessions.ejs
+    template-params:
+      lang: en
+body-classes: hide-meta
+toc: true
+toc-location: right
+toc-title: Contents
+updated: "23 December 2026"
+author-meta: "Valentin Mathieu"
+---
+
+## About
+
+I co-lead this course unit with [Antonello Lobianco](https://github.com/sylvaticus)
+(UMR BETA, AgroParisTech).
+
+Students learn good programming practices to design and run quantitative
+models for forestry problems. They work in Python, R, and Julia, focusing on
+the reproducibility of data science projects: version control with Git,
+environment management, and workflows.
+
+Across the main families of models (partial equilibrium, agent-based, 
+process-based, empirical and machine learning, spatially explicit, etc.),
+students state the assumptions, strengths, and limits of each. They then build
+prospective scenarios, quantify uncertainty through sensitivity analysis and
+validation, and present model projections to non-expert audiences.
+
+Topics include model design, modularity and coupling, calibration and
+validation, data-model integration, and reproducibility.
+
+Four blocks:
+
+1. Fundamentals and programming basics: principles of modeling, then a hands-on
+introduction to scientific programming tools (VSCode, Python, R).
+2. Modeling techniques and advanced programming: Julia, environments, git,
+reproducible workflows (GitHub Actions, testing, literate programming,
+packaging), ML and AI-assisted coding.
+3. Spatially explicit model: applied training on EFISCEN Space with G.-J. Nabuurs
+(Wageningen), including exercises on real cases (storms, restoration).
+4. Portfolio of representative models: expert-led presentations.
+
+Course material is public, under MIT for the code and CC BY 4.0 for the
+documents.
+
+## Skills
+
+- Design and implement quantitative models for complex forest questions:
+  growth, the forest sector, carbon.
+- Draw on reproducible scientific programming — Python, R, Julia, git,
+  environments, workflows — to develop and run models.
+- Analyze and compare the main families of models (partial equilibrium,
+  agent-based, process-based, empirical and machine learning, spatially
+  explicit), stating the assumptions, strengths, and limits of each.
+- Build and explore prospective scenarios, and quantify uncertainty through
+  sensitivity analysis and validation.
+- Interpret and communicate model projections to non-expert audiences, in
+  support of decisions and of forest policy.
+
+## Program {#programme}
+
+:::{#sessions}
+:::
+
+## Assessment
+
+Two parts: (1) the technical deliverables of the FIRS [engineering projects](../firs/#projects),
+counting the best two of three and taking progression into account, and (2) a
+cartography of the models seen across the FIRS year.
+
+Marks go on the technical rigor of the project deliverables, on the quality and
+reproducibility of the code, on the progression shown from one project to the
+next, and on the critical comparison of the models in the cartography.
+
+## Resources
+
+- Julia, Python, and R, in VSCode or an equivalent IDE.
+- git and GitHub, including GitHub Actions for reproducible workflows.
+- EFISCEN Space, for the spatially explicit block.
+- The course repository: slides, notebooks, and programming tutorials,
+  <https://github.com/vlmathieu/firs-uc33-modeling>
+
+## Related work
+
+- Mathieu, V., & Roda, J.-M. (2023). [A meta-analysis on wood trade flow
+  modeling concepts](/research/articles/mathieu2023meta/)
+
+::: {.course-updated}
+Last updated: {{< meta updated >}}
+:::

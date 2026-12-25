@@ -1,0 +1,72 @@
+# Programme, one row per session, from the syllabus table "Organisation
+# pédagogique". Consecutive slots of the same day and theme are merged into one
+# row. No times, no rooms, no hour counts.
+- year: "2026-2027"
+  date: 2026-11-10
+  title_en: "Introduction to the unit; the bioeconomy, the bio-based circular economy, and forests as a strategic resource; innovation and the wood-energy nexus"
+  title_fr: "Introduction de l'UC ; bioéconomie, économie circulaire bio-sourcée et forêt comme ressource stratégique ; innovations et nexus bois-énergie"
+  speaker: Valentin Mathieu, Meriem Fournier (AgroParisTech)
+  slides_pdf: /files/teaching/slides/uc21-bioeconomy/2026-2027/2026-11-10-UC2.1-ouverture.pdf
+  slides_pdf_size: 540 KB
+
+- year: "2026-2027"
+  date: 2026-11-10
+  title_en: "Strategic conference: a vision for the forest-wood sector"
+  title_fr: "Conférence stratégique : vision pour la filière forêt-bois"
+  speaker: Jean-Luc Dunoyer (Comité Stratégique de Filière Bois, Conseil National de l'Industrie)
+
+- year: "2026-2027"
+  date: 2026-11-12
+  title_en: "Field visit: innovation and processing (ENSTIB, CRITT Bois, Egger)"
+  title_fr: "Visite de terrain : innovation et transformation (ENSTIB, CRITT Bois, Egger)"
+  speaker: Valentin Mathieu (AgroParisTech)
+
+- year: "2026-2027"
+  date: 2026-11-30
+  title_en: The European policy framework for the forest-based bioeconomy
+  title_fr: Le cadre politique européen de la bioéconomie forestière
+  speaker: Georg Winkel (Wageningen University & Research)
+
+- year: "2026-2027"
+  date: 2026-11-30
+  title_en: The forest-based bioeconomy, multifunctionality, and ecosystem services
+  title_fr: Bioéconomie forestière, multifonctionnalité et services écosystémiques
+  speaker: Marko Lovrić (Wageningen University & Research)
+
+- year: "2026-2027"
+  date: 2026-11-30
+  title_en: "Value chain project: rules and group work"
+  title_fr: "Projet chaîne de valeur : règles et travail de groupe"
+  speaker: Valentin Mathieu, Meriem Fournier (AgroParisTech)
+  slides_pdf: /files/teaching/slides/uc21-bioeconomy/2026-2027/2026-11-30-project-rules.pdf
+  slides_pdf_size: 50 KB
+
+- year: "2026-2027"
+  date: 2026-12-01
+  title_en: "Field visit: local areas and processing (PETR, Scierie Lemaire)"
+  title_fr: "Visite de terrain : territoires et transformation (PETR, Scierie Lemaire)"
+  speaker: Valentin Mathieu, Meriem Fournier (AgroParisTech)
+
+- year: "2026-2027"
+  date: 2026-12-09
+  title_en: Estimating aboveground forest carbon
+  title_fr: Estimer le carbone forestier aérien
+  speaker: Jean-Daniel Bontemps (LIF, IGN)
+
+- year: "2026-2027"
+  date: 2026-12-09
+  title_en: Carbon in the forest-based bioeconomy
+  title_fr: Le carbone dans la bioéconomie forestière
+  speaker: Salomé Fournier (ONF)
+
+- year: "2026-2027"
+  date: 2026-12-10
+  title_en: "Public policy and forest carbon; carbon accounting, foresight work, and debate"
+  title_fr: "Politique publique et carbone forestier ; comptabilité carbone, prospective et débats"
+  speaker: Mélanie Juillard (Citepa), Christine Deleuze, Salomé Fournier (ONF), Valentin Mathieu (AgroParisTech)
+
+- year: "2026-2027"
+  date: 2026-12-15
+  title_en: "Project presentation: pitch, poster, and debate"
+  title_fr: "Restitution du projet : pitch, poster et débat"
+  speaker: Valentin Mathieu, Meriem Fournier (AgroParisTech)

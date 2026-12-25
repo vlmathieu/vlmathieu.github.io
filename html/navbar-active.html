@@ -1,0 +1,58 @@
+<script>
+// Two things Quarto's own navbar markup leaves without an accessible name, on
+// every page (found in the Phase 11 audit):
+//  - it writes an empty <a class="navbar-brand navbar-brand-logo"> beside the
+//    one that carries the site name, even when there is no logo. It is a
+//    visible tab stop that announces nothing, and a second link to the home
+//    page. There is no logo in this navbar, so it is removed;
+//  - the light/dark toggle has only a `title`, which a screen reader may or
+//    may not read. Every icon link on this site carries an aria-label.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("#quarto-header a.navbar-brand-logo").forEach(a => {
+    if (!a.querySelector("img")) a.remove();
+  });
+  document.querySelectorAll(".quarto-color-scheme-toggle").forEach(a => {
+    if (!a.getAttribute("aria-label")) {
+      a.setAttribute("aria-label", a.getAttribute("title") || "Toggle dark mode");
+    }
+  });
+});
+
+// Quarto only marks a navbar link as active on the exact page it points to
+// (e.g. /blog/), not on pages inside that section (e.g. /blog/2026/...).
+// Highlight the navbar link whose folder contains the current page.
+document.addEventListener("DOMContentLoaded", () => {
+  const links = document.querySelectorAll(
+    "#quarto-header a.nav-link, #quarto-header a.dropdown-item"
+  );
+  if ([...links].some(a => a.classList.contains("active"))) return;
+
+  const path = window.location.pathname;
+  let best = null;
+  let bestLength = 0;
+
+  links.forEach(a => {
+    // A dropdown toggle's href is "#", which Quarto rewrites to the current
+    // page, so it would match whatever page we are on
+    if (a.classList.contains("dropdown-toggle")) return;
+    const url = new URL(a.getAttribute("href"), window.location.href);
+    if (url.origin !== window.location.origin) return;
+    const dir = url.pathname.replace(/index\.html$/, "");
+    if (dir === "/") return;  // The home page would match everything
+    if (path.startsWith(dir) && dir.length > bestLength) {
+      best = a;
+      bestLength = dir.length;
+    }
+  });
+
+  if (best) {
+    best.classList.add("active");
+    best.setAttribute("aria-current", "true");
+
+    // When the match lives in a dropdown, light up its toggle as well
+    const menu = best.closest(".dropdown-menu");
+    const toggle = menu && menu.parentElement.querySelector(".dropdown-toggle");
+    if (toggle) toggle.classList.add("active");
+  }
+});
+</script>

@@ -1,0 +1,50 @@
+---
+title: "Teaching"
+description: "Courses on the economics of the forest-wood sector, international trade in wood products, and modeling, at AgroParisTech in Nancy."
+listing:
+  - id: firs
+    contents: firs.yml
+    template: ../html/teaching/listing.ejs
+  - id: materials
+    contents: materials.yml
+    template: ../html/teaching/listing.ejs
+  - id: current
+    contents: current.yml
+    template: ../html/teaching/listing.ejs
+  - id: past
+    contents: past.yml
+    template: ../html/teaching/listing.ejs
+page-layout: full
+toc: true
+toc-location: right
+toc-title: Contents
+body-classes: hide-desc
+author-meta: "Valentin Mathieu"
+---
+
+I coordinate a major (M.Sc. 2) and several course units, mostly to final-year 
+engineering students at AgroParisTech in Nancy. Inside these units, I also teach
+the economics of the forest-wood sector, international trade in wood products,
+and the modeling of both. Course materials are published openly whenever I can.
+I also work on [A2ForBois](/projects/a2forbois/), a project to renew training in
+the forest-wood sector.
+
+## Major direction
+
+:::{#firs}
+:::
+
+## Open materials
+
+:::{#materials}
+:::
+
+## Current courses
+
+:::{#current}
+:::
+
+## Past and occasional teaching
+
+:::{#past}
+:::

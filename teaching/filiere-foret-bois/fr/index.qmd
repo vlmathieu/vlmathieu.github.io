@@ -1,0 +1,92 @@
+---
+title: "Filière Forêt-Bois et Commercialisation des Produits Forestiers"
+description: "UE de deuxième année à AgroParisTech Nancy (2AD1N) : les usages du bois, les acteurs de la filière, la chaîne de valeur, le commerce international et la commercialisation des bois."
+lang: fr
+course:
+  logo: ../../logos/filiere-foret-bois.svg
+  facts:
+    - AgroParisTech
+    - 2e année d'ingénieur (M1)
+    - Français
+  languages:
+    - "[English](/teaching/filiere-foret-bois/)"
+    - Français
+listing:
+  - id: sessions
+    contents: ../sessions.yml
+    template: ../../../html/teaching/sessions.ejs
+    template-params:
+      lang: fr
+  - id: projects
+    contents: ../projects.yml
+    template: ../../../html/teaching/projects.ejs
+    template-params:
+      lang: fr
+aliases:
+  - /teachings/2AD1N-FILIERE-BOIS-2026-2027/
+  - /teachings/2AD1N-FILIÈRE-BOIS-2025-2026/
+header-includes: |
+  <link rel="alternate" hreflang="en" href="https://vlmathieu.github.io/teaching/filiere-foret-bois/">
+  <link rel="alternate" hreflang="fr" href="https://vlmathieu.github.io/teaching/filiere-foret-bois/fr/">
+body-classes: hide-meta
+toc: true
+toc-location: right
+toc-title: Sommaire
+updated: "23 décembre 2026"
+author-meta: "Valentin Mathieu"
+---
+
+## À propos
+
+J'assure la responsabilité de cette Unité d'Enseignement (UE) de deuxième année
+à AgroParisTech Nancy. Elle est enseignée en français.
+
+L'UE suit le bois le long de la filière : ses usages à travers le temps, les
+acteurs du secteur, la chaîne de valeur, le commerce international, et la
+commercialisation des bois en France comme à l'export. Elle comprend une
+conférence sur la gestion durable des forêts à l'international, un jeu de
+commerce, et une journée de visite d'industries, une scierie et un
+transformateur de feuillus.
+
+Les étudiants jouent à l'International Trade Game (Sloman, 2002), où
+chaque équipe représente un pays doté de ressources inégales.
+
+Chaque groupe de deux à trois étudiants approfondit un enjeu de filière, en
+France ou à l'international, et rend un rapport de dix pages au maximum. 
+Plusieurs sujets sont proposés, chacun accompagné de ses références de départ.
+Le rapport mobilise au minimum dix références académiques ou institutionnelles,
+dont cinq en anglais. Chaque groupe évalue ensuite, en deux pages, le rapport
+d'un autre groupe.
+
+## Compétences
+
+- Situer les acteurs et les étapes de la chaîne de valeur forêt-bois.
+- Mobiliser la littérature scientifique et institutionnelle pour analyser un
+  enjeu de filière.
+- Comprendre les règles de rédaction d'un rapport et être capable de les appliquer.
+- Examiner un rapport et évaluer sa conformité aux exigences en matière de reporting.
+
+## Programme
+
+:::{#sessions}
+:::
+
+## Projets
+
+:::{#projects}
+:::
+
+## Évaluation
+
+Un rapport de groupe sur un enjeu de la filière forêt-bois, appuyé sur la
+littérature scientifique et institutionnelle, et l'évaluation par les pairs du
+rapport d'un autre groupe.
+
+## Ressources
+
+- Sloman, J. (2002). *The International Trade Game*. The Economics Network.
+  <https://doi.org/10.53593/n141a>
+
+::: {.course-updated}
+Dernière mise à jour : {{< meta updated >}}
+:::

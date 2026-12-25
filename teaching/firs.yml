@@ -1,0 +1,17 @@
+# Teaching page, "Major direction": one entry, same listing template as the
+# other sections.
+- title: Forest Information and Resource Strategies (FIRS)
+  institution: AgroParisTech
+  programme: M.Sc. 2
+  language: Taught in English
+  years: First cohort 2026
+  logo: logos/firs.svg
+  description: >-
+    The major brings together forest information systems, forest economics,
+    and forest policy. It works on one question: how to secure the resources
+    that forest systems provide while those systems are under climate and
+    health pressure.
+  links:
+    - {name: About the major, url: /teaching/firs/, icon: page}
+    - {name: Institutional page, url: "https://www.agroparistech.fr/formations-ingenieur/3a-dominante-forest-information-and-resource-strategies", icon: external}
+    - {name: Video, url: "https://emedia.paris-saclay.fr/videos/presentation-firs_4zr04sgx0i/", icon: video}

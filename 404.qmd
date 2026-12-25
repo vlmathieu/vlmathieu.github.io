@@ -1,0 +1,20 @@
+---
+title: "Page not found"
+# Out of the sitemap and out of the site search: a 404 is not a destination.
+sitemap: false
+search: false
+---
+
+This page does not exist, or it has moved. I rebuilt this website recently, so
+some old links may no longer work.
+
+You can use the search at the top of the page, or start from one of these
+pages:
+
+- [Research](/research/): articles, working papers, reports, and thesis
+- [Teaching](/teaching/): courses and course materials
+- [Projects](/projects/): ongoing research and teaching projects
+- [Talks](/talks/): conferences and seminars
+- [CV](/cv/)
+
+Or go back to the [home page](/).

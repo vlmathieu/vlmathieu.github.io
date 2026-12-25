@@ -1,0 +1,5 @@
+$-- Quarto's own _title-meta-author.html, with its ORCID mark replaced: the
+$-- base64 PNG it ships cannot take the page's colours and carries no name, so
+$-- it is the self-hosted mask from html/icons/ here (see .svg-icon in
+$-- html/vm.scss), and the link itself carries the accessible name.
+$if(it.url)$<a href="$it.url$">$endif$$it.name.literal$$if(it.degrees)$, $for(it.degrees)$$it$$sep$, $endfor$$endif$$if(it.url)$</a>$endif$$if(it.email)$ <a href="mailto:$it.email$" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a>$endif$$if(it.orcid)$ <a href="https://orcid.org/$it.orcid$" class="quarto-title-author-orcid" aria-label="ORCID profile of $it.name.literal$"><span class="svg-icon icon-orcid"></span></a>$endif$

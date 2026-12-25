@@ -1,0 +1,100 @@
+<script>
+// A link that leaves the site opens in a new tab; a link to a page of this
+// site does not. "Leaves the site" means another domain, course material
+// published here that is not a page (a PDF, or a slide deck under
+// files/teaching/slides/), or /timber-trade-flows/, which shares our host but
+// is a separate GitHub Pages app. mailto: links and downloads (.zip, .bib)
+// are left exactly as they are.
+//
+// This runs over the finished page rather than in a Lua filter because the
+// links that need it are not all in the document: the navbar and the footer
+// come from the Quarto template, and the talks, teaching, research, blog and
+// repositories lists from their own EJS templates. One pass over the DOM
+// covers all of them, and covers every link added later without a second
+// place to remember. (format: html: link-external-newwindow in _quarto.yml
+// says the same thing declaratively, but Quarto 1.8.25 reads that option and
+// never acts on it, so nothing here can be left to it.)
+document.addEventListener("DOMContentLoaded", () => {
+  const FR = (document.documentElement.lang || "").toLowerCase().startsWith("fr");
+  const MENTION = FR ? "(s'ouvre dans un nouvel onglet)" : "(opens in a new tab)";
+  const SAID = /opens in a new tab|nouvel onglet/i;
+  const DOWNLOAD = /\.(zip|bib)$/i;
+  // The live host, so an absolute link written as https://vlmathieu.github.io/...
+  // stays internal, and so does every link while previewing on localhost.
+  const HOME = "vlmathieu.github.io";
+
+  // The animated trade map is its own GitHub Pages site, served from this path
+  // on our host: no navigation of ours in it, so it is somewhere a visitor
+  // goes, not a page they read here. The one exception of its kind; keep it
+  // exact rather than widening it to "any path we do not render".
+  const APART = "/timber-trade-flows/";
+
+  const leavesTheSite = (url) => {
+    if (url.hostname !== window.location.hostname && url.hostname !== HOME) return true;
+    const path = url.pathname.toLowerCase();
+    return path.endsWith(".pdf") ||
+           path.includes("/files/teaching/slides/") ||
+           path === APART || path.startsWith(APART);
+  };
+
+  // Said for screen readers only, never shown.
+  const announce = (a) => {
+    const label = a.getAttribute("aria-label");
+    if (SAID.test(label || "") || SAID.test(a.textContent)) return;
+    // An aria-label replaces the link's text, so a hidden span inside a
+    // labelled link would never be read: extend the label instead.
+    if (label) {
+      a.setAttribute("aria-label", label + " " + MENTION);
+      return;
+    }
+    // An icon-only link (the navbar tools) is named by its icon, and the
+    // mention must never become that whole name. Some of those icons carry
+    // aria-label on a bare <i> with no role, where it is not exposed. Lift
+    // whatever name the icon has onto the link, where it always counts, and
+    // add the mention to it -- this is what "icon-only links keep their
+    // aria-label" needs.
+    if (!a.textContent.trim()) {
+      const icon = a.querySelector("[aria-label], img[alt]:not([alt='']), [title]");
+      let name = icon && (icon.getAttribute("aria-label") ||
+                          icon.getAttribute("alt") || icon.getAttribute("title"));
+      // Quarto builds the author's ORCID badge as an <img> with no alt, so
+      // that link has no name at all. It points at an ORCID profile, which is
+      // the name the navbar already gives the same destination.
+      if (!name && a.classList.contains("quarto-title-author-orcid")) name = "ORCID";
+      if (name) {
+        a.setAttribute("aria-label", name + " " + MENTION);
+        return;
+      }
+    }
+    const span = document.createElement("span");
+    span.className = "visually-hidden";
+    span.textContent = " " + MENTION;
+    a.appendChild(span);
+  };
+
+  document.querySelectorAll("a[href]").forEach((a) => {
+    const href = a.getAttribute("href");
+    if (!href || href.startsWith("#")) return;
+    let url;
+    try {
+      url = new URL(href, window.location.href);
+    } catch (e) {
+      return;  // not a URL we can judge; leave it alone
+    }
+    if (url.protocol !== "http:" && url.protocol !== "https:") return;  // mailto:, tel:
+    if (DOWNLOAD.test(url.pathname)) return;
+
+    // A template may already have opened it (html/teaching/sessions.ejs does,
+    // for the HTML decks); finish that one off rather than doing it twice.
+    if (a.target === "_blank") {
+      if (!/\bnoopener\b/.test(a.rel)) a.rel = (a.rel + " noopener").trim();
+      announce(a);
+      return;
+    }
+    if (!leavesTheSite(url)) return;
+    a.target = "_blank";
+    a.rel = (a.rel + " noopener").trim();
+    announce(a);
+  });
+});
+</script>

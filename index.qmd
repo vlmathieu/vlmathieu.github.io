@@ -1,0 +1,37 @@
+---
+title: "Hi there!"
+pagetitle: "Valentin Mathieu"
+description: "Valentin Mathieu is a researcher in forest economics at UMR Silva (AgroParisTech), and a research associate at UMR BETA, in Nancy, France."
+body-classes: home hide-desc
+main-photo: /files/img/valentin-mathieu.jpg
+author-meta: "Valentin Mathieu"
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-sm-4}
+
+```{=html}
+<div class="grid" style="--bs-columns: 5; row-gap: 0;">
+  <div class="g-col-1 g-col-sm-0"></div>
+  <div class="g-col-3 g-col-sm-5">
+    <img class="img-fluid" src="{{< meta main-photo >}}" alt="Portrait of Valentin Mathieu">
+  </div>
+  <div class="g-col-1 g-col-sm-0"></div>
+</div>
+```
+
+:::
+
+::: {.g-col-12 .g-col-sm-8}
+
+I am Valentin, a researcher in forest economics at [UMR Silva](https://silva.nancy.hub.inrae.fr) ([AgroParisTech](https://www.agroparistech.fr)), and a research associate at [UMR BETA](https://www.beta-economics.fr), based in [Nancy, France](https://www.google.fr/maps/place/Nancy/@48.6880556,6.1528394,14z).
+
+My research lies at the intersection of forest economics, international economics, and economic geography. I use applied mathematics and data science — particularly graph theory and machine learning — alongside GIS and large-scale datasets ([FAOSTAT](https://www.fao.org/faostat/en/#home), [UN Comtrade](https://comtradeplus.un.org), [BACI](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37)) to study the structure and dynamics of the forest-wood sector, with a focus on trade and the forest-based bioeconomy.
+
+In addition to my research, I coordinate the [Forest Information and Resource Strategies](https://www.agroparistech.fr/formations-ingenieur/3a-dominante-forest-information-and-resource-strategies) (FIRS) major (M.Sc. 2) at AgroParisTech, where I also teach forest economics, with a focus on international trade in wood products. You can learn more about the FIRS major in [this video](https://emedia.paris-saclay.fr/videos/presentation-firs_4zr04sgx0i/).
+
+
+:::
+
+:::

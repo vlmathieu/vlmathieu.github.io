@@ -1,0 +1,33 @@
+# Builds the Quarto site and publishes it to the gh-pages branch.
+# Runs ONLY on pushes to main, so work on the `quarto` branch never deploys.
+# CI has no R or Python: pages with code must be rendered locally first and
+# their _freeze/ output committed (freeze: auto).
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-site
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.8.25"
+
+      - uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,77 @@
+---
+title: "Talks"
+description: "Conference presentations, seminars, and workshops."
+listing:
+  - id: talks_2026
+    contents: talks_2026.yml
+    sort: "date desc"
+    template: ../html/talks/listing.ejs
+  - id: talks_2025
+    contents: talks_2025.yml
+    sort: "date desc"
+    template: ../html/talks/listing.ejs
+  - id: talks_2024
+    contents: talks_2024.yml
+    sort: "date desc"
+    template: ../html/talks/listing.ejs
+  - id: talks_2023
+    contents: talks_2023.yml
+    sort: "date desc"
+    template: ../html/talks/listing.ejs
+  - id: talks_2022
+    contents: talks_2022.yml
+    sort: "date desc"
+    template: ../html/talks/listing.ejs
+  - id: talks_2021
+    contents: talks_2021.yml
+    sort: "date desc"
+    template: ../html/talks/listing.ejs
+page-layout: full
+toc: true
+toc-location: right
+toc-title: Year
+date-format: "MMMM D, YYYY"
+body-classes: hide-desc
+author-meta: "Valentin Mathieu"
+---
+
+Conferences, seminars, and workshops where I have presented my work, mostly on
+the international trade of wood products and on forest sector modeling.
+Slides and materials are linked under each talk when they are available.
+
+::: {.callout-note}
+### Copyright
+
+Except where noted, all content is © Valentin Mathieu and licensed under
+[Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+
+## 2026
+
+:::{#talks_2026}
+:::
+
+## 2025
+
+:::{#talks_2025}
+:::
+
+## 2024
+
+:::{#talks_2024}
+:::
+
+## 2023
+
+:::{#talks_2023}
+:::
+
+## 2022
+
+:::{#talks_2022}
+:::
+
+## 2021
+
+:::{#talks_2021}
+:::

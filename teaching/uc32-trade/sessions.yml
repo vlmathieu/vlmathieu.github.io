@@ -1,0 +1,51 @@
+# Programme, one row per session, from the syllabus table "Organisation
+# pédagogique". The unit runs as one intensive block, so consecutive slots of
+# the same theme are merged with `date_end`. No times, no rooms, no hour counts.
+# The two professional speakers of "Trade strategies in practice" are not named:
+# they are awaiting confirmation.
+- year: "2026-2027"
+  date: 2027-01-18
+  title_en: "Unit introduction; global wood products trade: players, flows, and market dynamics"
+  title_fr: "Introduction de l'UC ; commerce mondial des produits bois : acteurs, flux et dynamiques de marché"
+  speaker: Valentin Mathieu (AgroParisTech)
+
+- year: "2026-2027"
+  date: 2027-01-18
+  date_end: 2027-01-19
+  title_en: Key issues in international wood trade
+  title_fr: Les grands enjeux du commerce international du bois
+  speaker: Clément Nedoncelle (INRAE)
+
+- year: "2026-2027"
+  date: 2027-01-18
+  date_end: 2027-01-19
+  title_en: "Hands-on trade data (1): discovering and handling trade databases"
+  title_fr: "Données de commerce, en pratique (1) : découvrir et manipuler les bases"
+  speaker: Valentin Mathieu (AgroParisTech)
+
+- year: "2026-2027"
+  date: 2027-01-19
+  date_end: 2027-01-20
+  title_en: "Hands-on trade data (2): getting started with the case study"
+  title_fr: "Données de commerce, en pratique (2) : démarrer l'étude de cas"
+  speaker: Valentin Mathieu (AgroParisTech), Clément Nedoncelle (INRAE)
+
+- year: "2026-2027"
+  date: 2027-01-20
+  date_end: 2027-01-21
+  title_en: "Trade strategies in practice: insights from professionals"
+  title_fr: "Stratégies de commerce en pratique : le regard de professionnels"
+  speaker: Guest speakers
+
+- year: "2026-2027"
+  date: 2027-01-20
+  date_end: 2027-01-25
+  title_en: "Case study: group work"
+  title_fr: "Étude de cas : travail de groupe"
+  speaker: Valentin Mathieu (AgroParisTech)
+
+- year: "2026-2027"
+  date: 2027-01-25
+  title_en: "Case study seminar: presentations and peer review"
+  title_fr: "Séminaire d'étude de cas : restitutions et évaluation croisée"
+  speaker: Valentin Mathieu (AgroParisTech), Clément Nedoncelle (INRAE)

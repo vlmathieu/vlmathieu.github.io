@@ -1,0 +1,98 @@
+---
+title: "Wood uses in a global bioeconomy perspective"
+description: "FIRS course unit 2.1 at AgroParisTech: wood value chains from harvest to finished product, carbon, and the European policy frameworks around them."
+course:
+  logo: ../logos/uc21-bioeconomy.svg
+  facts:
+    - AgroParisTech
+    - FIRS (M.Sc. 2)
+    - English
+    - Since 2026
+  with: Meriem Fournier
+  with-url: "https://silva.nancy.hub.inrae.fr/equipes-de-recherche/ecosilva/le-personnel/pages-personnelles-des-agents/fournier-meriem"
+  buttons:
+    - label: Syllabus
+      url: /files/teaching/syllabus/uc21-syllabus-bioeconomy.pdf
+      icon: svg-icon icon-pdf
+listing:
+  - id: sessions
+    contents: sessions.yml
+    template: ../../html/teaching/sessions.ejs
+    template-params:
+      lang: en
+  - id: projects
+    contents: projects.yml
+    template: ../../html/teaching/projects.ejs
+    template-params:
+      lang: en
+body-classes: hide-meta
+toc: true
+toc-location: right
+toc-title: Contents
+updated: "23 December 2026"
+author-meta: "Valentin Mathieu"
+---
+
+## About
+
+With Meriem Fournier (UMR Silva, AgroParisTech), I lead this course unit on the
+forest-based bioeconomy. The unit focuses on wood value chains, from harvest to
+finished product. It also covers what wood products contribute to carbon storage
+and climate mitigation, and the European policy frameworks for supplying and
+using the resource.
+
+As a small project, students work in groups on a value chain of their own,
+present it as a scientific poster, and argue a position in a debate on
+bioeconomy controversies.
+
+## Skills
+
+- Analyze a wood value chain, from harvest to finished product: its actors, its
+  flows, and its economic, environmental, and local challenges. Present this
+  analysis as a pitch and a poster.
+- Assess what wood products contribute to carbon storage and to climate change
+  mitigation, through a case study using carbon accounting frameworks.
+- Interpret the European policy frameworks — the bioeconomy strategy, forest
+  and climate policy — and their effects on strategies for supplying and using
+  the wood resource.
+- Put wood uses (materials, chemistry, energy) in perspective against forest
+  multifunctionality and the trade-offs between ecosystem services.
+- Argue a position in a debate on the controversies of the forest-based
+  bioeconomy — competing uses, wood energy, innovation — drawing on data and on
+  scientific sources.
+
+## Program {#programme}
+
+:::{#sessions}
+:::
+
+## Projects
+
+:::{#projects}
+:::
+
+## Assessment
+
+Each group analyzes one wood value chain and presents it on the last day in
+three parts: a poster, a ten-minute pitch, and a debate between groups.
+
+Marks go on the rigor of the value chain analysis, on the ability to place that
+chain in the bioeconomy, carbon, and policy picture, on the clarity of the pitch
+and the legibility of the poster, and on the quality of the argument in the
+debate.
+
+## Resources
+
+- Toppinen, A., D'Amato, D., & Stern, T. (2020). Forest-based circular
+  bioeconomy: matching sustainability challenges and novel business
+  opportunities? *Forest Policy and Economics*, 110, 102041.
+- Verkerk, P. J., Hassegawa, M., Van Brusselen, J., Cramm, M., Chen, X.,
+  Imparato Maximo, Y., & Koç, M. (2021). *Forest products in the global
+  bioeconomy: enabling substitution by wood-based products and contributing to
+  the Sustainable Development Goals*. FAO.
+- Winkel, G. (Ed.) (2017). *Towards a sustainable European forest-based
+  bioeconomy: assessment and the way forward*. European Forest Institute.
+
+::: {.course-updated}
+Last updated: {{< meta updated >}}
+:::

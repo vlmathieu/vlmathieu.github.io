@@ -1,0 +1,81 @@
+---
+title: "R and GIS refresher"
+description: "A refresher on R, reproducible practice, and spatial analysis in the Forest Management major at AgroParisTech Nancy."
+course:
+  logo: ../logos/r-gis.svg
+  facts:
+    - AgroParisTech
+    - Forest Management major (GF, M.Sc. 2)
+    - French
+    - 2024, returning in 2027
+  languages:
+    - English
+    - "[Français](/teaching/r-gis/fr/)"
+  buttons:
+    - label: Course materials
+      url: "https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG"
+      icon: fa-brands fa-github
+listing:
+  - id: projects
+    contents: projects.yml
+    template: ../../html/teaching/projects.ejs
+    template-params:
+      lang: en
+header-includes: |
+  <link rel="alternate" hreflang="en" href="https://vlmathieu.github.io/teaching/r-gis/">
+  <link rel="alternate" hreflang="fr" href="https://vlmathieu.github.io/teaching/r-gis/fr/">
+body-classes: hide-meta
+toc: true
+toc-location: right
+toc-title: Contents
+updated: "23 December 2026"
+author-meta: "Valentin Mathieu"
+---
+
+## About
+
+I taught this refresher in the Forest Management (GF, M.Sc. 2) major at
+AgroParisTech Nancy, alongside the mountain forestry and natural risk
+prevention course unit. Students revisited the basics of R, reproducible
+practice, and version control, then spatial analysis, and applied them to
+micro-projects of their own on public forest data.
+
+The course ran in 2024 and returns in 2027.
+
+## Skills
+
+- Handle data and write reusable functions in R.
+- Retrieve, process, and map spatial data.
+- Run a team project with git and GitHub.
+- Structure a reproducible data science project.
+
+## Projects
+
+:::{#projects}
+:::
+
+## Assessment
+
+A group project on a proposed topic, which produces a reusable R function, a
+report on GitHub, and an oral presentation.
+
+## Resources
+
+The handouts of the course repository. They are written in French.
+
+- [Quelques notions de base sur R](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-basics/R-basics.md)
+  — the basics of the language.
+- [Introduction à la programmation fonctionnelle](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-basics/R-functions-loops.md)
+  — writing functions instead of copying and pasting.
+- [Dépannage et comment trouver de l'aide](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-basics/R-troubleshooting.md)
+  — avoiding the common errors of data analysis in R.
+- [Bonnes pratiques dans l'utilisation de R pour l'analyse de données](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-reproductibility/R-good-practices.md)
+  — good practice.
+- [Introduction à GitHub pour le contrôle de version](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-reproductibility/R-version-controle-git.md)
+  — keeping track of code and of its many versions.
+- [Science des données spatiales avec R](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-spatial-analysis/R-SIG.md)
+  — spatial data science.
+
+::: {.course-updated}
+Last updated: {{< meta updated >}}
+:::

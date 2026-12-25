@@ -1,0 +1,42 @@
+# Quarto stuff
+/.quarto/
+_site/
+**/*_cache/*
+
+# Ignore these generated metadata files (made by
+# html/research/build-references.lua)
+/research/*/*/_metadata.yml
+/projects/*/_metadata.yml
+
+# The CV: the PDF and the two working files, all three made by cv/build-cv.lua
+# from the site. Nobody edits the PDF by hand, so it is not kept under Git.
+/files/cv/valentin-mathieu-cv.pdf
+/cv/_site-data.json
+/cv/_build.sha1
+
+# Miscellaneous stuff
+.DS_Store
+
+/.luarc.json
+
+**/*.quarto_ipynb
+
+# Local Claude Code permissions (machine-specific)
+.claude/settings.local.json
+
+# Quarto writes this beside a listing page while it renders
+**/index-listing.json
+
+# iCloud Drive's silent duplicates: "name 2.ext", "cv 10.pdf", "mediabag 2",
+# "site_libs 2" — a file or a folder, with or without an extension. Never ours,
+# and `git add -A` would otherwise sweep them in. The same names as
+# _dev/scripts/clean-icloud.sh, which removes them (a glob cannot say "any
+# number of digits", so these four lines stop at 99; the script does not).
+* [0-9]
+* [0-9][0-9]
+* [0-9].*
+* [0-9][0-9].*
+
+# Working notes: this machine only (Phase 12, decision 2)
+/_dev/
+/CLAUDE.md

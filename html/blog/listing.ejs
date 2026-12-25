@@ -1,0 +1,34 @@
+```{=html}
+<div class="list blog">
+    <% for (const post of items) { %>
+    <div class="blog-entry" <%= metadataAttrs(post) %>>
+        <div class="metadata">          
+            <p class="date listing-date"><%= post.date %></p>
+        </div>
+        <div class="body">
+            <p class="title listing-title"><a href="<%- post.path %>"><%= post.title %></a></p>
+
+            <% if (post.categories) { %>
+            <div class="post-categories listing-categories">
+                <% for (const category of post.categories) { %>
+                <a class="post-category listing-category" href="#category=<%= encodeURIComponent(category) %>" onclick="window.quartoListingCategory('<%= utils.b64encode(category) %>'); return false;"><%= category %></a>
+                <% } %>
+            </div>
+            <% } %>
+
+            <p class="description listing-description"><%= post.description %></p>
+            
+            <% if (post.doi) { %>
+            <p class="post-doi"><img src="/html/icons/doi.svg" class="doi-icon img-fluid" alt="DOI"/> <a href="https://doi.org/<%= post.doi %>" target="_blank" rel="noopener noreferrer"><%= post.doi %></a></p>
+            <% } %>
+        </div>
+        <% if (post.image) { %>
+        <div class="thumbnail">
+            <% /* Use a post's image-alt when it has one, otherwise use its title */ %>
+            <img src="<%= post.image %>" loading="lazy" alt="<%= post['image-alt'] || post.title %>" title="<%= post.title %>" />
+        </div>
+        <% } %>
+    </div>
+    <% } %>
+</div>
+```

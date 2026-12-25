@@ -1,0 +1,54 @@
+```{=html}
+<% /* The project topics of a course page, from teaching/<course>/projects.yml.
+      Topics only, newest year first, no student names. Same open/closed logic
+      as the programme, and the same one-template-two-languages rule. */ %>
+<%
+    const P = (typeof templateParams !== "undefined" && templateParams) || {};
+    const fr = P.lang === "fr";
+    const title = (p) => (fr ? p.title_fr : p.title_en) || p.title_en || p.title_fr;
+    const years = [...new Set(items.map((p) => p.year))].sort().reverse();
+
+    /* "Subject 1: " / "Sujet 1 : ", in the order of the file and restarting at
+       1 each year. The number is generated here, so no projects.yml carries
+       one and no title has to be rewritten when a topic is inserted. A year
+       with a single topic has nothing to count, so it drops the number
+       ("Subject: " / "Sujet : "): the template works that out from the length
+       of the year, with no key in the data and no parameter on the page. The
+       French form keeps non-breaking spaces around the figure, as the colon
+       and the number must not be left alone at the end of a line. */
+    const label = (n, total) =>
+        total === 1
+            ? (fr ? "Sujet\u00a0: " : "Subject: ")
+            : (fr ? `Sujet\u00a0${n}\u00a0: ` : `Subject ${n}: `);
+
+    /* Optional `project`: a year whose topics carry it is split into groups,
+       one per project, in the order of the file, and the subjects are numbered
+       again inside each group. A file without the field has one group with no
+       heading, which is how every other course page renders. */
+    const groupsOf = (topics) => {
+        const keys = [...new Set(topics.map((p) => p.project ?? null))];
+        return keys.map((k) => [k, topics.filter((p) => (p.project ?? null) === k)]);
+    };
+    const projectHead = (k) => (fr ? `Projet ${k}` : `Project ${k}`);
+
+    /* Optional `client`: the commissioning organisation, never a person. */
+    const clientLine = (c) => (fr ? `Commanditaire\u00a0: ${c}` : `Client: ${c}`);
+%>
+
+<% for (const [i, year] of years.entries()) { %>
+<details class="year-group"<%= i === 0 ? " open" : "" %>>
+    <summary class="year-head"><%= year %></summary>
+    <% const topics = items.filter((p) => p.year === year); %>
+    <% for (const [key, group] of groupsOf(topics)) { %>
+    <% if (key !== null) { %>
+    <p class="project-head"><%= projectHead(key) %></p>
+    <% } %>
+    <ul class="course-projects">
+        <% for (const [n, p] of group.entries()) { %>
+        <li><%= label(n + 1, group.length) %><%= title(p) %><% if (p.client) { %><span class="project-client"><%= clientLine(p.client) %></span><% } %></li>
+        <% } %>
+    </ul>
+    <% } %>
+</details>
+<% } %>
+```

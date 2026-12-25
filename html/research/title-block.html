@@ -1,0 +1,98 @@
+$-- `publication` marks a page that is one publication, as against the
+$-- Research page itself, which shares this partial: it carries the smaller
+$-- title and the larger tags (html/vm.scss).
+<header id="title-block-header"
+    class="quarto-title-block research default$if(pub-reference)$ publication$endif$">
+    <div class="quarto-title-banner">
+        $if(include-back-link)$
+        <div class="back-nav"><a href="/research/">← Back to research</a></div>
+        $endif$
+        <div class="quarto-title column-body">
+            $-- A publication written in another language says so once, with
+            $-- `pub-lang:` in its front matter. The title, the formatted
+            $-- reference (html/research/build-references.lua) and the
+            $-- keywords line (html/research/keywords.lua) all carry the mark,
+            $-- so a screen reader does not read a French title with an
+            $-- English voice and the browser hyphenates it as French. The
+            $-- rest of the page -- description, the "Keywords:" label, the
+            $-- sections -- stays in the site's language; the abstract marks
+            $-- itself with a ::: {lang=fr} div.
+            <h1 class="title">$if(pub-lang)$<span lang="$pub-lang$">$title$</span>$else$$title$$endif$</h1>
+
+            $if(subtitle)$
+            <p class="subtitle lead">$subtitle$</p>
+            $endif$
+
+            $-- `description` is deliberately not shown here; it's only used for
+            $-- <meta name="description">, og:description, and twitter:description
+
+            $if(haiku)$
+            <div class="haiku">
+                $for(haiku)$$haiku$$sep$<br>$endfor$
+            </div>
+            $endif$
+
+            $-- The tags: Valentin's own classification, which sorts the
+            $-- Research page, each one a link to that page filtered on it.
+            $-- The link is written here, and the class is `vm-category` and
+            $-- not Quarto's `quarto-category`, so Quarto's own
+            $-- activateCategories() (site_libs/quarto-html/quarto.js) leaves
+            $-- them alone: it would otherwise nest a second anchor inside
+            $-- each one, and it aims them at whichever listing holds the item
+            $-- first in listings.json -- which stopped being /research/ the
+            $-- day a project page listed one of these papers under Outputs.
+            $-- The authors' own keywords are a different thing, printed at
+            $-- the end of the Abstract section (html/research/keywords.lua).
+            $-- `tag-links` is the same list as `categories`, with each tag's
+            $-- address beside its name, percent-encoded: a pandoc template
+            $-- has no filter for that, so build-references.lua writes it.
+            $if(tag-links)$
+            $if(quarto-template-params.title-block-categories)$
+            <div class="quarto-categories">
+                $for(tag-links)$
+                <div class="vm-category"><a href="$tag-links.url$">$tag-links.name$</a></div>
+                $endfor$
+            </div>
+            $endif$
+            $endif$
+        </div>
+    </div>
+    
+    $-- The reference box: shown whenever there is a reference to show, so a
+    $-- publication with no link yet still gets it (its `pub-info` is absent).
+    $if(pub-reference)$
+    <div class="project-details">
+        <div class="publication-content">
+            $if(pub-status)$
+            <p class="pub-status"><span class="pub-status-badge pub-status-$pub-status.class$"><i class="$pub-status.icon$"></i> $pub-status.status$</span></p>
+            $endif$
+            $if(pub-reference)$
+            <p>$pub-reference$</p>
+            $endif$
+        </div>
+        $if(pub-info.links)$
+        <ul class="project-links">
+            $for(pub-info.links)$
+            <li class="project-link">
+                <a href="$pub-info.links.url$"><i class="$pub-info.links.icon$"></i> $pub-info.links.name$</a>
+            </li>
+            $endfor$
+        </ul>
+        $endif$
+    </div>
+
+    $endif$
+
+    $title-metadata.html()$
+
+    $if(pub-info.extra)$
+
+    <div class="quarto-title-meta-heading manual">Other details</div>
+    <div class="quarto-title-meta-contents">
+        <p class="publication-extra">
+            $pub-info.extra$
+        </p>
+    </div>
+    $endif$
+
+</header>

@@ -1,0 +1,87 @@
+---
+title: "Forest-wood sector and the marketing of forest products"
+description: "A second-year course unit at AgroParisTech Nancy (2AD1N), following wood along the sector: uses, actors, value chain, international trade, and timber marketing."
+course:
+  logo: ../logos/filiere-foret-bois.svg
+  facts:
+    - AgroParisTech
+    - Forest Science major (M.Sc. 1)
+    - French
+  languages:
+    - English
+    - "[Français](/teaching/filiere-foret-bois/fr/)"
+listing:
+  - id: sessions
+    contents: sessions.yml
+    template: ../../html/teaching/sessions.ejs
+    template-params:
+      lang: en
+  - id: projects
+    contents: projects.yml
+    template: ../../html/teaching/projects.ejs
+    template-params:
+      lang: en
+header-includes: |
+  <link rel="alternate" hreflang="en" href="https://vlmathieu.github.io/teaching/filiere-foret-bois/">
+  <link rel="alternate" hreflang="fr" href="https://vlmathieu.github.io/teaching/filiere-foret-bois/fr/">
+body-classes: hide-meta
+toc: true
+toc-location: right
+toc-title: Contents
+updated: "23 December 2026"
+author-meta: "Valentin Mathieu"
+---
+
+## About
+
+I coordinate this second-year course unit at AgroParisTech Nancy. It is taught
+in French.
+
+The unit follows wood along the sector: its uses through time, the actors of the
+forest-wood sector, the value chain, international trade, and the marketing of
+wood in France and for export. It includes a lecture on sustainable forest
+management worldwide, a trade game, and a one-day industrial visit to a sawmill
+and a hardwood processor.
+
+Students play the International Trade Game (Sloman, 2002), in which teams
+act as countries with unequal resources.
+
+As a small project, each group of two or three students examines one issue of
+the sector in depth, in France or internationally, and submits a report of at
+most 10 pages (a small literature review on that issue). Several subjects are
+offered, each with its starting references. The report must draw on at least 10
+academic or institutional references, five of them in English. Each group then
+reviews another group's report in two pages.
+
+## Skills
+
+- Situate the actors and the stages of the forest-wood value chain.
+- Draw on the scientific and institutional literature to analyze an issue of
+  the sector.
+- Understand the rules for writing a report and be able to apply them.
+- Review a report and assess its compliance with reporting requirements.
+
+## Program {#programme}
+
+:::{#sessions}
+:::
+
+## Projects
+
+:::{#projects}
+:::
+
+## Assessment
+
+A group report on one issue of the forest-wood sector, built from the
+scientific and institutional literature, and a peer review of another group's
+report.
+
+## Resources
+
+- Sloman, J. (2002). *The International Trade Game*. The Economics Network.
+  <https://doi.org/10.53593/n141a>
+
+::: {.course-updated}
+Last updated: {{< meta updated >}}
+:::

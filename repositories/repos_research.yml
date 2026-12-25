@@ -1,0 +1,21 @@
+# Repositories shown on /repositories/ (html/repositories/listing.ejs).
+# Fields: title, repo-url (the title links to it), details (a list, joined
+# with " | "), description, links[name, url, icon]. `icon` is a short name the
+# template maps to a class. File order is the display order: the listing sets
+# no `sort`.
+- title: "Trade network analysis"
+  repo-url: "https://github.com/vlmathieu/trade_network_analysis"
+  details:
+    - R and Python
+    - MIT license
+  description: "The code, input data, and reproducible workflow behind our paper on the international timber trade, seen as a network of flows between countries from 1996 to 2023."
+  links:
+    - name: Repository
+      url: "https://github.com/vlmathieu/trade_network_analysis"
+      icon: github
+    - name: Related page
+      url: "/research/working-papers/mathieu_shanafelt_2026/"
+      icon: page
+    - name: Preprint
+      url: "/files/research/2026-mathieu-shanafelt-R3.pdf"
+      icon: pdf

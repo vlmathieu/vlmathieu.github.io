@@ -1,0 +1,38 @@
+/*-- scss:defaults --*/
+
+// Light mode. Three colours and nothing else: a white page, bark black text,
+// and fir green as the single loud colour. Every secondary shade below is the
+// text colour made transparent, so there is no fourth hue to keep in tune.
+// Measured ratios are in CLAUDE.md; the shared rules live in html/vm.scss.
+
+$theme: "vm-light" !default;
+
+$body-bg:    #FFFFFF !default;
+$body-color: #181512 !default;  // 18.2:1 on the page
+$loud:       #2E7D32 !default;  // fir: links, badges, bars, buttons; 5.13:1
+$on-loud:    #FFFFFF !default;  // text on a fir fill; 5.13:1
+
+// Transparent shades of the text colour
+$muted:      rgba(24, 21, 18, 0.68) !default;  // 6.3:1
+$hairline:   rgba(24, 21, 18, 0.12) !default;
+$linkbar-bg: rgba(24, 21, 18, 0.05) !default;  // #F3F3F3; fir on it is 4.62:1,
+                                               // so never tint this any deeper
+
+// The page is already white, so an official logo needs no plate here
+$logo-plate: transparent !default;
+
+// Navbar and footer are bark black in BOTH modes, which is why their highlight
+// is spring green and not fir: fir on bark is only 3.55:1.
+$nav-bg:     #181512 !default;
+$nav-fg:     #FFFFFF !default;                   // 18.2:1 on bark
+$nav-muted:  rgba(255, 255, 255, 0.72) !default; // 9.7:1 on bark
+$nav-hl:     #22C55E !default;                   // 7.98:1 on bark
+$nav-border: transparent !default;  // the page is lighter, no line needed
+
+// Print. Paper is white in both modes, so both print the light palette; the
+// rules are in html/vm.scss, under @media print, and name no colour.
+$print-bg:   #FFFFFF !default;
+$print-fg:   #181512 !default;  // bark black, 18.2:1 on paper
+$print-loud: #2E7D32 !default;  // fir, 5.13:1 on paper
+
+@import "vm-shared-defaults";

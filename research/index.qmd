@@ -1,0 +1,59 @@
+---
+title: "Research"
+description: "My research looks at how wood products travel at different scales, at the crossroads of forest economics, international economics, and economic geography."
+aliases:
+  - /publications/
+google-scholar: false
+listing:
+  - id: articles
+    contents: "articles/*/index.qmd"
+    sort: "date desc"
+    template: ../html/research/listing.ejs
+    categories: true
+  - id: working-papers
+    contents: "working-papers/*/index.qmd"
+    sort: "date desc"
+    template: ../html/research/listing.ejs
+  - id: reports
+    contents: "reports/*/index.qmd"
+    sort: "date desc"
+    template: ../html/research/listing.ejs
+  - id: theses
+    contents: "theses/*/index.qmd"
+    sort: "date desc"
+    template: ../html/research/listing.ejs
+page-layout: full
+include-back-link: false
+toc-location: right
+include-after-body: ../html/listing-filter.html
+author-meta: "Valentin Mathieu"
+---
+
+My research looks at how wood products travel at different scales and lies at
+the crossroads of forest economics, international economics, and economic
+geography. I use applied mathematics and data science alongside GIS and
+large-scale datasets ([FAOSTAT](https://www.fao.org/faostat/en/#home),
+[UN Comtrade](https://comtradeplus.un.org/),
+[BACI](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37)) to
+study the structure and dynamics of the forest-wood sector, with a focus on
+trade and the forest-based bioeconomy.
+
+## Articles
+
+:::{#articles}
+:::
+
+## Working papers
+
+:::{#working-papers}
+:::
+
+## Reports
+
+:::{#reports}
+:::
+
+## Thesis
+
+:::{#theses}
+:::

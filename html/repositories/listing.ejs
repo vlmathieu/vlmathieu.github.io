@@ -1,0 +1,55 @@
+```{=html}
+<% /* Raw Font Awesome <i> icons here rely on the Font Awesome (fa) shortcodes in the page footer (_quarto.yml) to load Font Awesome; the svg-icon ones come from html/icons/ */ %>
+<%
+    /* Short icon names in the YAML, full classes here, as on Teaching, so the
+       data files stay readable. An unknown name falls back to a generic link
+       icon. The words and icons are the link bar's own vocabulary
+       (CLAUDE.md): Repository first, then Project website, Preprint, Full
+       text, Published version, Data, and Related page for a page of this site. */
+    const ICONS = {
+        github:    "fa-brands fa-github",
+        globe:     "fa-solid fa-globe",
+        page:      "fa-solid fa-arrow-right",
+        pdf:       "svg-icon icon-pdf",
+        published: "svg-icon icon-published",
+        hal:       "svg-icon icon-hal",
+        table:     "svg-icon icon-table",
+        video:     "fa-brands fa-youtube",
+        link:      "fa-solid fa-link"
+    };
+    const iconClass = (name) => ICONS[name] || ICONS.link;
+
+    /* The detail line, " | "-separated, exactly as a course page's
+       `course.details` is built */
+    const detailsOf = (repo) => (repo.details || []).filter(Boolean);
+%>
+
+<div class="repositories">
+    <% for (const repo of items) { %>
+    <% const details = detailsOf(repo); %>
+    <div class="repo-entry">
+        <% /* Quarto's EJS is the old flavour: `<%=` writes raw, `<%-` escapes */ %>
+        <p class="repo-title">
+            <a href="<%- repo["repo-url"] %>"><%= repo.title %></a>
+        </p>
+        <% if (details.length) { %>
+        <p class="repo-details"><%= details.join(" | ") %></p>
+        <% } %>
+        <% if (repo.description) { %>
+        <p class="repo-description"><%= repo.description %></p>
+        <% } %>
+        <% if ((repo.links || []).length) { %>
+        <ul class="repo-links">
+            <% for (const link of repo.links) { %>
+            <li class="repo-link">
+                <a href="<%- link.url %>">
+                    <i class="<%- iconClass(link.icon) %>"></i> <%= link.name %>
+                </a>
+            </li>
+            <% } %>
+        </ul>
+        <% } %>
+    </div>
+    <% } %>
+</div>
+```

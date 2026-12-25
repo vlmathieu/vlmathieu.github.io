@@ -1,0 +1,203 @@
+---
+title: "Forest Information and Resource Strategies"
+subtitle: "From forest data to forest decisions, in a changing world."
+description: "The FIRS major at AgroParisTech Nancy: forest information systems, forest economics, and forest policy, from observation to decision."
+course:
+  logo: ../logos/firs.svg
+  facts:
+    - M.Sc. 2
+    - English
+    - Nancy
+  with: Géodata Paris (IGN)
+  buttons:
+    - label: Institutional page
+      url: "https://www.agroparistech.fr/formations-ingenieur/3a-dominante-forest-information-and-resource-strategies"
+      icon: fa-solid fa-arrow-up-right-from-square
+    - label: Video
+      url: "https://emedia.paris-saclay.fr/videos/presentation-firs_4zr04sgx0i/"
+      icon: fa-solid fa-circle-play
+listing:
+  - id: projects
+    contents: projects.yml
+    template: ../../html/teaching/projects.ejs
+    template-params:
+      lang: en
+aliases:
+  - /projects/firs/
+  # The old Jekyll news item announcing the first FIRS cohort: its content is
+  # this page's.
+  - /news/announcement_2/
+body-classes: hide-meta
+toc: true
+toc-location: right
+toc-title: Contents
+toc-depth: 2
+updated: "23 December 2026"
+author-meta: "Valentin Mathieu"
+---
+
+## Why FIRS
+
+Forests supply wood and energy, shelter biodiversity, and provide services our
+societies depend on. Climate change and health crises now make their future
+uncertain.
+
+FIRS trains engineers to work with that uncertainty: to produce reliable
+information on forests, to understand what is at stake, and to help design
+policies and strategies. I have headed the program since 2024, and the first
+cohort started in 2026.
+
+## A year in three moves
+
+::: {.firs-note}
+Units with a link are the ones I lead or co-lead.
+:::
+
+### To start
+
+A serious game that plays the whole chain, from a signal in the forest to a
+decision: [SIGNAL](/teaching/signal/).
+
+### 1. Inform
+
+What state are forests in, and where are they heading?
+
+::: {.firs-units}
+- [UC 1.1]{.unit-code} Survey sampling and inference for forest resources
+- [UC 1.2]{.unit-code} Methods and trends in European forest inventory and
+  monitoring
+- [UC 1.3]{.unit-code} Forest monitoring by remote sensing
+- [UC 1.4]{.unit-code} Geomatics and mapping technologies
+- [UC 1.5]{.unit-code} Data analytics and storytelling
+- []{.unit-code} [Project 1](#projects)
+:::
+
+### 2. Put in context
+
+What do we expect from forests, and where do these demands conflict?
+
+::: {.firs-units}
+- [UC 2.1]{.unit-code} [Wood uses in a global bioeconomy
+  perspective](/teaching/uc21-bioeconomy/)
+- [UC 2.2]{.unit-code} Forest diversity: status, challenges and opportunities
+- [UC 2.3]{.unit-code} Climate change and forests: impact, adaptation and
+  mitigation
+- []{.unit-code} [Project 2](#projects)
+:::
+
+### 3. Decide
+
+Which policies and strategies, for forests and for the wood sector?
+
+::: {.firs-units}
+- [UC 3.1]{.unit-code} Strategy, stakeholders, law and incentives: the
+  components of a forest policy and governance in France and Europe
+- [UC 3.2]{.unit-code} [International markets of wood](/teaching/uc32-trade/)
+- [UC 3.3]{.unit-code} [Modeling and model-assisted prospective for forests and
+  forest sectors](/teaching/uc33-modeling/)
+- []{.unit-code} [Project 3](#projects)
+:::
+
+### To finish
+
+About 10 days on the road in Europe to meet professionals and institutions,
+then a six-month internship, from March to August.
+
+## Skills
+
+- Frame complex forest problems and work out solutions, using real data and
+  taking uncertainty into account.
+- Design an information system for a field or reporting situation, from data
+  collection to reproducible results.
+- Use remote sensing and geospatial technologies to analyze and monitor
+  forests.
+- Communicate with forest data: reports, maps, dashboards, and stories suited to
+  each audience.
+- Contribute to designing and assessing forest policies and strategies, on the
+  basis of evidence.
+
+## Projects
+
+Each move ends with a project of at least two weeks, where students apply what
+they have just learned to a real question.
+
+:::{#projects}
+:::
+
+## Where FIRS leads
+
+FIRS prepares you to work where technical expertise, data, and strategic
+decisions meet. Here are five professional roles you could take on. You can
+combine them, or move from one to another during your career.
+
+### The decoder
+
+[Forest data analyst]{.firs-role}
+
+*What is really happening in our forests?*
+
+You make sense of complex data, from inventories and satellite images to
+economic statistics, so that others can decide.
+
+For example: inventory officer in a national forest inventory, data analyst for
+national or European forest reporting, market analyst in the wood industry.
+
+### The architect
+
+[Forest policy and strategy officer]{.firs-role}
+
+*What should we do, and with which tools?*
+
+You help draft, carry out, and assess public policies and strategies for
+sustainable forest management.
+
+For example: forest policy officer in a ministry, a region, or a nature park,
+policy analyst in a European organization, certification officer.
+
+### The storyteller
+
+[Science communication specialist]{.firs-role}
+
+*How do we make this clear to those who decide?*
+
+You turn scientific and technical analyses into clear, convincing messages for
+decision-makers, stakeholders, and the public.
+
+For example: forest data consultant, awareness or advocacy officer in an
+environmental NGO, analyst in a data think tank.
+
+### The technologist
+
+[Remote sensing and GIS engineer]{.firs-role}
+
+*Where is it changing, and how fast?*
+
+You develop and use digital tools to monitor forests and support planning.
+
+For example: remote sensing specialist for forest inventories, GIS engineer in
+a geospatial company, forest data project manager.
+
+### The visionary
+
+[Foresight analyst]{.firs-role}
+
+*What could forests look like in 2050, and how do we prepare?*
+
+You explore possible futures, anticipate disturbances, and look for solutions
+that help forests and the wood sector adapt.
+
+For example: strategic planning officer in a forest agency, climate impact
+modeler, consultant in bioeconomy or carbon.
+
+Some of these roles also lead to research, starting with a PhD.
+
+## Join FIRS
+
+There are no formal prerequisites, but you need a B2 level in English. The
+[institutional page](https://www.agroparistech.fr/formations-ingenieur/3a-dominante-forest-information-and-resource-strategies)
+explains how to apply. If you have a question,
+[write to me](mailto:valentin.mathieu@agroparistech.fr).
+
+::: {.course-updated}
+Last updated: {{< meta updated >}}
+:::

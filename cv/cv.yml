@@ -1,0 +1,118 @@
+# The parts of the CV that exist nowhere on the site. Edit them here.
+# Publications, projects, teaching, and talks are NOT here: build-cv.lua reads
+# them from the site.
+#
+# An entry: dates, title, place, work (a title, printed in italics), text, list.
+# Only `title` is required. All values are plain text.
+
+name: Valentin Mathieu
+role: Researcher in forest economics
+affiliation: AgroParisTech, UMR Silva, UMR BETA · Nancy, France
+summary: >-
+  A French researcher in forest economics working at the intersection of
+  international trade, economic geography, and data science to analyze the
+  structure and dynamics of the forest-wood sector.
+contacts:
+  - {icon: envelope, text: valentin.mathieu@agroparistech.fr, url: "mailto:valentin.mathieu@agroparistech.fr"}
+  - {icon: globe, text: vlmathieu.github.io, url: "https://vlmathieu.github.io"}
+  - {icon: orcid, text: 0000-0002-0696-6979, url: "https://orcid.org/0000-0002-0696-6979"}
+  - {icon: google-scholar, text: Google Scholar, url: "https://scholar.google.com/citations?user=ZKcxVOIAAAAJ"}
+  - {icon: github, text: vlmathieu, url: "https://github.com/vlmathieu"}
+  - {icon: bluesky, text: vmathieu.bsky.social, url: "https://bsky.app/profile/vmathieu.bsky.social"}
+
+position:
+  - dates: Since Jan. 2024
+    title: Researcher in forest economics
+    place: AgroParisTech, UMR Silva, UMR BETA, Nancy, France
+    text: Head of the FIRS major. Leads work packages in several research projects.
+
+education:
+  - dates: 2020–2023
+    title: Ph.D. in Economics
+    place: Université de Lorraine; INRAE, UMR BETA, Nancy, France
+    work: "Wood, Cities, and Trade: An Economic Analysis of the Global Urban Demand for Wood Products and the Dynamics of International Wood Trade"
+    list:
+      - "Supervisors: Sylvain Caurla (EIB), Jean-Marc Roda (CIRAD), Serge Garcia (INRAE)"
+      - "Committee: Anne Toppinen, Philippe Cadène, Clément Nedoncelle, Meriem Fournier"
+  - dates: 2018–2019
+    title: M.Sc. in Agrosciences, Environment, Territories, Landscape, Forest (AETPF)
+    place: AgroParisTech and Université de Lorraine, Nancy, France
+    text: "Major: Wood, Forest, Sustainable Development (BFD)"
+  - dates: 2016–2019
+    title: Diploma in Forest Sciences and Engineering
+    place: AgroParisTech, Nancy, France
+  - dates: 2016–2019
+    title: M.Sc. in Business and Market Economics
+    place: Université de Lorraine, Nancy, France
+    text: "Major: Economics of Energy, Environmental and Digital Transition (ETEEN)"
+  - dates: 2015–2019
+    title: M.Sc. in Forest Science
+    place: AgroParisTech, Nancy, France
+    text: "Major: Forest Resources and Forest-based Industries (RFF)"
+  - dates: 2017–2018
+    title: International Experience Certificate
+    place: AgroParisTech, Paris, France
+  - dates: 2013–2015
+    title: Preparatory classes for the Grandes Écoles
+    place: Lycée Privé Sainte-Geneviève, Versailles, France
+    text: "Major: Biology, Chemistry, Physics, Earth Sciences (BCPST)"
+
+experience:
+  - dates: Oct. 2019–Sept. 2020
+    title: Researcher
+    place: INRA, UMR BETA, Nancy, France
+    text: Assessment of the economic and environmental impact of a forest-based biorefinery in the Grand Est region of France (Hy-C-Green project).
+  - dates: March–Aug. 2019
+    title: Master's thesis
+    place: INRA, UMR BETA, Nancy, France
+    text: Analysis of wood trade flow models from the perspective of the notions of space, place, and scale.
+  - dates: Sept. 2017–Feb. 2018
+    title: Research assistant
+    place: UR Forêts et Sociétés, CIRAD, Kuala Lumpur, Malaysia
+    text: Biomass for energy in Malaysia and Indonesia, including the financialization of agriculture and forestry and the rise of agribusiness corporations.
+  - dates: June–Aug. 2017
+    title: Assistant engineer
+    place: Office National des Forêts, Ingwiller, France
+    text: Review and update of the price lists used to convert standing timber into processed timber.
+
+# No student names. `place` is the project, when there is one.
+supervision:
+  - title: M.Sc. 2 internships
+    items:
+      - dates: From March 2027
+        title: "Prototype of an economic circuit model of the forest-wood sector: application to Bourgogne-Franche-Comté"
+        place: BACC-ON-TRACC
+      - dates: From March 2027
+        title: "Variations in standing timber prices in public forests: from international market conditions to silvicultural pathways"
+      - dates: 2026–2027
+        title: Direct and indirect impacts of the wider adoption of cable yarding, using macroeconomic simulation
+        place: Scable-dev
+      - dates: "2026"
+        title: Techno-economic study of the development of cable yarding for sustainable wood supply
+        place: Scable-dev
+  - title: M.Sc. 1 internships
+    items:
+      - dates: "2026"
+        title: Attitudes of the French population toward the forest-based bioeconomy
+        place: DOMINOS
+      - {dates: "2024", title: European external trade in wood products}
+      - {dates: "2024", title: European trade in illegal roundwood}
+      - {dates: "2024", title: French oak exports to China}
+      - {dates: "2023", title: "International trade in timber: origin and destination of flows"}
+      - {dates: "2021", title: Statistical relationships between population dynamics and timber trade flows}
+
+responsibilities:
+  - dates: "2026"
+    title: Member of an expert group for ADEME
+    text: "Environmental labeling of wood furniture (Ecobalyse project): links between silvicultural practices, traceability of supply, and the environmental impacts of wood, including biodiversity."
+  - dates: Since Jan. 2025
+    title: Member of the scientific committee of Pro Silva France
+  - dates: Since Oct. 2024
+    title: Elected member of the scientific committee of UMR Silva
+  - dates: Reviewer
+    text: Forest Policy and Economics, Revue forestière française
+
+skills:
+  - {dates: Programming, text: "Python, R, Snakemake, Quarto, Git, Docker, GRASS GIS, Claude Code"}
+  - {dates: Methods, text: "Network analysis, machine learning, Bayesian modeling, structural equation modeling, forest sector modeling, spatial analysis"}
+  - {dates: Languages, text: "French (native), English (fluent)"}

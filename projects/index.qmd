@@ -1,0 +1,40 @@
+---
+title: "Projects"
+description: "The research and teaching projects I currently work on."
+listing:
+  # Which projects are research and which are teaching is said here, once, by
+  # naming them: a new project is a new folder plus one line in the list it
+  # belongs to. `categories: true` on the first listing builds the one
+  # category menu for the whole page, which html/listing-filter.html then
+  # splits into Topics, Methods and Funders.
+  - id: research-projects
+    contents:
+      - bacc-on-tracc/index.qmd
+      - scable-dev/index.qmd
+      - dominos/index.qmd
+    sort: "start desc"
+    template: ../html/projects/listing.ejs
+    categories: true
+  - id: teaching-projects
+    contents:
+      - a2forbois/index.qmd
+    sort: "start desc"
+    template: ../html/projects/listing.ejs
+page-layout: full
+include-back-link: false
+toc-location: right
+include-after-body: ../html/listing-filter.html
+author-meta: "Valentin Mathieu"
+---
+
+The research and teaching projects I currently work on.
+
+## Research
+
+:::{#research-projects}
+:::
+
+## Teaching
+
+:::{#teaching-projects}
+:::

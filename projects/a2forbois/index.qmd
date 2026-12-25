@@ -1,0 +1,64 @@
+---
+title: "A2ForBois"
+question: "Who will work in the forests of tomorrow, and how do we train them?"
+description: "Who will work in the forests of tomorrow, and how do we train them? A France 2030 project to attract more people to jobs in the forest-wood sector and to renew training."
+status: Ongoing
+# Sorts the Projects page; the reader sees `dates` instead
+start: 2025-05-01
+dates: "2025–2030"
+funders:
+  - France 2030
+topics:
+  - Forest sector
+  - Training
+role-short:
+  - Work package 3, for AgroParisTech
+# No official logo yet, so the green one
+logo: ../logos/a2forbois.svg
+facts:
+  full-title: "Avenir Formation Forêt-Bois"
+  dates: "May 2025 – April 2030"
+  coordinator: "Arts et Métiers"
+  partners: "a consortium of 17 members, including AgroParisTech"
+  role: "Work package 3, on adapting training; supervision of two project engineers"
+links:
+  - name: Project website
+    url: "https://artsetmetiers.fr/en/projet-a2forbois"
+    icon: fa-solid fa-globe
+---
+
+## The issue
+
+Forests matter for the climate, biodiversity, and water, and wood is a key
+material for sustainable construction. But the forest-wood sector is changing
+fast. Dieback is accelerating in some forests, and managing them for several
+functions at once is becoming more demanding.
+
+Meanwhile, the sector is short of skilled workers and attracts fewer people.
+Up to 40% of its managers could leave within five years, which puts the
+continuity of skills and innovation at risk.
+
+## The project
+
+A2ForBois ([Avenir Formation Forêt-Bois]{lang=fr}) aims to transform training
+for jobs in the forest-wood sector over the long term. Led by Arts et Métiers,
+it brings together training institutions, employers, technical partners, and
+public authorities. It works in four directions:
+
+- promoting jobs in the forest-wood sector to young people and career changers,
+  notably with the Forest Van, a mobile unit traveling through
+  Bourgogne-Franche-Comté, Grand Est, and Auvergne-Rhône-Alpes;
+- strengthening training with educational forest plots, digital tools, and
+  virtual reality simulations;
+- involving professionals in passing on skills and designing courses;
+- helping companies recruit, retain, and train their staff.
+
+Over five years, the project aims to introduce more than 300,000 young people
+to these jobs. AgroParisTech contributes to two strands: adapting training,
+and bringing research and innovation into teaching. This includes redesigning
+its own forestry programs with partner institutions.
+
+## My part
+
+I work for AgroParisTech in work package 3, on adapting training. I supervise
+the two project engineers recruited for this work.

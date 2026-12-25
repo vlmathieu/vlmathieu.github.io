@@ -1,0 +1,6 @@
+The six SVG icons in this folder -- bluesky, envelope, github, globe,
+google-scholar, orcid -- come from Font Awesome Free 7.3.1
+(https://fontawesome.com), used under the Creative Commons Attribution 4.0
+International license (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+
+They are recolored; the shapes are unmodified.

@@ -1,0 +1,70 @@
+---
+title: "DOMINOS"
+question: "Can the bioeconomy grow without leaving local people behind?"
+description: "Can the bioeconomy grow without leaving local people behind? An ADEME project on the conditions for a bioeconomy discussed and shared locally, with six regional nature parks."
+status: Ongoing
+# Sorts the Projects page; the reader sees `dates` instead
+start: 2023-01-01
+dates: "2023–2027"
+funders:
+  - ADEME
+topics:
+  - Bioeconomy
+  - Forest sector
+methods:
+  - Surveys
+  - Structural equation modeling
+role-short:
+  - Lead of work package 3
+# No official logo yet, so the green one
+logo: ../logos/dominos.svg
+facts:
+  full-title: "Conditions pour l'émergence d'une bioéconomie concertée basée sur les ressources forestières dans les territoires"
+  coordinator: "UMR Silva"
+  partners: "AgroParisTech, INRAE, Université de Lorraine, Mines Paris – PSL (ISIGE), Fédération des Parcs naturels régionaux, UMR Silva, UMR BETA, ERPI, La Vigotte Lab"
+  role: "Lead of work package 3, on public attitudes"
+links:
+  - name: Project website
+    url: "https://www.minesparis.psl.eu/isige/recherche/projets-de-recherche/le-projet-dominos/"
+    icon: fa-solid fa-globe
+---
+
+## The issue
+
+The ecological transition requires the development of a bioeconomy, that is,
+activities that use biological resources. The forest-wood sector is a central
+pillar of it. This raises questions about how forest resources are managed
+locally, and about the other functions of forests, such as biodiversity,
+landscape, and recreation. Stakeholders in the sector, local communities, and
+citizens all have expectations about these functions.
+
+Forest management is rooted in the principle of multifunctionality, but the
+bioeconomy is partly based on a techno-centric vision that calls for using
+more biomass. New ways of managing forests cannot emerge without the support
+of the local communities concerned. However, the conditions for deploying the
+bioeconomy at the local level, and its consequences, whether positive or negative,
+remain a blind spot.
+
+## The project
+
+DOMINOS aims to identify the conditions needed for a forest-based bioeconomy,
+built through consultation, to emerge at the local level. It
+approaches the question from four angles:
+
+- how the bioeconomy is conceptualized at different scales;
+- how it is perceived locally;
+- which political, institutional, and economic levers enable a transition
+  toward sustainable, locally based bioeconomic systems;
+- how to support groups of stakeholders toward participatory forest planning,
+  using Living Lab approaches.
+
+The project works at the national, local, and individual levels. The federation of
+French regional nature parks is a partner, and several parks serve as case
+studies.
+
+## My part
+
+I lead work package 3, on public attitudes. A large survey explores what people
+think of forests, of threats to them, and of using wood for energy and
+construction. Structural equation models then show how these attitudes relate
+to each other.

@@ -1,0 +1,101 @@
+---
+title: "Les acteurs de la filière forêt-bois face à la traçabilité : entre exigences et réalité du terrain (Grand Est et Bade-Wurtemberg)"
+# The paper is written in French: its title, its formatted reference and its
+# keywords line are all marked with this, and the abstract with its own div
+pub-lang: fr
+description: |
+  A qualitative study of how forest-wood sector stakeholders in Grand Est and
+  Baden-Württemberg see stricter timber traceability, written in French.
+author:
+  - name: Amandine Asal
+    affiliation: Master AETPF, Forêt-Bois track, AgroParisTech, Université de Lorraine
+  - name: Clara Defranould
+    orcid: 0009-0008-9642-3644
+    affiliation: Master AETPF, Forêt-Bois track, AgroParisTech, Université de Lorraine
+  - name: Violette Gautier
+    orcid: 0009-0009-7558-7276
+    affiliation: Master AETPF, Forêt-Bois track, AgroParisTech, Université de Lorraine
+  - name: Agathe Glineur
+    affiliation: Master AETPF, Forêt-Bois track, AgroParisTech, Université de Lorraine
+  - name: Maëlys Hamadou
+    affiliation: Master AETPF, Forêt-Bois track, AgroParisTech, Université de Lorraine
+  - name: Hans-Ulrich Dietz
+    url: https://uni-freiburg.de/unr/dr-hans-ulrich-dietz/
+    orcid: 0009-0006-0041-159X
+    affiliation: University of Freiburg, Faculty of Environment and Natural Resources
+  - name: Christophe Ginet
+    affiliation: Office National des Forêts (ONF), Timber Sales Department
+  - name: Maylis Ferry
+    orcid: 0009-0002-9970-8414
+    affiliation: INRAE, Tous Chercheurs
+  - name: Fleur Longuetaud
+    orcid: 0000-0002-6570-2746
+    affiliation: INRAE, UMR Silva
+  - name: Valentin Mathieu
+    url: https://vlmathieu.github.io
+    orcid: 0000-0002-0696-6979
+    affiliation: AgroParisTech, UMR Silva, UMR BETA
+  - name: Holger Wernsdörfer
+    orcid: 0000-0002-6733-5265
+    affiliation: AgroParisTech, UMR Silva
+# The month is known, so the page shows it ("December 2026", from the folder's
+# date-format); the day is the date of acceptance, which the reference box
+# gives in full under "Other details"
+date: 2026-12-19
+topics:
+  - Forest sector
+  - Forest policy
+  - Traceability
+methods:
+  - Interviews
+keywords:
+  - Filière forêt-bois
+  - Traçabilité
+  - Entretien semi-directif
+  - RDUE
+  - Label Transformation U.E.
+pub-status:
+  status: Accepted
+  class: accepted
+  icon: fa-solid fa-check
+pub-info:
+  links:
+    - name: Preprint
+      url: "/files/research/2026-asal-etal-preprint.pdf"
+      icon: svg-icon icon-pdf
+  extra: "Accepted: 19 December 2026"
+citation:
+  type: article-journal
+  citation-key: asal_etal_2026
+  title: "Les acteurs de la filière forêt-bois face à la traçabilité : entre exigences et réalité du terrain (Grand Est et Bade-Wurtemberg)"
+  container-title: "Revue forestière française"
+  # Accepted, with no issue yet: APA prints "(in press)" in place of the year.
+  # `issued` below is kept for the citation_* meta tags only --
+  # html/research/build-references.lua leaves it out of the reference whenever
+  # `status` is set.
+  status: "in press"
+  issued: "2026-12"
+---
+
+## Abstract
+
+::: {lang=fr}
+La traçabilité du bois s'impose comme un enjeu majeur. Cette étude qualitative
+analyse la faisabilité et les perceptions d'une traçabilité renforcée auprès
+d'acteurs de la filière forêt-bois du Grand Est et du Bade-Wurtemberg. Elle
+révèle de fortes inquiétudes : bouleversement des pratiques pour se conformer
+aux futures réglementations, surcoûts difficiles à assumer et à répercuter sur
+les consommateurs. Les acteurs y voient néanmoins des opportunités :
+structuration de la filière, modernisation, lutte contre le commerce illégal.
+Le principal point de blocage structurel est la première transformation. La
+mise en œuvre d'une traçabilité renforcée nécessitera d'aligner exigences
+réglementaires et réalités de terrain.
+:::
+
+## Related teaching
+
+- [Forest-wood sector student project](/teaching/aetpf-project/)
+
+## Citation
+
+{{< bibtex >}}

@@ -1,0 +1,41 @@
+---
+title: "Repositories"
+description: "The code, data workflows, and course materials I share on GitHub."
+listing:
+  - id: repos-research
+    contents: repos_research.yml
+    template: ../html/repositories/listing.ejs
+  - id: repos-teaching
+    contents: repos_teaching.yml
+    template: ../html/repositories/listing.ejs
+  - id: repos-tools
+    contents: repos_tools.yml
+    template: ../html/repositories/listing.ejs
+page-layout: full
+toc: true
+toc-location: right
+toc-title: Contents
+body-classes: hide-desc
+author-meta: "Valentin Mathieu"
+---
+
+The code, data workflows, and course materials I share on GitHub.
+
+## Research
+
+:::{#repos-research}
+:::
+
+## Teaching
+
+:::{#repos-teaching}
+:::
+
+## Tools
+
+:::{#repos-tools}
+:::
+
+::: {.repositories-more}
+More on my [GitHub profile](https://github.com/{{< var github >}}).
+:::

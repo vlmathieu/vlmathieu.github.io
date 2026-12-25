@@ -1,0 +1,23 @@
+- title: "The Impact of Due Diligence Policies on Global Timber Trade"
+  date: 2025-09-05
+  description: "<a href='https://faere2025.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en'>12th annual conference of the FAERE</a>, hosted by LEMNA"
+  location: "Nantes, France"
+  links:
+    - name: Slides
+      url: /files/talks/2025-09-faere-nantes.pdf
+      icon: svg-icon icon-slides
+    - name: Published version
+      url: https://doi.org/10.1016/j.ecolecon.2026.109184
+      icon: svg-icon icon-published
+    - name: Full text
+      url: /files/research/2027-mathieu-nedoncelle-preprint.pdf
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: https://hal.inrae.fr/hal-05708088v1
+      icon: svg-icon icon-hal
+
+
+- title: "Equitable access to resources and green technologies"
+  date: 2025-03-06
+  description: "<a href='https://chaire-renel.fr/actualites/explorer-lequite-dans-la-transition-energetique-reflexions-de-la-demi-journee-detude-de-la-chaire-renel/'>Roundtable Discussion at the Natural Resources and Local Economy Chair (RENEL) Workshop</a>, Université de Lorraine <em>(in French)</em>"
+  location: "Nancy, France"

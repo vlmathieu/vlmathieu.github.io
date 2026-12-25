@@ -1,0 +1,93 @@
+$-- The header of a project page: the back link, the official logo (or the
+$-- green one when there is none), the title with its loud bar, the question,
+$-- the status badge, the tags, then the tinted facts box with the link bar in
+$-- it -- the same box, badge, tags and link bar as a publication page, in the
+$-- same order, so there is one of each on the site and not two.
+$--
+$-- `facts` marks a project page, as against the Projects page itself, which
+$-- shares this partial folder-wide and falls back to a plain title.
+<header id="title-block-header"
+    class="quarto-title-block projects default$if(facts)$ project-page$endif$">
+    <div class="quarto-title-banner">
+        $if(include-back-link)$
+        <div class="back-nav"><a href="/projects/">← Back to projects</a></div>
+        $endif$
+        <div class="quarto-title column-body">
+            $if(facts)$
+            <div class="project-header">
+                $if(logo)$
+                <div class="project-logo$if(logo-plate)$ logo-plate$endif$"><img src="$logo$" alt=""></div>
+                $endif$
+                <div class="project-head">
+                    <h1 class="title">$title$</h1>
+                    $if(question)$
+                    <p class="project-question">$question$</p>
+                    $endif$
+                    $if(status)$
+                    <p class="pub-status"><span class="pub-status-badge">$status$</span></p>
+                    $endif$
+                </div>
+            </div>
+            $else$
+            <h1 class="title">$title$</h1>
+            $if(subtitle)$
+            <p class="subtitle lead">$subtitle$</p>
+            $endif$
+            $endif$
+
+            $-- The tags: Valentin's own classification, which sorts the
+            $-- Projects page. Topics and methods only -- the funder is one of
+            $-- them, and it is already a row of the facts box below and a tag
+            $-- in the listing's subtitle, so it is not shown a third time.
+            $-- Each one links to the Projects page filtered on it, written
+            $-- here rather than left to Quarto (see the research partial).
+            $if(quarto-template-params.title-block-categories)$
+            $if(tag-links)$
+            <div class="quarto-categories">
+                $for(tag-links)$
+                <div class="vm-category"><a href="$tag-links.url$">$tag-links.name$</a></div>
+                $endfor$
+            </div>
+            $endif$
+            $endif$
+        </div>
+    </div>
+
+    $if(facts)$
+    <div class="project-details">
+        <dl class="project-facts">
+            $if(facts.full-title)$
+            <dt>Full title</dt><dd lang="fr">$facts.full-title$</dd>
+            $endif$
+            $if(funders)$
+            <dt>Funder</dt><dd>$for(funders)$$funders$$sep$, $endfor$</dd>
+            $endif$
+            $-- The list shows a short span ("2025-2027"); `facts.dates`
+            $-- spells it out here when the months are worth having.
+            $if(facts.dates)$
+            <dt>Dates</dt><dd>$facts.dates$</dd>
+            $elseif(dates)$
+            <dt>Dates</dt><dd>$dates$</dd>
+            $endif$
+            $if(facts.coordinator)$
+            <dt>Coordinator</dt><dd>$facts.coordinator$</dd>
+            $endif$
+            $if(facts.partners)$
+            <dt>Partners</dt><dd>$facts.partners$</dd>
+            $endif$
+            $if(facts.role)$
+            <dt>My role</dt><dd>$facts.role$</dd>
+            $endif$
+        </dl>
+        $if(links)$
+        <ul class="project-links">
+            $for(links)$
+            <li class="project-link">
+                <a href="$links.url$"><i class="$links.icon$"></i> $links.name$</a>
+            </li>
+            $endfor$
+        </ul>
+        $endif$
+    </div>
+    $endif$
+</header>

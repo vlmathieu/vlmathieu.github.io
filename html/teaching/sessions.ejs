@@ -1,0 +1,88 @@
+```{=html}
+<% /* The programme of a course page, from teaching/<course>/sessions.yml.
+      One template for both languages: the page's listing passes
+      `template-params: {lang: en|fr}`, and every row carries title_en and
+      title_fr. Adding a session, or a deck, means adding lines to the YAML. */ %>
+<%
+    const P = (typeof templateParams !== "undefined" && templateParams) || {};
+    const fr = P.lang === "fr";
+
+    const MONTHS = fr
+        ? ["janv.", "févr.", "mars", "avril", "mai", "juin",
+           "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+        : ["Jan.", "Feb.", "March", "April", "May", "June",
+           "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
+
+    const L = fr
+        ? { slides: "Diapositives", pdf: "PDF" }
+        : { slides: "Slides", pdf: "PDF" };
+
+    /* A date arrives either as the ISO string of the YAML or as a Date that
+       Quarto has already parsed into local midnight. Read that Date with the
+       local getters: the UTC ones put a date east of Greenwich a day early. */
+    const ymd = (d) => {
+        if (!d) return null;
+        if (typeof d === "string") {
+            const m = d.match(/^(\d{4})-(\d{2})-(\d{2})/);
+            if (m) return [+m[1], +m[2], +m[3]];
+        }
+        const t = new Date(d);
+        return [t.getFullYear(), t.getMonth() + 1, t.getDate()];
+    };
+    const dayMonth = (d) => {
+        const p = ymd(d);
+        return p ? `${p[2]} ${MONTHS[p[1] - 1]}` : "";
+    };
+    const key = (d) => {
+        const p = ymd(d);
+        return p ? p[0] * 10000 + p[1] * 100 + p[2] : 0;
+    };
+
+    /* `date_end` merges the consecutive slots of one theme into a single row:
+       "20–23 Oct." inside a month, "30 Nov. – 1 Dec." across two. */
+    const when = (s) => {
+        if (!s.date_end) return dayMonth(s.date);
+        const a = ymd(s.date), b = ymd(s.date_end);
+        return a[1] === b[1]
+            ? `${a[2]}–${b[2]} ${MONTHS[a[1] - 1]}`
+            : `${dayMonth(s.date)} – ${dayMonth(s.date_end)}`;
+    };
+
+    const title = (s) => (fr ? s.title_fr : s.title_en) || s.title_en || s.title_fr;
+
+    const years = [...new Set(items.map((s) => s.year))].sort().reverse();
+%>
+
+<% for (const [i, year] of years.entries()) { %>
+<details class="year-group"<%= i === 0 ? " open" : "" %>>
+    <summary class="year-head"><%= year %></summary>
+    <ul class="course-sessions">
+        <% for (const s of items.filter((s) => s.year === year)
+                                .sort((a, b) => key(a.date) - key(b.date))) { %>
+        <li class="session">
+            <p class="session-date"><%= when(s) %></p>
+            <div class="session-body">
+                <p class="session-title"><%= title(s) %></p>
+                <% if (s.speaker) { %>
+                <p class="session-speaker"><%= s.speaker %></p>
+                <% } %>
+                <% if (s.slides || s.slides_pdf || s.link) { %>
+                <ul class="session-links">
+                    <% if (s.slides) { %>
+                    <li><a href="<%- s.slides %>" target="_blank" rel="noopener"><i class="svg-icon icon-slides"></i> <%= L.slides %></a></li>
+                    <% } %>
+                    <% if (s.slides_pdf) { %>
+                    <li><a href="<%- s.slides_pdf %>"><i class="svg-icon icon-pdf"></i> <%= s.slides ? L.pdf : L.slides %><%= s.slides_pdf_size ? ` (${s.slides ? "" : "PDF, "}${s.slides_pdf_size})` : "" %></a></li>
+                    <% } %>
+                    <% if (s.link) { %>
+                    <li><a href="<%- s.link %>"><i class="fa-solid fa-link"></i> <%= s.link_label %></a></li>
+                    <% } %>
+                </ul>
+                <% } %>
+            </div>
+        </li>
+        <% } %>
+    </ul>
+</details>
+<% } %>
+```

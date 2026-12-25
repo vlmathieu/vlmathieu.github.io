@@ -1,0 +1,64 @@
+# Programme, one row per session, from the syllabus table "Organisation
+# pédagogique". The unit runs across the whole first semester in four blocks;
+# consecutive days of one block are merged with `date_end`. No times, no rooms,
+# no hour counts.
+- year: "2026-2027"
+  date: 2026-09-04
+  title_en: "Unit introduction; fundamentals of modeling"
+  title_fr: "Introduction de l'UC ; fondamentaux de la modélisation"
+  speaker: Valentin Mathieu, Antonello Lobianco (AgroParisTech)
+  slides_pdf: /files/teaching/slides/uc33-modeling/2026-2027/2026-09-04-UC3.3-ouverture.pdf
+  slides_pdf_size: 390 KB
+
+- year: "2026-2027"
+  date: 2026-09-07
+  title_en: Foundations of scientific programming
+  title_fr: Fondations de la programmation scientifique
+  speaker: Valentin Mathieu (AgroParisTech)
+  slides_pdf: /files/teaching/slides/uc33-modeling/2026-2027/2026-09-07-UC3.3-foundations-programming.pdf
+  slides_pdf_size: 1.5 MB
+
+- year: "2026-2027"
+  date: 2026-10-20
+  date_end: 2026-10-23
+  title_en: Modeling techniques and advanced programming
+  title_fr: Techniques de modélisation et programmation avancée
+  speaker: Antonello Lobianco (AgroParisTech)
+
+- year: "2026-2027"
+  date: 2026-10-21
+  date_end: 2026-10-22
+  title_en: "Group work: a cartography of the models covered across the FIRS year"
+  title_fr: "Travail de groupe : cartographie des modèles vus dans la formation FIRS"
+  speaker: Valentin Mathieu (AgroParisTech)
+
+- year: "2026-2027"
+  date: 2026-12-16
+  title_en: "Seminar — Europe's forests in the future: connecting resource analyses with policies"
+  title_fr: Séminaire
+  speaker: Gert-Jan Nabuurs (Wageningen University & Research)
+
+- year: "2026-2027"
+  date: 2026-12-16
+  date_end: 2026-12-17
+  title_en: "EFISCEN Space: a spatially explicit forest resource model, with applied exercises"
+  title_fr: "EFISCEN Space : un modèle spatialement explicite de la ressource forestière, et des exercices appliqués"
+  speaker: Gert-Jan Nabuurs (Wageningen University & Research)
+
+- year: "2026-2027"
+  date: 2027-01-22
+  title_en: Forest-climate interactions with process-based models
+  title_fr: Interactions forêt-climat avec des modèles process-based
+  speaker: Aude Valade (CIRAD)
+
+- year: "2026-2027"
+  date: 2027-01-22
+  title_en: A portfolio of representative models
+  title_fr: Un portefeuille de modèles représentatifs
+  speaker: Paul Rougieux (Data Science Consulting Eichen Lernen)
+
+- year: "2026-2027"
+  date: 2027-01-29
+  title_en: "Group work: a cartography of the models covered across the FIRS year"
+  title_fr: "Travail de groupe : cartographie des modèles vus dans la formation FIRS"
+  speaker: Valentin Mathieu (AgroParisTech)

@@ -1,0 +1,8 @@
+# Project topics, newest year first. No student names.
+# title_en is displayed. title_fr is optional: this page is in English only.
+# "Subject 1:", "Subject 2:"... are added automatically, in the order below,
+# or "Subject:" when the year has only one topic.
+# To add a topic, copy the three lines below and remove the "# ".
+# - year: "2026-2027"
+#   title_en: "Topic in English"
+#   title_fr: "Sujet en français"

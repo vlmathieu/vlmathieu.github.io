@@ -1,0 +1,18 @@
+- title: "Les flux et reflux du bois : une analyse en réseau du commerce international du bois rond"
+  paper: roundwood-network
+  date: 2026-11-03
+  description: "Annual scientific day, Silva <em>(in French)</em>"
+  location: "Champenoux, France"
+  links:
+    - name: Slides
+      url: /files/talks/2026-11-scientific-day-silva-nancy.pdf
+      icon: svg-icon icon-slides
+    - name: Full text
+      url: /files/research/2026-mathieu-shanafelt-R3.pdf
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: https://hal.science/hal-05743921
+      icon: svg-icon icon-hal
+    - name: Code
+      url: https://github.com/vlmathieu/trade_network_analysis
+      icon: fa-brands fa-github

@@ -1,0 +1,53 @@
+// Everything derived from the five colour tokens of a mode file
+// ($body-bg, $body-color, $loud, $on-loud and the nav colours).
+// Imported by html/vm-light.scss and html/vm-dark.scss; never edited per mode.
+
+// Bootstrap's grey ramp, rebuilt between the page's own two ends so the tints
+// work in either mode. $gray-600 and up are safe as text on the page.
+$white:    #FFFFFF !default;
+$black:    #000000 !default;
+$gray-100: mix($body-color, $body-bg, 4%) !default;
+$gray-200: mix($body-color, $body-bg, 8%) !default;
+$gray-300: mix($body-color, $body-bg, 15%) !default;
+$gray-400: mix($body-color, $body-bg, 25%) !default;
+$gray-500: mix($body-color, $body-bg, 45%) !default;
+$gray-600: mix($body-color, $body-bg, 65%) !default;
+$gray-700: mix($body-color, $body-bg, 80%) !default;
+$gray-800: mix($body-color, $body-bg, 90%) !default;
+$gray-900: $body-color !default;
+
+// The accent laid over the page at a tenth of its strength: the bar and the
+// band of a research entry, and the reference box of a publication page. 8%
+// and not 10%, because at 10% the fir green of the links on it measures 4.49:1
+// in light mode and 4.5:1 is the floor for text this small; 8% keeps 4.62:1,
+// the same ratio as $linkbar-bg. Dark mode is far clearer either way.
+$loud-pale: mix($loud, $body-bg, 8%) !default;
+
+$primary:   $loud !default;
+$secondary: $loud !default;
+// $success, $info and $warning keep Bootstrap's defaults: they are only used
+// for publication-status badges.
+
+// Headings are text colour, not loud colour
+$headings-color: $body-color !default;
+
+// Links: loud colour, no underline at rest, underline on hover and on
+// :focus-visible (see html/vm.scss), so the cue is never colour alone
+$link-color:            $loud !default;
+$link-hover-color:      $loud !default;
+$link-decoration:       none !default;
+$link-hover-decoration: underline !default;
+
+$code-bg:    $gray-200 !default;
+$code-color: $body-color !default;
+$btn-code-copy-color-active: $loud !default;
+
+$toc-color: $loud !default;
+
+$callout-color-note: $loud !default;
+
+$navbar-bg: $nav-bg !default;
+$navbar-fg: $nav-fg !default;
+$navbar-hl: $nav-hl !default;
+$footer-bg: $nav-bg !default;
+$footer-fg: $nav-fg !default;

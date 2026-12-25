@@ -1,0 +1,36 @@
+# Date format
+date-format: "dddd, MMMM D, YYYY"
+
+# HTML options are set at the top level here instead of under `format: html:`
+# because any format named in a _metadata.yml file gets added to every document
+# in the folder
+code-tools: true
+
+# Add blog-post class to the banner header area
+body-classes: blog-post
+
+# Default for table of contents
+toc: true
+toc-title: Contents
+toc-location: left
+
+# Default knitr options
+execute:
+  echo: true
+  message: true
+  warning: true
+
+# Render locally and commit _freeze/: CI has no R or Python
+freeze: auto
+
+# Add a "Reuse" section to the appendix with the license
+license: "CC BY"
+
+# Add citation_* <meta> tags for Google Scholar
+google-scholar: true
+
+# Default author
+author:
+  - name: Valentin Mathieu
+    url: https://vlmathieu.github.io
+    orcid: 0000-0002-0696-6979

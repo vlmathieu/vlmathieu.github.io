@@ -1,0 +1,37 @@
+/*-- scss:defaults --*/
+
+// Dark mode. Same three roles as the light file: page, text, one loud colour.
+// Spring green replaces fir, because fir on bark black is only 3.55:1.
+// Measured ratios are in CLAUDE.md; the shared rules live in html/vm.scss.
+
+$theme: "vm-dark" !default;
+
+$body-bg:    #181512 !default;
+$body-color: #E1E8DA !default;  // pale fog, 14.5:1 on the page
+$loud:       #22C55E !default;  // spring green: links, badges, bars; 7.98:1
+$on-loud:    #181512 !default;  // text on a spring green fill; 7.98:1
+
+// Transparent shades of the text colour
+$muted:      rgba(225, 232, 218, 0.72) !default;  // 7.9:1
+$hairline:   rgba(225, 232, 218, 0.14) !default;
+$linkbar-bg: rgba(225, 232, 218, 0.07) !default;  // #262420; loud on it 6.8:1
+
+// A plate for an official logo drawn in dark ink: it is someone else's
+// mark, so it keeps its own colours and gets the page it was drawn for
+$logo-plate: #FFFFFF !default;
+
+// Navbar and footer are bark black in BOTH modes. Here that is the page colour
+// too, so they are told apart by a hairline rather than by contrast.
+$nav-bg:     #181512 !default;
+$nav-fg:     #E1E8DA !default;                   // 14.5:1 on bark
+$nav-muted:  rgba(225, 232, 218, 0.72) !default; // 7.9:1 on bark
+$nav-hl:     #22C55E !default;                   // 7.98:1 on bark
+$nav-border: rgba(225, 232, 218, 0.14) !default;
+
+// Print. Paper is white in both modes, so both print the light palette; the
+// rules are in html/vm.scss, under @media print, and name no colour.
+$print-bg:   #FFFFFF !default;
+$print-fg:   #181512 !default;  // bark black, 18.2:1 on paper
+$print-loud: #2E7D32 !default;  // fir, 5.13:1 on paper
+
+@import "vm-shared-defaults";

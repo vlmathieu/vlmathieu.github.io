@@ -1,0 +1,7 @@
+# The course header (logo, title, details, co-lead, language switch) is built
+# from each page's `course:` front matter by this partial. Pages without a
+# `course:` block — teaching/index.qmd included — fall back to a plain title.
+format:
+  html:
+    template-partials:
+      - ../html/teaching/title-block.html

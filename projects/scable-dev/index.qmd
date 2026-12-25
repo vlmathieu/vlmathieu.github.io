@@ -1,0 +1,88 @@
+---
+title: "Scable-dev"
+question: "What would it take to move timber by air rather than over the ground?"
+description: "What would it take to move timber by air rather than over the ground? An ADEME project measuring what cable yarding costs and simulating its spread nationwide."
+status: Ongoing
+# Sorts the Projects page; the reader sees `dates` instead
+start: 2025-10-01
+dates: "2025–2027"
+funders:
+  - ADEME
+topics:
+  - Forest operations
+  - Forest economics
+methods:
+  - Spatial analysis
+  - Forest sector modeling
+role-short:
+  - Lead of work package 2
+logo: logo.png
+logo-plate: true
+# "Outputs" is the research entry of the paper itself, through the Research
+# template: its status, its formatted reference and the link to its page all
+# come from the publication, so there is nothing to keep in step here.
+listing:
+  - id: outputs
+    contents: "../../research/working-papers/fristo_mathieu_salzet_2026/index.qmd"
+    template: ../../html/research/listing.ejs
+facts:
+  full-title: "Évaluation technico-économique et environnementale du débardage par câble & modélisation des impacts macroéconomiques de sa généralisation à l'échelle nationale"
+  dates: "October 2025 – September 2027"
+  coordinator: "ONF"
+  partners: "ONF, FCBA, INRAE (UMR BETA)"
+  role: "Lead of work package 2, supervision of master's internships"
+---
+
+## The issue
+
+Harvesting machines compact forest soils. In the long term, this compromises
+the fertility, porosity, and productivity of French forests. Reference studies
+confirm that 30 to 60% of harvested areas show signs of lasting compaction,
+and tree mortality increases when compacted soils are exposed to repeated
+droughts. To limit these impacts, managers stop operations when soils are too
+wet, which disrupts supply and makes wood prices more volatile.
+
+Aerial cable yarding is a credible low-impact alternative. By removing almost
+all ground traffic, it affects less than 5% of the area and cuts fuel
+consumption by 15 to 38% per cubic meter harvested. Yet fewer than 15
+specialized companies are active in France. Fixed installation costs, poor
+knowledge of the actual gains, and the lack of macroeconomic indicators still
+hold the technique back.
+
+## The project
+
+Scable-dev aims to remove several obstacles to the development of cable
+yarding. It combines two approaches:
+
+- a microeconomic analysis, based on data from the ONF's national cable
+  yarding contract and 30 documented operations, covering a wide range of
+  terrains and volumes;
+- macro-level modeling of the sector with FFSM++, the French forest sector
+  model.
+
+The project seeks to determine the conditions under which cable yarding is
+competitive, and to quantify the effects of its gradual adoption on prices. It
+will deliver a national database on cable yarding productivity in mountains
+and lowlands, a detailed micro/macro report, and recommendations for the
+sector.
+
+## My part
+
+I lead work package 2, which links the two scales. The costs observed on site
+feed FFSM++, a model of the French forest sector.
+
+I supervise two master's internships on the project:
+
+- **March–August 2026 (completed):** techno-economic study of the development
+  of cable yarding for sustainable wood supply.
+- **September 2026–August 2027 (ongoing):** direct and indirect impacts of the
+  wider adoption of cable yarding, using macroeconomic simulation.
+
+## Outputs
+
+:::{#outputs}
+:::
+
+## Related teaching
+
+- [Modeling and model-assisted prospective for forests and forest sectors (UC 3.3)](/teaching/uc33-modeling/)

@@ -1,0 +1,90 @@
+---
+title: "Concentration and polarization of the international roundwood trade: A network analysis"
+description: |
+  A network analysis of country-to-country roundwood flows from 1996 to 2023,
+  showing a trade network growing more interconnected and more polarized around
+  a single demand hub.
+author:
+  - name: Valentin Mathieu
+    url: https://vlmathieu.github.io
+    orcid: 0000-0002-0696-6979
+    affiliation: AgroParisTech, UMR Silva, UMR BETA
+  - name: David W. Shanafelt
+    url: https://www.beta-economics.fr/annuaire/365/shanafelt_david/
+    orcid: 0000-0003-1853-3393
+    affiliation: INRAE, UMR BETA
+# The month is known (version R3), so the page shows it; the folder's
+# date-format prints "MMMM YYYY" and the day is only a placeholder for the sort
+date: 2026-12-01
+topics:
+  - International trade
+  - Forest policy
+methods:
+  - Network analysis
+pub-status:
+  status: Under review
+  class: review
+  icon: fa-solid fa-glasses
+keywords:
+  - Globalization
+  - Forest products trade
+  - Network theory
+  - Structural stability
+  - Market concentration
+  - Forest policy
+pub-info:
+  hal: hal-05743921
+  links:
+    - name: Preprint
+      url: "/files/research/2026-mathieu-shanafelt-R3.pdf"
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: "https://hal.science/hal-05743921"
+      icon: svg-icon icon-hal
+    - name: Code
+      url: "https://github.com/vlmathieu/trade_network_analysis"
+      icon: fa-brands fa-github
+    - name: Data
+      url: "https://github.com/vlmathieu/trade_network_analysis/tree/main/resources"
+      icon: svg-icon icon-table
+citation:
+  type: manuscript
+  citation-key: mathieu_shanafelt_2026
+  title: "Concentration and polarization of the international roundwood trade: A network analysis"
+  url: "https://hal.science/hal-05743921"
+  issued: "2026-12"
+---
+
+## Abstract
+
+The international trade in wood products is an increasingly complex,
+interconnected component of the global economy, shaped by environmental,
+geopolitical, competitive, and macroeconomic forces. While the literature
+offers comprehensive studies of the international timber trade, few examine the
+structure of the trade network itself, leaving its evolution poorly understood.
+To address this gap, we model global roundwood trade as a network of
+country-to-country flows from 1996 to 2023, assessing its structure and
+evolution. We compare it against sawnwood and wood-based panel networks to
+detect movements up the value chain. In the roundwood trade network, economic
+crises, the COVID-19 pandemic, trade disputes, and ecological disasters
+register only as short-term perturbations, never as structural breaks. Over the
+long term, however, the network grew more interconnected and more polarized
+around a single demand hub, China, through which 71% of total roundwood trade
+value flowed by 2021. This concentration is demand-side rather than
+supply-side: a fragmented export market, from which Russia has withdrawn, set
+against demand centered on China. Dependence on a single buyer concentrates the
+network’s exposure. China’s contribution has fallen since 2021, amid
+geopolitical disruptions, domestic self-sufficiency policies, and structural
+economic shifts. The retreat reflects a broad contraction in its import demand,
+not a move up the value chain: its roundwood and downstream product imports
+fell together. These findings point to an emerging post-China era, in which
+exporters such as New Zealand face pressure to diversify markets and move up
+the value chain.
+
+## Related teaching
+
+- [International markets of wood (UC 3.2)](/teaching/uc32-trade/)
+
+## Citation
+
+{{< bibtex >}}

@@ -1,0 +1,46 @@
+<header id="title-block-header" class="quarto-title-block default">
+    <div class="quarto-title-banner">
+        <div class="quarto-title column-body">
+            $if(course)$
+            <div class="course-header">
+                $if(course.logo)$
+                <div class="course-logo"><img src="$course.logo$" alt=""></div>
+                $endif$
+                <div class="course-head">
+                    <h1 class="title">$title$</h1>
+                    $if(subtitle)$
+                    <p class="subtitle lead">$subtitle$</p>
+                    $endif$
+                    $if(course.details)$
+                    <p class="course-details">$for(course.details)$$course.details$$sep$ | $endfor$</p>
+                    $endif$
+                    $if(course.facts)$$else$
+                    $if(course.with)$
+                    <p class="course-with">$if(course.with-label)$$course.with-label$$else$With$endif$ $course.with$</p>
+                    $endif$
+                    $endif$
+                    $if(course.languages)$
+                    <p class="course-languages">$for(course.languages)$$course.languages$$sep$ | $endfor$</p>
+                    $endif$
+                </div>
+            </div>
+            $else$
+            <h1 class="title">$title$</h1>
+            $if(subtitle)$
+            <p class="subtitle lead">$subtitle$</p>
+            $endif$
+            $endif$
+        </div>
+    </div>
+
+    $if(course.facts)$
+    <div class="course-facts column-body">
+        <p class="course-facts-line">$for(course.facts)$$course.facts$$sep$ | $endfor$$if(course.with)$ | $if(course.with-label)$$course.with-label$$else$With$endif$ $if(course.with-url)$<a href="$course.with-url$">$course.with$</a>$else$$course.with$$endif$$endif$</p>
+        $if(course.buttons)$
+        <p class="course-facts-buttons">$for(course.buttons)$<a class="btn btn-primary" href="$course.buttons.url$">$if(course.buttons.icon)$<i class="$course.buttons.icon$"></i>&ensp;$endif$$course.buttons.label$</a>$endfor$</p>
+        $endif$
+    </div>
+    $endif$
+
+    $title-metadata.html()$
+</header>

@@ -1,0 +1,74 @@
+---
+title: "Rappels sur R et sur les SIG"
+description: "Des rappels sur R, la pratique reproductible et l'analyse spatiale, dans la dominante Gestion forestière à AgroParisTech Nancy."
+lang: fr
+course:
+  logo: ../../logos/r-gis.svg
+  facts:
+    - Dominante Gestion forestière (GF, M.Sc. 2)
+    - Français
+  languages:
+    - "[English](/teaching/r-gis/)"
+    - Français
+  buttons:
+    - label: Supports de cours
+      url: "https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG"
+      icon: fa-brands fa-github
+listing:
+  - id: projects
+    contents: ../projects.yml
+    template: ../../../html/teaching/projects.ejs
+    template-params:
+      lang: fr
+header-includes: |
+  <link rel="alternate" hreflang="en" href="https://vlmathieu.github.io/teaching/r-gis/">
+  <link rel="alternate" hreflang="fr" href="https://vlmathieu.github.io/teaching/r-gis/fr/">
+body-classes: hide-meta
+toc: true
+toc-location: right
+toc-title: Sommaire
+updated: "23 décembre 2026"
+author-meta: "Valentin Mathieu"
+---
+
+## À propos
+
+J'assure ces rappels dans la dominante Gestion forestière (GF, M2) à
+AgroParisTech Nancy, aux côtés de l'UE Gestion forestière en montagne et
+prévention des risques naturels. Les étudiants y revoient les bases de R, la
+pratique reproductible et le contrôle de version, puis l'analyse spatiale, et
+les mettent en œuvre sur des micro-projets qu'ils choisissent eux-mêmes, à
+partir de données forestières publiques.
+
+Le cours a été assuré en 2024 et reprend en 2027.
+
+## Compétences
+
+- Manipuler des données et écrire des fonctions réutilisables en R.
+- Récupérer, traiter et cartographier des données spatiales.
+- Mener un projet en équipe avec git et GitHub.
+
+## Projets
+
+:::{#projects}
+:::
+
+## Évaluation
+
+Un projet de groupe sur un sujet proposé, qui donne lieu à une fonction R
+réutilisable, un rapport sur GitHub et une soutenance orale.
+
+## Ressources
+
+Les fiches du dépôt de cours.
+
+- [Quelques notions de base sur R](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-basics/R-basics.md)
+- [Introduction à la programmation fonctionnelle](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-basics/R-functions-loops.md)
+- [Dépannage et comment trouver de l'aide](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-basics/R-troubleshooting.md)
+- [Bonnes pratiques dans l'utilisation de R pour l'analyse de données](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-reproductibility/R-good-practices.md)
+- [Introduction à GitHub pour le contrôle de version](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-reproductibility/R-version-controle-git.md)
+- [Science des données spatiales avec R](https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG/blob/main/ressources/r-spatial-analysis/R-SIG.md)
+
+::: {.course-updated}
+Dernière mise à jour : {{< meta updated >}}
+:::

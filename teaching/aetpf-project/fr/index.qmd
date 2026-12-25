@@ -1,0 +1,69 @@
+---
+title: "Projet filière forêt-bois"
+description: "Le projet de groupe de l'UE 901 du master AETPF, parcours Forêt-Bois, co-encadré à l'Université de Lorraine et à AgroParisTech."
+lang: fr
+course:
+  logo: ../../logos/aetpf-project.svg
+  facts:
+    - "Master AETPF, parcours Forêt-Bois (M.Sc. 2)"
+    - Français
+  with-label: Avec
+  with: Holger Wernsdorfer, Fleur Longuetaud, Hans-Ulrich Dietz et Maylis Ferry
+  languages:
+    - "[English](/teaching/aetpf-project/)"
+    - Français
+listing:
+  - id: projects
+    contents: ../projects.yml
+    template: ../../../html/teaching/projects.ejs
+    template-params:
+      lang: fr
+header-includes: |
+  <link rel="alternate" hreflang="en" href="https://vlmathieu.github.io/teaching/aetpf-project/">
+  <link rel="alternate" hreflang="fr" href="https://vlmathieu.github.io/teaching/aetpf-project/fr/">
+body-classes: hide-meta
+toc: true
+toc-location: right
+toc-title: Sommaire
+updated: "24 décembre 2026"
+author-meta: "Valentin Mathieu"
+---
+
+## À propos
+
+L'UE 901 est le projet de groupe du parcours Forêt-Bois du master AETPF, porté
+conjointement par l'Université de Lorraine et AgroParisTech. Chaque année, les
+étudiants vont à la rencontre des acteurs de la filière forêt-bois et mènent des
+entretiens semi-directifs sur une question d'actualité.
+
+Je co-encadre ce projet chaque année depuis 2022-2023, sauf en 2023-2024.
+
+## Compétences
+
+- Préparer et conduire des entretiens semi-directifs avec des acteurs de la
+  filière.
+- Analyser et croiser les points de vue recueillis.
+- Replacer une question d'actualité dans le fonctionnement de la filière.
+
+## Projets
+
+:::{#projects}
+:::
+
+## Évaluation
+
+Chaque groupe rend un rapport sur la question traitée, construit à partir de ses
+entretiens et d'une restitution bibliographique annotée. Les étudiants
+soutiennent leur travail devant les acteurs de la filière forêt-bois.
+
+## Travaux liés
+
+- Asal, A., Defranould, C., Gautier, V., Glineur, A., Hamadou, M., Dietz,
+  H.-U., Ginet, C., Ferry, M., Longuetaud, F., Mathieu, V., & Wernsdörfer, H.
+  (sous presse). [Les acteurs de la filière forêt-bois face à la traçabilité :
+  entre exigences et réalité du terrain (Grand Est et
+  Bade-Wurtemberg)](/research/working-papers/asal_etal_2026/)
+
+::: {.course-updated}
+Dernière mise à jour : {{< meta updated >}}
+:::

@@ -1,0 +1,199 @@
+---
+title: "SIGNAL"
+subtitle: "De la perturbation à la décision"
+pagetitle: "SIGNAL : de la perturbation à la décision"
+description: "Un jeu sérieux sur la chaîne qui va d'un choc forestier à une décision : signal, donnée, traitement, produit, décideur. Libre d'impression, de traduction et d'adaptation sous CC BY 4.0."
+lang: fr
+course:
+  logo: ../../logos/signal.svg
+  facts:
+    - Jeu sérieux
+    - 1 h 30
+    - Groupes de 5 à 6
+    - En français
+    - CC BY 4.0
+  buttons:
+    - label: "Télécharger le kit (ZIP, 2 Mo)"
+      url: /files/teaching/signal/signal-kit.zip
+      icon: fa-solid fa-download
+    - label: "Règles et déroulé (PDF, 8 pages)"
+      url: /files/teaching/signal/regles-et-deroule.pdf
+      icon: svg-icon icon-pdf
+  languages:
+    - "[English](/teaching/signal/)"
+    - Français
+header-includes: |
+  <link rel="alternate" hreflang="en" href="https://vlmathieu.github.io/teaching/signal/">
+  <link rel="alternate" hreflang="fr" href="https://vlmathieu.github.io/teaching/signal/fr/">
+fig-cap-location: bottom
+body-classes: hide-meta
+toc: true
+toc-location: right
+toc-title: Sommaire
+toc-depth: 2
+updated: "23 décembre 2026"
+author-meta: "Valentin Mathieu"
+---
+
+## Présentation
+
+SIGNAL est un jeu sérieux que j'ai conçu et que j'anime pour ouvrir l'année de
+la formation [FIRS](/teaching/firs/). Chaque groupe d'étudiants part d'un choc
+réel dans les forêts européennes : la crise des scolytes, les mégafeux ou la
+hausse des droits de douane américains, par exemple. Chaque groupe choisit le
+décideur à qui il doit fournir des preuves et des réponses, puis met en place
+tout ce dont ce décideur a besoin.
+
+Le jeu résume toute l'année : produire de l'information, la mettre en contexte
+et s'en servir pour décider.
+
+## La chaîne
+
+Une fois le choc choisi, la chaîne se construit à rebours, du décideur vers la
+donnée. C'est proche du travail d'un professionnel : partir de la décision, et
+non des données que l'on a sous la main.
+
+```{=html}
+<ol class="signal-chain">
+  <li>
+    <span class="chain-order">Départ</span>
+    <span class="chain-name">Signal</span>
+    <span class="chain-note">Le choc, l'événement, la perturbation. Ce qui se produit dans le monde réel.</span>
+  </li>
+  <li>
+    <span class="chain-order">3e</span>
+    <span class="chain-name">Donnée</span>
+    <span class="chain-note">Ce qui est acquis, par qui, à quelle date, à quelle échelle, sous quelle licence.</span>
+  </li>
+  <li>
+    <span class="chain-order">3e</span>
+    <span class="chain-name">Traitement</span>
+    <span class="chain-note">Ce qui transforme la donnée en résultat — et qui doit pouvoir être rejoué.</span>
+  </li>
+  <li>
+    <span class="chain-order">2e</span>
+    <span class="chain-name">Produit</span>
+    <span class="chain-note">La forme dans laquelle le résultat circule et devient lisible.</span>
+  </li>
+  <li>
+    <span class="chain-order">1er</span>
+    <span class="chain-name">Décideur</span>
+    <span class="chain-note">Qui tranche, sur quel horizon, et avec quelle exigence de preuve.</span>
+  </li>
+</ol>
+```
+
+## Le déroulé d'une partie
+
+::: {.signal-step}
+::: {.step-text}
+**1. Le choc.** Chaque groupe pioche cinq cartes événement et en garde une, ou
+deux s'il les juge liées, en ne lisant que le recto. Le verso donne deux
+chiffres sourcés, deux questions et les décideurs parmi lesquels le groupe peut
+choisir.
+:::
+![Le verso d'une carte événement : deux chiffres, deux questions, les décideurs.](/files/img/signal/card-event-back.jpg){fig-alt="Verso de la carte événement « Mégafeux de Landiras et La Teste-de-Buch » : surfaces brûlées et personnes évacuées, deux questions, et une liste de cinq décideurs à piocher."}
+:::
+
+::: {.signal-step}
+::: {.step-text}
+**2. Le décideur et la commande.** Le groupe choisit un décideur, puis retourne
+la carte pour découvrir quelle preuve il attend et pour quand. Il écrit sa
+commande en une phrase en haut de la planche : produire quoi, à quelle échelle,
+pour quand, pour quelle décision. Tout le reste est jugé par rapport à elle.
+:::
+![La première des quatre feuilles A3 de la planche.](/files/img/signal/board-sheet-1.jpg){fig-alt="Feuille un sur quatre de la planche de la chaîne, montrant les cinq colonnes avec la colonne Signal ouverte, et trois emplacements pour les post-it rouges."}
+:::
+
+**3. Le produit.** Le groupe choisit deux produits au maximum, adressés à ce
+décideur.
+
+::: {.signal-step}
+::: {.step-text}
+**4. Les données et les traitements.** À chacune des quatre vagues, cinq cartes
+donnée et cinq cartes traitement arrivent. Le groupe les lit toutes, garde une
+carte de chaque type et écarte définitivement les autres.
+:::
+![Une carte donnée, recto : le sceau dit avec quoi elle se combine.](/files/img/signal/card-data.jpg){fig-alt="Recto de la carte donnée « Placettes de l'inventaire forestier national français », portant le sceau ÉCHANTILLON et quatre questions à se poser avant de la garder."}
+:::
+
+::: {.signal-step}
+::: {.step-text}
+**5. Les grains de sable.** Le maître du jeu pose trois cartes grain de sable
+sur la chaîne. Le groupe montre comment la chaîne y résiste, ou écrit sur un
+post-it rouge ce qu'il renonce à savoir. Chaque groupe a ensuite cinq minutes
+pour présenter sa chaîne et répondre à une question : a-t-il rempli sa propre
+commande ?
+:::
+![Une carte grain de sable.](/files/img/signal/card-grain-of-sand.jpg){fig-alt="Recto d'une carte grain de sable : la donnée existe, mais son détenteur ne la partage pas."}
+:::
+
+La séance se termine par une fiche persona, que chaque étudiant remplit seul.
+
+## Ce que les étudiants apprennent
+
+- Partir d'une décision et de ses besoins, et non des données disponibles.
+- Interroger une source : qui l'a produite, quand, à quelle échelle, sous
+  quelle licence.
+- Dire clairement ce qu'ils ne savent pas.
+
+Il n'y a pas de corrigé. « Non, et voici exactement ce qui manque » vaut mieux
+qu'un « oui » mal étayé. Deux groupes ne construisent jamais la même chaîne,
+car on ne leur a jamais posé la même question.
+
+## Animer une partie
+
+Il faut un maître du jeu, qui tient le temps et pose les grains de sable, et un
+ou plusieurs groupes de cinq à six joueurs. **Imprimez un jeu complet de cartes
+par groupe.**
+
+Pour chaque groupe :
+
+- un jeu complet de cartes (92 cartes, six paquets)
+- une planche : quatre feuilles A3 accrochées côte à côte, sur 1,70 m de mur ou
+  de tableau
+- deux livrets de ressources
+- un exemplaire des règles en une page (dernière page des règles et du déroulé)
+- une fiche persona par joueur
+- des post-its jaunes et rouges, des crayons et de la pâte adhésive
+
+Les cartes s'impriment en A4, quatre par feuille, avec traits de coupe.
+Imprimez-les en recto verso, sauf les cartes grain de sable, qui n'ont pas de
+verso.
+
+::: {.signal-files}
+| Fichier | Ce que c'est | Pages | Taille |
+|---|---|---|---|
+| [planche-chaine-a3.pdf](/files/teaching/signal/planche-chaine-a3.pdf) | La planche de la chaîne, quatre feuilles A3 par groupe | 4 | 230 Ko |
+| [cartes-evenements.pdf](/files/teaching/signal/cartes-evenements.pdf) | 18 cartes événement, en deux demi-paquets | 10 | 500 Ko |
+| [cartes-decideur.pdf](/files/teaching/signal/cartes-decideur.pdf) | 7 cartes décideur | 4 | 240 Ko |
+| [cartes-produit.pdf](/files/teaching/signal/cartes-produit.pdf) | 15 cartes produit | 8 | 300 Ko |
+| [cartes-donnee.pdf](/files/teaching/signal/cartes-donnee.pdf) | 20 cartes donnée | 10 | 460 Ko |
+| [cartes-traitement.pdf](/files/teaching/signal/cartes-traitement.pdf) | 20 cartes traitement | 10 | 510 Ko |
+| [cartes-grains-de-sable.pdf](/files/teaching/signal/cartes-grains-de-sable.pdf) | 12 cartes grain de sable | 3 | 160 Ko |
+| [fiche-persona.pdf](/files/teaching/signal/fiche-persona.pdf) | La fiche persona professionnel | 2 | 210 Ko |
+| [livret-ressources.pdf](/files/teaching/signal/livret-ressources.pdf) | Le livret de ressources : les règles en bref, les quatre sceaux, un lexique | 4 | 290 Ko |
+| [regles-et-deroule.pdf](/files/teaching/signal/regles-et-deroule.pdf) | Les règles et le déroulé d'une séance | 8 | 480 Ko |
+
+: Les dix fichiers du kit {.striped tbl-colwidths="[34,38,10,12]"}
+:::
+
+Le [ZIP](/files/teaching/signal/signal-kit.zip) contient les mêmes dix
+fichiers, avec un README qui indique l'auteur et la licence.
+
+## Réutiliser et citer
+
+Tout le kit est publié sous licence
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Vous pouvez
+le réimprimer, le traduire et l'adapter, y compris à des fins commerciales, à
+condition de citer la source :
+
+> Mathieu, V. (2026). *SIGNAL : de la perturbation à la décision* [jeu sérieux].
+> AgroParisTech. CC BY 4.0. <https://vlmathieu.github.io/teaching/signal/fr/>
+
+Si vous y jouez avec vos étudiants, racontez-moi comment cela s'est passé :
+[{{< var email >}}](mailto:{{< var email >}}).
+
+::: {.course-updated}
+Dernière mise à jour : {{< meta updated >}}
+:::

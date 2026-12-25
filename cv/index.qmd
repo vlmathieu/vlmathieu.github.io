@@ -1,0 +1,21 @@
+---
+title: "Curriculum vitæ"
+description: "Valentin Mathieu's CV"
+# The PDF is built from the site by cv/build-cv.lua at every render, so there
+# is no date to keep in step here: the footer of the PDF carries the month of
+# its last real change.
+cv:
+  pdf: "/files/cv/valentin-mathieu-cv.pdf"
+body-classes: hide-desc
+author-meta: "Valentin Mathieu"
+---
+
+```{=html}
+<p class="text-center">
+  <a class="btn btn-primary btn-lg cv-download" href="{{< meta cv.pdf >}}" target="_blank">
+    <i class="fa-solid fa-file-arrow-down"></i>&ensp;Download current CV
+  </a>
+</p>
+
+<iframe class="pdf-embed" src="{{< meta cv.pdf >}}" title="Valentin Mathieu's CV" loading="lazy" style="border: 0.5px"></iframe>
+```

@@ -1,0 +1,194 @@
+---
+title: "SIGNAL"
+subtitle: "From disturbance to decision"
+pagetitle: "SIGNAL: from disturbance to decision"
+description: "A serious game on the chain that runs from a forest shock to a decision: signal, data, processing, product, decision-maker. Free to print, translate, and adapt under CC BY 4.0."
+course:
+  logo: ../logos/signal.svg
+  facts:
+    - Serious game
+    - 1 h 30
+    - Groups of 5 to 6
+    - In French
+    - CC BY 4.0
+  buttons:
+    - label: "Download the game kit (ZIP, 2 MB)"
+      url: /files/teaching/signal/signal-kit.zip
+      icon: fa-solid fa-download
+    - label: "Rules and run sheet (PDF, 8 pages)"
+      url: /files/teaching/signal/regles-et-deroule.pdf
+      icon: svg-icon icon-pdf
+  languages:
+    - English
+    - "[Français](/teaching/signal/fr/)"
+header-includes: |
+  <link rel="alternate" hreflang="en" href="https://vlmathieu.github.io/teaching/signal/">
+  <link rel="alternate" hreflang="fr" href="https://vlmathieu.github.io/teaching/signal/fr/">
+fig-cap-location: bottom
+body-classes: hide-meta
+toc: true
+toc-location: right
+toc-title: Contents
+toc-depth: 2
+updated: "23 December 2026"
+author-meta: "Valentin Mathieu"
+---
+
+## About
+
+SIGNAL is a serious game I designed and run to open the
+[FIRS](/teaching/firs/) year. Each group of students starts from a real shock
+in European forests: the spruce bark beetle crisis, megafires, or the rise of US
+tariffs, for example. Each group chooses the decision-maker it has to provide
+proof and answers to, then puts in place everything that decision-maker needs.
+
+The game plays the whole year in miniature: producing information, putting it
+in context, and using it for a decision. The kit is in French only, but you may
+translate it.
+
+## The chain
+
+Once the shock is chosen, the chain is built backward, from the decision-maker
+to the data. This is close to how professionals work: start from the decision,
+not from the data you happen to have.
+
+```{=html}
+<ol class="signal-chain">
+  <li>
+    <span class="chain-order">Start</span>
+    <span class="chain-name">Signal</span>
+    <span class="chain-note">The shock, the event, the disturbance. What happens in the real world.</span>
+  </li>
+  <li>
+    <span class="chain-order">Built 3rd</span>
+    <span class="chain-name">Data</span>
+    <span class="chain-note">What is acquired, by whom, at what date, at what scale, under what license.</span>
+  </li>
+  <li>
+    <span class="chain-order">Built 3rd</span>
+    <span class="chain-name">Processing</span>
+    <span class="chain-note">What turns the data into a result — and has to be replayable.</span>
+  </li>
+  <li>
+    <span class="chain-order">Built 2nd</span>
+    <span class="chain-name">Product</span>
+    <span class="chain-note">The form in which the result travels and becomes readable.</span>
+  </li>
+  <li>
+    <span class="chain-order">Built 1st</span>
+    <span class="chain-name">Decision-maker</span>
+    <span class="chain-note">Who decides, on what horizon, and with what demand for proof.</span>
+  </li>
+</ol>
+```
+
+## How a game unfolds
+
+::: {.signal-step}
+::: {.step-text}
+**1. The shock.** Each group draws five event cards and keeps one, or two if it
+finds them linked, by looking at the front only. The back gives two sourced
+figures, two questions, and the decision-makers the group may choose from.
+:::
+![The back of an event card: two figures, two questions, the decision-makers.](/files/img/signal/card-event-back.jpg){fig-alt="Back of the event card \"Mégafeux de Landiras et La Teste-de-Buch\": burned areas and people evacuated, two questions, and a list of five decision-makers to draw."}
+:::
+
+::: {.signal-step}
+::: {.step-text}
+**2. The decision-maker and the commission.** The group picks a decision-maker,
+then turns the card over to find out what proof is needed and by when. It
+writes its commission in one sentence at the top of the board: produce what, at
+what scale, by when, for what decision. Everything else is judged against it.
+:::
+![The first of the four A3 sheets of the board.](/files/img/signal/board-sheet-1.jpg){fig-alt="Sheet one of four of the chain board, showing the five columns of the chain with the Signal column open, and three slots for the red post-its."}
+:::
+
+**3. The product.** The group chooses two products at most, addressed to that
+decision-maker.
+
+::: {.signal-step}
+::: {.step-text}
+**4. The data and the processing.** In each of four waves, five data cards and
+five processing cards arrive. The group reads them all, keeps one of each, and
+discards the others for good.
+:::
+![A data card, front: its seal says what it combines with.](/files/img/signal/card-data.jpg){fig-alt="Front of the data card \"Placettes de l'inventaire forestier national français\", marked with the ÉCHANTILLON seal and four questions to ask before keeping it."}
+:::
+
+::: {.signal-step}
+::: {.step-text}
+**5. The grains of sand.** The game master plants three grain-of-sand cards on
+the chain. The group shows how the chain copes, or writes on a red post-it what
+it gives up knowing. Each group then has five minutes to present its chain and
+to answer one question: did it meet its own commission?
+:::
+![A grain-of-sand card.](/files/img/signal/card-grain-of-sand.jpg){fig-alt="Front of a grain-of-sand card: the data exists, but its holder will not share it."}
+:::
+
+The session ends with a persona sheet, which each student fills in alone.
+
+## What students learn
+
+- To start from a decision and its needs, not from the data available.
+- To question a source: who produced it, when, at what scale, under what
+  license.
+- To say clearly what they do not know.
+
+There is no answer key. "No, and here is exactly what is missing" is worth more
+than a poorly supported "yes". Two groups never build the same chain, because
+they were never asked the same question.
+
+## Run it yourself
+
+You need one game master, who keeps time and plants the grains of sand, and one
+or more groups of five to six players. **Print one full set of cards for each
+group.**
+
+For each group:
+
+- one full set of cards (92 cards in six decks)
+- one board: four A3 sheets, hung side by side, on 1.70 m of wall or whiteboard
+- two resource booklets
+- one copy of the rules on one page (last page of the rules and run sheet)
+- one persona sheet per player
+- yellow and red post-its, pencils, and adhesive putty
+
+The cards print on A4, four to a sheet, with crop marks. Print them
+double-sided, except the grain-of-sand cards, which are single-sided.
+
+::: {.signal-files}
+| File | What it is | Pages | Size |
+|---|---|---|---|
+| [planche-chaine-a3.pdf](/files/teaching/signal/planche-chaine-a3.pdf) | The chain board, four A3 sheets per group | 4 | 230 KB |
+| [cartes-evenements.pdf](/files/teaching/signal/cartes-evenements.pdf) | 18 event cards, in two half-decks | 10 | 500 KB |
+| [cartes-decideur.pdf](/files/teaching/signal/cartes-decideur.pdf) | 7 decision-maker cards | 4 | 240 KB |
+| [cartes-produit.pdf](/files/teaching/signal/cartes-produit.pdf) | 15 product cards | 8 | 300 KB |
+| [cartes-donnee.pdf](/files/teaching/signal/cartes-donnee.pdf) | 20 data cards | 10 | 460 KB |
+| [cartes-traitement.pdf](/files/teaching/signal/cartes-traitement.pdf) | 20 processing cards | 10 | 510 KB |
+| [cartes-grains-de-sable.pdf](/files/teaching/signal/cartes-grains-de-sable.pdf) | 12 grain-of-sand cards | 3 | 160 KB |
+| [fiche-persona.pdf](/files/teaching/signal/fiche-persona.pdf) | The professional persona sheet | 2 | 210 KB |
+| [livret-ressources.pdf](/files/teaching/signal/livret-ressources.pdf) | The resource booklet: rules in brief, the four seals, a glossary | 4 | 290 KB |
+| [regles-et-deroule.pdf](/files/teaching/signal/regles-et-deroule.pdf) | The rules and the run of a session | 8 | 480 KB |
+
+: The 10 files of the kit {.striped tbl-colwidths="[34,38,10,12]"}
+:::
+
+The [ZIP](/files/teaching/signal/signal-kit.zip) holds the same 10 files, plus
+a README with the author and the license.
+
+## Reuse and credit
+
+The whole kit is published under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reprint,
+translate, and adapt it, including commercially, as long as you credit the
+source:
+
+> Mathieu, V. (2026). *SIGNAL: from disturbance to decision* [serious game].
+> AgroParisTech. CC BY 4.0. <https://vlmathieu.github.io/teaching/signal/>
+
+If you run it with your own students, in French or in translation, I would like
+to hear how it went: [{{< var email >}}](mailto:{{< var email >}}).
+
+::: {.course-updated}
+Last updated: {{< meta updated >}}
+:::

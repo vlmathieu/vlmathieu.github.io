@@ -1,0 +1,21 @@
+# Teaching page, "Open materials". Everything listed here is public and
+# reusable; each entry states its own licence in the description.
+- title: "SIGNAL: from disturbance to decision"
+  institution: AgroParisTech
+  programme: FIRS (M.Sc. 2)
+  language: Materials in French
+  logo: logos/signal.svg
+  description: >-
+    A serious game I designed and run to open the FIRS year, played by groups of
+    five to six students in an hour and a half. Each group draws an event card
+    presenting a real European forest shock, writes in one sentence the
+    commission a decision-maker puts to it, and works backward to build the
+    chain that answers it: signal, data, processing, product, decision-maker.
+    Ninety-two cards, a four-sheet A3 board, a persona sheet, a resource
+    booklet, and the rules, generated into print-ready PDF and published under
+    CC BY 4.0, so they can be reprinted, translated, and adapted with
+    attribution.
+  links:
+    - {name: About the game, url: /teaching/signal/, icon: page}
+    - {name: Page en français, url: /teaching/signal/fr/, icon: language}
+    - {name: "Download the kit (ZIP, 2 MB)", url: /files/teaching/signal/signal-kit.zip, icon: download}

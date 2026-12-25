@@ -1,0 +1,98 @@
+# Teaching page, "Current courses". `description` is filled from teaching-input/web/.
+- title: Modeling and model-assisted prospective for forests and forest sectors
+  institution: AgroParisTech
+  programme: FIRS (M.Sc. 2)
+  language: English
+  with: Antonello Lobianco
+  with-url: "https://github.com/sylvaticus"
+  years: Since 2026
+  logo: logos/uc33-modeling.svg
+  description: >-
+    Students learn good programming practices to design and run quantitative
+    models for forestry problems. They work in Python, R, and Julia, focusing on
+    the reproducibility of data science projects: version control with Git,
+    environment management, and workflows.
+  links:
+    - {name: Course page, url: /teaching/uc33-modeling/, icon: page}
+    - {name: Syllabus, url: /files/teaching/syllabus/uc33-syllabus-modeling.pdf, icon: pdf}
+    - {name: Materials, url: "https://github.com/vlmathieu/firs-uc33-modeling", icon: github}
+
+- title: International markets of wood
+  institution: AgroParisTech
+  programme: FIRS (M.Sc. 2)
+  language: English
+  with: Clément Nedoncelle
+  with-url: "https://sites.google.com/view/nedoncelle"
+  years: Since 2026
+  logo: logos/uc32-trade.svg
+  description: >-
+    Global wood value chains, their determinants, and the trade policies that
+    govern them: illegal logging, imported deforestation, leakage,
+    certification, and supply disruption. Students use international trade
+    databases to build a strategic diagnosis, written up as a synthesis note in
+    English.
+  links:
+    - {name: Course page, url: /teaching/uc32-trade/, icon: page}
+    - {name: Syllabus, url: /files/teaching/syllabus/uc32-syllabus-trade.pdf, icon: pdf}
+
+- title: Wood uses in a global bioeconomy perspective
+  institution: AgroParisTech
+  programme: FIRS (M.Sc. 2)
+  language: English
+  with: Meriem Fournier
+  with-url: "https://silva.nancy.hub.inrae.fr/equipes-de-recherche/ecosilva/le-personnel/pages-personnelles-des-agents/fournier-meriem"
+  years: Since 2026
+  logo: logos/uc21-bioeconomy.svg
+  description: >-
+    Wood value chains, from harvest to finished product: what wood products
+    contribute to carbon storage and climate mitigation, and the European policy
+    frameworks for supplying and using the resource. Students work in groups on
+    a value chain of their own and present it as a scientific poster.
+  links:
+    - {name: Course page, url: /teaching/uc21-bioeconomy/, icon: page}
+    - {name: Syllabus, url: /files/teaching/syllabus/uc21-syllabus-bioeconomy.pdf, icon: pdf}
+
+- title: Forest-wood sector and the marketing of forest products
+  institution: AgroParisTech
+  programme: Forest Science major (M.Sc. 1)
+  language: French
+  years: Since 2024
+  logo: logos/filiere-foret-bois.svg
+  description: >-
+    The unit follows wood along the sector: its uses through time, the actors of
+    the forest-wood sector, the value chain, international trade, and the
+    marketing of wood in France and for export. It includes a trade game and a
+    one-day industrial visit to a sawmill and a hardwood processor.
+  links:
+    - {name: Course page, url: /teaching/filiere-foret-bois/, icon: page}
+    - {name: Page en français, url: /teaching/filiere-foret-bois/fr/, icon: language}
+
+- title: R and GIS refresher
+  institution: AgroParisTech
+  programme: Forest Management major (M.Sc. 2)
+  language: French
+  years: 2024, returning in 2027
+  logo: logos/r-gis.svg
+  description: >-
+    Students revisited the basics of R, reproducible practice, and version
+    control, then spatial analysis, and applied them to micro-projects of their
+    own on public forest data.
+  links:
+    - {name: Course page, url: /teaching/r-gis/, icon: page}
+    - {name: Page en français, url: /teaching/r-gis/fr/, icon: language}
+    - {name: Materials, url: "https://github.com/vlmathieu/GF_UE2_GFMo_R_SIG", icon: github}
+
+- title: Forest-wood sector student project
+  institution: Université de Lorraine and AgroParisTech
+  programme: Master AETPF, Forêt-Bois track (M.Sc. 2)
+  language: French
+  years: 2022–2023, then since 2024
+  with: Holger Wernsdorfer, Fleur Longuetaud, Hans-Ulrich Dietz, and Maylis Ferry
+  logo: logos/aetpf-project.svg
+  description: >-
+    The UE 901 group project of the master's Forêt-Bois track. Each year,
+    students go and meet the stakeholders of the forest-wood sector and conduct
+    semi-structured interviews on a topical question. I co-supervise the project.
+  links:
+    - {name: Course page, url: /teaching/aetpf-project/, icon: page}
+    - {name: Page en français, url: /teaching/aetpf-project/fr/, icon: language}

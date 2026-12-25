@@ -1,0 +1,17 @@
+# Default for table of contents
+toc: true
+toc-title: Contents
+toc-location: left
+
+include-back-link: true
+
+author-meta: "Valentin Mathieu"
+
+format:
+  html:
+    # The project header: back link, logo, title, question, status badge,
+    # tags, then the tinted facts box with the link bar in it. A page with no
+    # `facts:` block -- projects/index.qmd -- falls back to a plain title, so
+    # the partial is safe folder-wide.
+    template-partials:
+      - ../html/projects/title-block.html

@@ -1,0 +1,14 @@
+---
+title: "Blog"
+description: "Valentin Mathieu's blog"
+toc: false
+# blog/_metadata.yml turns the code tools on for the posts; this page has no
+# code, and the button it adds sticks out of the title block at ~1024px
+code-tools: false
+body-classes: hide-desc
+author-meta: "Valentin Mathieu"
+# No listing yet (and therefore no feed) until the first post exists
+license: ""
+---
+
+**TODO (Phase 9):** a sentence or two on what will be published here.

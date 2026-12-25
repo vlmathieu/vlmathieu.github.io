@@ -1,0 +1,91 @@
+- title: "Wood and Cities: when the Global Urban Archipelago Shapes the Global Wood Demand"
+  paper: wood-and-cities
+  date: 2024-12-06
+  description: "<a href='https://www.sfer.asso.fr/event/view/56'>18th social science research days (JRSS)</a>, Société Française d'Économie Rurale (SFER) <em>(in French)</em>"
+  location: "Reims, France"
+  links:
+    - name: Slides
+      url: /files/talks/2024-12-jrss-reims-2.pdf
+      icon: svg-icon icon-slides
+
+- title: "How does the (non-)reliability of wood product trade data affect the estimation of trade models: An econometric analysis of the sources of bias"
+  paper: analysis-source-bias
+  date: 2024-12-06
+  description: "<a href='https://www.sfer.asso.fr/event/view/56'>18th social science research days (JRSS)</a>, Société Française d'Économie Rurale (SFER) <em>(in French)</em>"
+  location: "Reims, France"
+  links:
+    - name: Slides
+      url: /files/talks/2024-12-jrss-reims-1.pdf
+      icon: svg-icon icon-slides
+
+- title: "Wood and Cities: when the Global Urban Archipelago Shapes the Global Wood Demand"
+  paper: wood-and-cities
+  date: 2024-10-11
+  # The LabEx ARBRE site stopped answering (QUESTIONS 47): the text stays,
+  # the link is gone until Valentin gives a working address
+  description: "PhD and postdoc days of the LabEx ARBRE, INRAE"
+  location: "Champenoux, France"
+  links:
+    - name: Slides
+      url: /files/talks/2024-10-labex-arbre-post-doc-days.pdf
+      icon: svg-icon icon-slides
+
+- title: "Wood and Cities: when the Global Urban Archipelago Shapes the Global Wood Demand"
+  paper: wood-and-cities
+  date: 2024-09-04
+  description: "<a href='https://faere2024.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en'>11th annual conference of the FAERE</a>, hosted by BETA"
+  location: "Strasbourg, France"
+  links:
+    - name: Slides
+      url: /files/talks/2024-09-faere-strasbourg.pdf
+      icon: svg-icon icon-slides
+
+- title: "Structure and dynamics of the roundwood trade from a network analysis perspective: increasing tensions over forest resources"
+  paper: roundwood-network
+  date: 2024-06-25
+  description: "<a href='https://iufro2024.com'>26th World Congress of the International Union of Forest Research Organizations (IUFRO)</a>, <em>Forests and Society towards 2050</em>"
+  location: "Stockholm, Sweden"
+  links:
+    - name: Slides
+      url: /files/talks/2024-06-iufro-stockholm.pdf
+      icon: svg-icon icon-slides
+    - name: Full text
+      url: /files/research/2026-mathieu-shanafelt-R3.pdf
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: https://hal.science/hal-05743921
+      icon: svg-icon icon-hal
+    - name: Code
+      url: https://github.com/vlmathieu/trade_network_analysis
+      icon: fa-brands fa-github
+
+- title: "Structure and dynamics of the roundwood trade from a network analysis perspective: increasing tensions over forest resources"
+  paper: roundwood-network
+  date: 2024-05-15
+  description: "<a href='https://saclayconference2024.github.io/saclay_tradeenv_conference/'>Paris-Saclay Conference on Trade and Environment</a>, hosted by PSAE"
+  location: "Palaiseau, France"
+  links:
+    - name: Slides
+      url: /files/talks/2024-05-psae-trade-conf-palaiseau.pdf
+      icon: svg-icon icon-slides
+    - name: Full text
+      url: /files/research/2026-mathieu-shanafelt-R3.pdf
+      icon: svg-icon icon-pdf
+    - name: HAL
+      url: https://hal.science/hal-05743921
+      icon: svg-icon icon-hal
+    - name: Code
+      url: https://github.com/vlmathieu/trade_network_analysis
+      icon: fa-brands fa-github
+
+- title: "Le bois, le commerce et les villes : vers de nouvelles approches de modélisation de l'économie mondiale du bois"
+  date: 2024-03-14
+  description: "16th Seminar on Forest, Climate, and Society <em>(in French)</em>"
+  location: "Nancy, France"
+  links:
+    - name: Slides
+      url: /files/talks/2024-03-fsc-seminar-nancy.pdf
+      icon: svg-icon icon-slides
+    - name: Video
+      url: https://youtu.be/Zxfmb24yZOY
+      icon: fa-brands fa-youtube

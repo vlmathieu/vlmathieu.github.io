@@ -1,0 +1,36 @@
+# Project topics, newest year first. `client` is the commissioning
+# organisation only, never a person.
+# "Project 1", "Project 2"... come from the `project` field; inside each
+# project, "Subject 1:", "Subject 2:"... are added automatically in the order
+# below, or "Subject:" when a project holds a single topic.
+- year: "2026-2027"
+  project: 1
+  title_en: "Enriching and exploiting BD Forêt v3, notably with LiDAR HD data"
+  client: "IGN"
+- year: "2026-2027"
+  project: 1
+  title_en: "Adapting forest and farm uses to water availability"
+  client: "JUNN national digital-twin program"
+- year: "2026-2027"
+  project: 1
+  title_en: "Simulating and preventing forest fires"
+  client: "JUNN national digital-twin program"
+- year: "2026-2027"
+  project: 2
+  title_en: "Climate robustness of protected forest areas and relay optimization"
+  client: "ONF"
+- year: "2026-2027"
+  project: 2
+  title_en: "Spatial prioritization of forest renewal and allocation of wood flows"
+  client: "ONF"
+- year: "2026-2027"
+  project: 2
+  title_en: "Pre-diagnosis of a social landlord's tree assets"
+  client: "La Forestière"
+
+# Project 3, policies and governance: the topics are not in the sources yet.
+# To add one, copy the four lines below and remove the "# ".
+# - year: "2026-2027"
+#   project: 3
+#   title_en: "Topic in English"
+#   client: "Name of the organisation"
