@@ -158,6 +158,24 @@ p code.sourceCode, li code.sourceCode, td code.sourceCode {
     flex-direction: row;
 }
 
+// Space the icon row evenly once the menu is collapsed. Quarto writes
+// `.compact`, and its 0.5rem of side padding, only on an `icon:` navbar item;
+// ORCID, Google Scholar, HAL and ResearchGate are `text:` items carrying an
+// icon, so they get none and the row comes out unevenly spaced. One fixed
+// width on every link replaces that padding.
+@media (max-width: 1199.98px) {
+    .navbar-nav.navbar-nav-scroll.ms-auto {
+        margin-left: -0.5rem !important; // beats Bootstrap's .ms-auto
+
+        .nav-link {
+            width: 2.25rem;
+            padding-left: 0;
+            padding-right: 0;
+            text-align: center;
+        }
+    }
+}
+
 #TOC {
     font-family: $toc-font-family;
     font-weight: 300;
